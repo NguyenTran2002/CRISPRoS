@@ -1,0 +1,12 @@
+Upstream PRIDICT2.0 license: per upstream repo LICENSE
+(https://github.com/uzh-dqbm-cmi/PRIDICT2) — verify at acquisition.
+
+This file is a placeholder marker. When the actual upstream code or
+weights are vendored into this directory (see SOURCE_COMMIT), replace
+this file with the verbatim LICENSE text from the upstream repo at the
+pinned commit.
+
+Until then, NO upstream PRIDICT2.0 source code or weight tensors live
+in this directory. The reimplementation lives in
+`services/tools-ml/pridict2.py` and is original work; it does not derive
+from copyrighted upstream source.

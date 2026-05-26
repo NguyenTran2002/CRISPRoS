@@ -1,0 +1,97 @@
+{
+  "properties": {
+    "program_or_therapy_name": {
+      "title": "Program Or Therapy Name",
+      "type": "string"
+    },
+    "edit_modality": {
+      "enum": [
+        "nuclease",
+        "base-editing-adenine",
+        "base-editing-cytidine",
+        "prime-editing",
+        "lentiviral-gene-addition",
+        "aav-gene-addition",
+        "epigenetic",
+        "other"
+      ],
+      "title": "Edit Modality",
+      "type": "string"
+    },
+    "enzyme_variant": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Specific enzyme variant: 'SpCas9', 'AsCas12a', 'ABE7.10', 'ABE8e', 'ABE8e-NRCH', 'hpABE5', 'PE2', 'PE3', 'PEmax', 'TadA8e', 'APOBEC1', etc.",
+      "title": "Enzyme Variant"
+    },
+    "pam_class": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "PAM class string: 'NGG', 'TTTV', 'NNGRRT', 'NGC', etc.",
+      "title": "Pam Class"
+    },
+    "target_gene": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Target Gene"
+    },
+    "target_locus_description": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Free-text locus description, e.g. 'BCL11A +58 erythroid enhancer GATA1 motif'",
+      "title": "Target Locus Description"
+    },
+    "creates_double_strand_break": {
+      "description": "True for nuclease and dual-nickase strategies; False for single-nick base/prime editing",
+      "title": "Creates Double Strand Break",
+      "type": "boolean"
+    },
+    "primary_citation_pmid": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Primary Citation Pmid"
+    }
+  },
+  "required": [
+    "program_or_therapy_name",
+    "edit_modality",
+    "creates_double_strand_break"
+  ],
+  "title": "A8Fields",
+  "type": "object"
+}

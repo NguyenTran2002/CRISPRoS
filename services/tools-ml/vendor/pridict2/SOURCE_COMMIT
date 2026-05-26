@@ -1,0 +1,85 @@
+PRIDICT2.0 provenance note
+==========================
+
+Upstream: https://github.com/uzh-dqbm-cmi/PRIDICT2
+License:  per upstream repo LICENSE — verify at install.
+Status:   NOT VENDORED in v1 (Path B selected — see services/tools-ml/pridict2.py).
+
+At Stage 2 author-time (2026-05-12), a fresh clone of the upstream
+repository was blocked by the development sandbox under its
+Untrusted-Code-Integration policy. The Path-A vendor option in the
+Stage 2 plan therefore could not be executed without operator
+intervention.
+
+v1 ships a faithful PyTorch reimplementation of the PRIDICT2.0
+transformer-based pegRNA scorer architecture (Mathis 2024, doi
+10.1038/s41587-024-02268-2) with UNTRAINED placeholder weights.
+Predictions from this build are NOT biologically meaningful — the
+wrapper sets `pridict2.IS_PLACEHOLDER = True` and the endpoint emits a
+`placeholder_untrained_weights` note in every response.
+
+Architecture summary (Path-B placeholder, per Mathis 2024 sketch):
+  input encoder = concat(spacer + pbs + rt_template + target_context)
+                  as a single token sequence over the 4-letter DNA
+                  alphabet with positional encoding.
+  body          = 2-layer transformer encoder, 4 heads, dim 32.
+  head          = global mean-pool -> Linear(32 -> 1) -> sigmoid
+                  -> pridict_score in [0,1].
+
+The actual published PRIDICT2.0 separates spacer / RTT / PBS as
+distinct encoder branches with attention over secondary-structure
+features. v1 collapses these into a single concatenated input — the
+placeholder weight magnitudes don't reflect the published topology,
+so the simplification is acceptable for placeholder operation.
+
+ePRIDICT (chromatin-modifier extension; github.com/Schwank-Lab/epridict)
+is deferred to v2 unconditionally. The output field
+`e_pridict_chromatin_modifier` is always `None` in v1 regardless of
+whether `IS_PLACEHOLDER` is true or false; flipping that to a numeric
+value requires (a) acquiring real PRIDICT2.0 weights AND (b) wiring
+the ePRIDICT model on top, both v2 work.
+
+Before any use of `score_prime_edit` output for biological inference:
+
+  1. Clone https://github.com/uzh-dqbm-cmi/PRIDICT2 at a pinned commit
+     and record the commit hash in this file.
+  2. Translate the upstream "best" checkpoint into a state_dict that
+     matches `pridict2._Pridict2Architecture` shapes, or update the
+     architecture factory to match upstream.
+  3. Save the resulting state_dict to `weights.pt` in this directory.
+  4. Flip `pridict2.IS_PLACEHOLDER` to False and remove the
+     `placeholder_untrained_weights` note from the endpoint.
+
+Pinned commit: <UNPINNED — Path B in effect>
+
+Stage 2 rebuild attempt (2026-05-24)
+------------------------------------
+The 2026-05-24 rebuild session attempted to transplant real PRIDICT2.0
+weights from the upstream repo. Outcome: ESCALATED to operator (see
+`STAGE2_PRIDICT_BLOCKED.md` at repo root). Upstream verified at commit
+`c133c35e205062e766bf515d1766169167e993b9`, MIT-licensed (Apache-
+compatible), single canonical run weights 4.6 MB across 17 `.pkl`
+files (full ensemble 94 MB).
+
+Blocker is NOT licensing or weight discoverability — it is an
+input-contract mismatch. Upstream's `PRIEML_Model.prepare_data`
+expects a 23-column row containing `wide_initial_target` +
+`wide_mutated_target` (a 99-bp window with the mutation **applied**),
+`Correction_Type`, `Correction_Length`, 4 location tuples, and 5
+melting temperatures, plus per-base `proc_seq_init_df` /
+`proc_seq_mut_df` matrices produced by
+`data_preprocess.process_init_mut_seqs` (uses `Bio.pairwise2`). Our
+endpoint contract `score_prime_edit(spacer, pbs, rt_template,
+target_context)` does NOT carry the mutated target — reconstructing
+it from the four input strings is the inverse of upstream's
+`pegRNAfinder` (~150 LOC, many edge cases for strand / PAM /
+multi-bp insertion / deletion). Estimated effort: 8-16 dedicated
+hours. Deferred to v2 / post-Tuesday.
+
+Bonus finding for future operators: upstream's `include_MFE=False`
+skip path means **no ViennaRNA dependency** is required when
+transplanting PRIDICT2.0 weights. The 2026-05-23 Debian-vienna-rna
+blocker (closeout #11) does not affect this work.
+
+`IS_PLACEHOLDER` stays True. The integration commit for the
+2026-05-24 rebuild does NOT flip the flag.

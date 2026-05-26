@@ -1,0 +1,18 @@
+# Per-package gitignore for the in-repo training package.
+#
+# What IS committed (intentionally):
+#   - All scripts, configs, src/, README, bat files
+#   - data/crispr_m/CIRCLE_seq_data.csv (~49 MB, MIT, lyotvincent/CRISPR-M)
+#   - data/deepmens/Wt.csv (~3 MB, CC BY 4.0 paper, Dingshumei/DeepMEns)
+#   - artifacts/weights/*.pt          (~285 KB total, the trained ensembles)
+#   - artifacts/logs/*_full_*.log     (per-fold convergence audit trail)
+#
+# What is NOT committed:
+#   - Windows .venv created by setup.bat (recreated on each fresh port)
+#   - Python __pycache__/ dirs
+#   - Smoke-run scratch logs (only the authoritative _full_ logs ship)
+
+.venv/
+__pycache__/
+**/__pycache__/
+artifacts/logs/*_smoke_*.log

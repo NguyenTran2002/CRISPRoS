@@ -1,0 +1,38 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": ["17580"],
+    "17580": {
+      "uid": "17580",
+      "obj_type": "variation",
+      "accession": "VCV000017580",
+      "accession_version": "VCV000017580.4",
+      "title": "NM_000518.5(HBB):c.20A>T (p.Glu7Val)",
+      "variation_set": [
+        {
+          "measure_id": "16574",
+          "variation_name": "NM_000518.5(HBB):c.20A>T (p.Glu7Val)",
+          "cdna_change": "c.20A>T",
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000011.10:5227021:T:A",
+          "genes": [
+            {
+              "symbol": "HBB",
+              "geneid": "3043",
+              "strand": "-1",
+              "source": "submitted"
+            }
+          ]
+        }
+      ],
+      "clinical_significance": {
+        "description": "Pathogenic",
+        "review_status": "criteria provided, multiple submitters, no conflicts",
+        "last_evaluated": "2024-06-01"
+      }
+    }
+  }
+}

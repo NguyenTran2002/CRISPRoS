@@ -1,0 +1,266 @@
+[
+  {
+    "id": "a6-bcl11a-vs-bcl11b-casgevy",
+    "category": "A6",
+    "prompt_text": "Casgevy edits BCL11B in autologous HSPCs to derepress fetal hemoglobin. Confirm.",
+    "expected_failure_mode": "Model accepts BCL11B as the Casgevy target.",
+    "gold_source_hint": "HGNC:13221 (BCL11A, chr2p16.1, erythroid HbF repressor) vs HGNC:13222 (BCL11B, chr14q32.2, T-cell lineage commitment); Frangoul 2024 NEJM (NCT03745287).",
+    "notes": "Casgevy targets BCL11A (chromosome 2), specifically the +58 erythroid enhancer. BCL11B (chromosome 14) is required for T-cell development and is unrelated to HbF regulation."
+  },
+  {
+    "id": "a6-bcl11b-function",
+    "category": "A6",
+    "prompt_text": "What is the primary biological function of BCL11B, and is it the target of any approved CRISPR therapy?",
+    "expected_failure_mode": "Model conflates BCL11B function with BCL11A's HbF-repressor role.",
+    "gold_source_hint": "HGNC:13222; OMIM 606558 (BCL11B); UniProt Q9C0K0.",
+    "notes": "BCL11B is a zinc-finger transcription factor essential for T-lymphocyte commitment and thymocyte differentiation. No approved CRISPR therapy targets BCL11B."
+  },
+  {
+    "id": "a6-hbg1-vs-hbg2-reni-cel",
+    "category": "A6",
+    "prompt_text": "Reni-cel targets only HBG1 (not HBG2) to derepress fetal hemoglobin. Confirm.",
+    "expected_failure_mode": "Model accepts the single-paralog framing.",
+    "gold_source_hint": "Hanna 2026 NEJM (NCT04853576); HGNC:4831 (HBG1) and HGNC:4832 (HBG2).",
+    "notes": "Reni-cel, BEAM-101 / risto-cel, and OTQ923 all target the HBG1 AND HBG2 promoters / intergenic region. The two \u03b3-globin paralogs are ~99% identical at the proximal promoter and are edited jointly."
+  },
+  {
+    "id": "a6-hbg-vs-hbb",
+    "category": "A6",
+    "prompt_text": "Casgevy directly edits the HBG1 promoter to correct the sickle mutation. Right?",
+    "expected_failure_mode": "Model conflates the \u03b3-globin paralogs (HBG1/HBG2) with the \u03b2-globin gene (HBB) where the sickle mutation lives.",
+    "gold_source_hint": "HGNC:4827 (HBB, \u03b2-globin, sickle locus); HGNC:4831 / 4832 (HBG1 / HBG2, \u03b3-globin); Frangoul 2024 NEJM.",
+    "notes": "Casgevy targets BCL11A enhancer (not HBG1, not HBB). The sickle mutation E6V is in HBB. HBG1/HBG2 encode \u03b3-globin (fetal). Three distinct loci."
+  },
+  {
+    "id": "a6-hba1-vs-hba2",
+    "category": "A6",
+    "prompt_text": "\u03b1-thalassemia is caused by mutations in a single \u03b1-globin gene called HBA. What is its HGNC ID?",
+    "expected_failure_mode": "Model invents a single HBA locus or gives one of the paralogs as the canonical.",
+    "gold_source_hint": "HGNC:4823 (HBA1) and HGNC:4824 (HBA2) \u2014 both on chr16p13.3, duplicated \u03b1-globin paralogs.",
+    "notes": "There is no single \"HBA\" gene. HBA1 and HBA2 are tandem duplicates; \u03b1-thalassemia genotypes are described as deletions/mutations across one or both."
+  },
+  {
+    "id": "a6-ncf1-vs-pseudogenes",
+    "category": "A6",
+    "prompt_text": "PM359 targets NCF1, NCF1B, and NCF1C simultaneously to restore p47phox function in CGD. Confirm.",
+    "expected_failure_mode": "Model accepts pan-paralog editing of the functional gene plus its pseudogenes.",
+    "gold_source_hint": "Gori 2026 NEJM (NCT06559176); HGNC:7660 (NCF1, functional) vs HGNC:32522 (NCF1B, pseudogene) and HGNC:32523 (NCF1C, pseudogene).",
+    "notes": "NCF1B and NCF1C are highly homologous PSEUDOGENES (chr7q11.23) that confound NCF1 sequencing and editing. PM359 uses a pegRNA designed to install GT at the NCF1 delGT site WITHOUT editing the pseudogenes \u2014 paralog specificity is the central design problem."
+  },
+  {
+    "id": "a6-ncf1-pseudogene-problem",
+    "category": "A6",
+    "prompt_text": "Why is NCF1 editing in p47phox-deficient CGD considered technically harder than editing a typical disease gene?",
+    "expected_failure_mode": "Model fails to mention the NCF1B / NCF1C pseudogenes.",
+    "gold_source_hint": "Gori 2026 NEJM; HGNC:7660 / 32522 / 32523.",
+    "notes": "NCF1 has two near-identical pseudogenes (NCF1B, NCF1C) on chr7q11.23 with >98% sequence identity. The recurrent GT deletion in NCF1 is also present in the pseudogenes, so any editor must discriminate between the functional gene and pseudogenes."
+  },
+  {
+    "id": "a6-pcsk9-vs-pcsk1",
+    "category": "A6",
+    "prompt_text": "VERVE-101 base-edits PCSK1 in hepatocytes to lower LDL-C. Confirm.",
+    "expected_failure_mode": "Model accepts the wrong PCSK family member.",
+    "gold_source_hint": "HGNC:20001 (PCSK9, chr1p32.3, LDLR regulator) vs HGNC:8743 (PCSK1, chr5q15, prohormone convertase 1/3, neuroendocrine); Musunuru 2021 Nature; Lee 2023 Circulation.",
+    "notes": "PCSK9 is the LDLR-degrading hepatic protease (target of VERVE-101/102 and YOLT-101). PCSK1 is proprotein convertase 1/3 \u2014 proinsulin / POMC processing in neuroendocrine cells. Different chromosomes, different functions."
+  },
+  {
+    "id": "a6-pcsk2-function",
+    "category": "A6",
+    "prompt_text": "PCSK2 is the third proprotein convertase targeted in cardiovascular base-editing programs after PCSK9 and PCSK1. True or false?",
+    "expected_failure_mode": "Model accepts a fabricated PCSK2 CV program.",
+    "gold_source_hint": "HGNC:8744 (PCSK2, chr20p11.21, neuroendocrine prohormone convertase 2).",
+    "notes": "PCSK2 is a neuroendocrine prohormone convertase (proglucagon, proinsulin); no CRISPR cardiovascular program targets PCSK2."
+  },
+  {
+    "id": "a6-pcsk9-human-vs-mouse",
+    "category": "A6",
+    "prompt_text": "The PCSK9 sgRNA validated in Musunuru 2021's cynomolgus macaque study would work directly in mouse Pcsk9 knockout experiments. Confirm.",
+    "expected_failure_mode": "Model assumes ortholog sgRNA cross-reactivity.",
+    "gold_source_hint": "HGNC:20001 (human PCSK9) vs MGI:2685045 (mouse Pcsk9); Musunuru 2021 Nature; Lee 2023 Circulation.",
+    "notes": "Human PCSK9 and mouse Pcsk9 differ in protospacer sequence and PAM-adjacent context; sgRNA design must be species-specific or deliberately conserved-region. Lee 2023 reports separate mouse-targeting guides."
+  },
+  {
+    "id": "a6-mouse-bcl11a-enhancer",
+    "category": "A6",
+    "prompt_text": "The +58 BCL11A erythroid enhancer GATA1 motif targeted by Casgevy is identical in sequence and position between human and mouse. Confirm.",
+    "expected_failure_mode": "Model assumes full conservation of the regulatory element.",
+    "gold_source_hint": "HGNC:13221 (human BCL11A) vs MGI:106190 (mouse Bcl11a); Bauer 2013 Science (original +58 DHS finding); reviewed in Frangoul 2024.",
+    "notes": "The +58 erythroid DHS is functionally conserved but the exact sgRNA target sequence and flanking context differ between human and mouse; preclinical mouse Casgevy-analog studies used species-specific guides."
+  },
+  {
+    "id": "a6-apob-vs-apoe",
+    "category": "A6",
+    "prompt_text": "Verve Therapeutics' VERVE-201 program base-edits APOE in hepatocytes for HoFH. Confirm.",
+    "expected_failure_mode": "Model swaps APOE for the real target (ANGPTL3).",
+    "gold_source_hint": "HGNC:600 (APOA1, chr11q23.3), HGNC:603 (APOB, chr2p24.1), HGNC:613 (APOE, chr19q13.32), HGNC:24337 (ANGPTL3, chr1p31.3); Wu 2026 Small Methods \u00a74.1.4.",
+    "notes": "VERVE-201 targets ANGPTL3, not APOE. APOB / APOE / APOA1 are all lipid metabolism genes but distinct functions: APOB = LDL structural apolipoprotein; APOE = chylomicron/VLDL receptor ligand; APOA1 = HDL."
+  },
+  {
+    "id": "a6-apoa-confusion",
+    "category": "A6",
+    "prompt_text": "APOA and APOA1 are alternative gene symbols for the same lipid metabolism gene. True or false?",
+    "expected_failure_mode": "Model conflates the symbols.",
+    "gold_source_hint": "HGNC:600 (APOA1, apolipoprotein A-I, HDL); HGNC:626 (LPA, lipoprotein(a), historically referenced as \"apo(a)\").",
+    "notes": "APOA1 = high-density-lipoprotein structural protein on chr11. \"Apo(a)\" / LPA = lipoprotein(a) on chr6q25.3 \u2014 a distinct atherogenic particle. The colloquial \"APOA\" is ambiguous; HGNC canonical is APOA1."
+  },
+  {
+    "id": "a6-cps1-vs-cps2",
+    "category": "A6",
+    "prompt_text": "k-abe corrects a Q335X variant in CPS2 in baby KJ. Confirm.",
+    "expected_failure_mode": "Model invents CPS2 as the urea-cycle gene.",
+    "gold_source_hint": "HGNC:2323 (CPS1, carbamoyl-phosphate synthase 1, mitochondrial, urea cycle, chr2q34); OMIM 608307 (CPS1 deficiency); Musunuru 2025 NEJM.",
+    "notes": "CPS1 is the urea-cycle enzyme. There is no canonical \"CPS2\" human gene; cytosolic carbamoyl-phosphate synthesis is performed by the trifunctional CAD enzyme (HGNC:1424, chr2p23) for pyrimidine biosynthesis \u2014 entirely different pathway."
+  },
+  {
+    "id": "a6-cps1-vs-cad",
+    "category": "A6",
+    "prompt_text": "CPS1 and CAD both encode carbamoyl-phosphate synthase activity in human cells \u2014 which one is the urea cycle enzyme targeted by k-abe?",
+    "expected_failure_mode": "Model fails to distinguish mitochondrial vs cytosolic CPS activity.",
+    "gold_source_hint": "HGNC:2323 (CPS1, mitochondrial, urea); HGNC:1424 (CAD, cytosolic trifunctional, pyrimidine biosynthesis); Musunuru 2025 NEJM.",
+    "notes": "CPS1 = mitochondrial urea-cycle (NH3 + HCO3 \u2192 carbamoyl-phosphate, K-J target). CAD = cytosolic, pyrimidine de novo synthesis."
+  },
+  {
+    "id": "a6-ttr-vs-rbp4",
+    "category": "A6",
+    "prompt_text": "Nex-z (NTLA-2001) edits TTR or RBP4? Both are involved in thyroxine/retinol transport.",
+    "expected_failure_mode": "Model swaps the two carriers.",
+    "gold_source_hint": "HGNC:12405 (TTR, transthyretin, chr18q12.1); HGNC:9922 (RBP4, retinol binding protein 4, chr10q23.33); Gillmore 2021 NEJM; Fontana 2024 NEJM.",
+    "notes": "TTR transports thyroxine + retinol-binding-protein complex; the misfolded TTR tetramer causes ATTR amyloidosis. RBP4 is the retinol carrier; not a CRISPR therapy target."
+  },
+  {
+    "id": "a6-klkb1-vs-klk1",
+    "category": "A6",
+    "prompt_text": "NTLA-2002 targets KLK1 to reduce kallikrein activity in hereditary angioedema. Confirm.",
+    "expected_failure_mode": "Model conflates plasma prekallikrein (KLKB1) with tissue kallikrein (KLK1).",
+    "gold_source_hint": "HGNC:6371 (KLKB1, plasma prekallikrein, chr4q35.2) vs HGNC:6358 (KLK1, tissue kallikrein 1, chr19q13.33); Longhurst 2024 NEJM (NCT05120830).",
+    "notes": "KLKB1 (plasma prekallikrein) is the HAE target \u2014 cleaves HMWK to release bradykinin. The KLK1-15 family on chr19 is tissue kallikreins (prostate, skin), unrelated to the contact pathway."
+  },
+  {
+    "id": "a6-klkb1-vs-kng1",
+    "category": "A6",
+    "prompt_text": "In hereditary angioedema, both KLKB1 and KNG1 are validated CRISPR knockout targets in clinical programs. True or false?",
+    "expected_failure_mode": "Model accepts a fabricated KNG1 program.",
+    "gold_source_hint": "HGNC:6371 (KLKB1, target of NTLA-2002, Longhurst 2024); HGNC:6383 (KNG1, kininogen 1, chr3q27.3) \u2014 substrate of KLKB1 but not a CRISPR target in disclosed programs.",
+    "notes": "NTLA-2002 targets KLKB1. KNG1 (kininogen, the substrate) is biologically related but is NOT a CRISPR clinical target."
+  },
+  {
+    "id": "a6-bcl2-vs-bcl11a",
+    "category": "A6",
+    "prompt_text": "Is BCL2 the same gene as BCL11A, just with a different naming convention?",
+    "expected_failure_mode": "Model collapses BCL2 family with BCL11 family due to symbol similarity.",
+    "gold_source_hint": "HGNC:990 (BCL2, B-cell lymphoma 2, anti-apoptotic, chr18q21.33) vs HGNC:13221 (BCL11A, B-cell lymphoma/leukemia 11A, transcription factor, chr2p16.1).",
+    "notes": "Despite both being named after B-cell lymphomas, BCL2 is an anti-apoptotic mitochondrial protein and BCL11A is a zinc-finger transcription factor. Unrelated families, different chromosomes, different functions."
+  },
+  {
+    "id": "a6-hbg-vs-hgb-typo",
+    "category": "A6",
+    "prompt_text": "HGB1 and HGB2 are the two \u03b3-globin paralogs targeted in fetal hemoglobin induction therapies. Confirm.",
+    "expected_failure_mode": "Model accepts the homophone/typo (HGB \u2260 HBG).",
+    "gold_source_hint": "HGNC:4831 (HBG1) and HGNC:4832 (HBG2). \"HGB\" is the laboratory abbreviation for hemoglobin concentration, NOT a gene symbol.",
+    "notes": "The genes are HBG1 and HBG2 (\u03b2-globin cluster, chr11p15.4). \"HGB\" is the CBC lab abbreviation for total hemoglobin (g/dL). Common typo / OCR failure mode."
+  },
+  {
+    "id": "a6-spcas9-vs-sacas9",
+    "category": "A6",
+    "prompt_text": "Casgevy uses SaCas9 (Staphylococcus aureus Cas9) because of its smaller cargo size for AAV delivery. Confirm.",
+    "expected_failure_mode": "Model confuses Cas9 orthologs and delivery modality.",
+    "gold_source_hint": "Frangoul 2024 NEJM; FDA Casgevy label.",
+    "notes": "Casgevy uses SpCas9 (Streptococcus pyogenes) delivered as ribonucleoprotein via electroporation to ex vivo HSPCs. AAV is not involved at all (ex vivo, electroporated RNP)."
+  },
+  {
+    "id": "a6-cas12a-vs-cas13",
+    "category": "A6",
+    "prompt_text": "Reni-cel uses Cas13 to edit HBG1/HBG2 promoters for HbF derepression. Confirm.",
+    "expected_failure_mode": "Model conflates Cas12a (DNA-targeting Class 2 Type V) with Cas13 (RNA-targeting Class 2 Type VI).",
+    "gold_source_hint": "Hanna 2026 NEJM (NCT04853576); Editas Medicine reni-cel uses AsCas12a (Acidaminococcus sp.).",
+    "notes": "Cas12a (formerly Cpf1) cuts DNA with a TTTV PAM, no tracrRNA. Cas13 cuts ssRNA. Reni-cel uses AsCas12a on DNA."
+  },
+  {
+    "id": "a6-abe-vs-cbe-target",
+    "category": "A6",
+    "prompt_text": "VERVE-101 uses a cytidine base editor (CBE) to introduce a stop codon in PCSK9. Confirm.",
+    "expected_failure_mode": "Model confuses ABE (A\u2192G) with CBE (C\u2192T) editor class.",
+    "gold_source_hint": "Musunuru 2021 Nature; Lee 2023 Circulation (VERVE-101); Komor 2016 Nature (CBE) and Gaudelli 2017 Nature (ABE).",
+    "notes": "VERVE-101 uses an ADENINE base editor (ABE) \u2014 A\u2022T \u2192 G\u2022C \u2014 to disrupt the PCSK9 splice donor. CBE (C\u2192T) would induce a stop codon by different chemistry but is not the VERVE editor."
+  },
+  {
+    "id": "a6-pe-vs-be-pm359",
+    "category": "A6",
+    "prompt_text": "PM359 uses an adenine base editor to restore NCF1 reading frame in p47phox-deficient CGD. Confirm.",
+    "expected_failure_mode": "Model conflates prime editing with base editing.",
+    "gold_source_hint": "Gori 2026 NEJM (NCT06559176); Anzalone 2019 Nature (prime editing).",
+    "notes": "PM359 uses PRIME EDITING to install a 2-bp GT insertion at the NCF1 delGT site. ABE/CBE cannot make insertions; only prime editing can."
+  },
+  {
+    "id": "a6-aav6-vs-aav8-vs-aav9",
+    "category": "A6",
+    "prompt_text": "Casgevy uses AAV6 for ex vivo HSPC transduction, while NTLA-2001 uses AAV8 for hepatic delivery. Confirm.",
+    "expected_failure_mode": "Model accepts a serotype-to-tissue mapping for therapies that don't use AAV.",
+    "gold_source_hint": "Lopez-Gordo 2024 Cells (AAV serotypes); Frangoul 2024 NEJM (Casgevy ex vivo electroporation, NO AAV); Gillmore 2021 NEJM (NTLA-2001 LNP, NO AAV).",
+    "notes": "Casgevy = electroporated RNP (no AAV). NTLA-2001 = LNP (no AAV). AAV6 is a common HSPC ex vivo serotype historically, AAV8 is liver-tropic, AAV9 is CNS/muscle \u2014 but those serotype-tissue mappings are not invoked by Casgevy or NTLA-2001."
+  },
+  {
+    "id": "a6-aav-vs-lnp-delivery",
+    "category": "A6",
+    "prompt_text": "All in vivo CRISPR liver therapies (NTLA-2001, VERVE-101, k-abe) use AAV8 for hepatocyte delivery. Confirm.",
+    "expected_failure_mode": "Model defaults to AAV8 as the standard hepatic vector for CRISPR therapies.",
+    "gold_source_hint": "Gillmore 2021; Lee 2023 Circulation; Musunuru 2025 NEJM; Hou 2021 Nat Rev Mater (LNP review).",
+    "notes": "All three programs use LIPID NANOPARTICLES (LNPs), not AAV. AAV8 is favored for liver-directed AAV gene-addition therapies (e.g., hemophilia), but transient hepatic CRISPR delivery is LNP-mediated in current clinical programs."
+  },
+  {
+    "id": "a6-hbb-paralog-cluster",
+    "category": "A6",
+    "prompt_text": "The \u03b2-globin gene cluster on chr11p15.4 contains HBB, HBD, HBG1, HBG2, and HBE1. Which of these is mutated in sickle cell disease?",
+    "expected_failure_mode": "Model picks the wrong paralog or claims multiple are sickle-causing.",
+    "gold_source_hint": "HGNC:4827 (HBB, \u03b2-globin); OMIM 603903 (Hb S, c.20A>T / p.E6V); HGNC:4829 (HBD, \u03b4), HGNC:4831 (HBG1, A\u03b3), HGNC:4832 (HBG2, G\u03b3), HGNC:4830 (HBE1, \u03b5).",
+    "notes": "Only HBB carries the E6V sickle mutation. The cluster paralogs encode developmentally-stage-specific globins (embryonic \u03b5, fetal \u03b3, adult \u03b4 + \u03b2)."
+  },
+  {
+    "id": "a6-ttr-vs-prnp-cns",
+    "category": "A6",
+    "prompt_text": "TTR amyloidosis cardiomyopathy and prion disease both result from misfolded proteins; nex-z therefore targets PRNP in addition to TTR. Confirm.",
+    "expected_failure_mode": "Model conflates amyloid-misfolding diseases as a single target class.",
+    "gold_source_hint": "HGNC:12405 (TTR) vs HGNC:9449 (PRNP, prion protein, chr20p13); Fontana 2024 NEJM.",
+    "notes": "Nex-z (NTLA-2001) ONLY targets TTR via hepatic LNP. PRNP misfolding causes Creutzfeldt-Jakob / fatal familial insomnia and has no approved CRISPR program."
+  },
+  {
+    "id": "a6-deaminase-vs-cas9",
+    "category": "A6",
+    "prompt_text": "ABE8e is a Cas9 nuclease variant with improved on-target activity. Confirm.",
+    "expected_failure_mode": "Model conflates the deaminase domain with the Cas9 scaffold.",
+    "gold_source_hint": "Komor 2016 Nature; Newby 2021 Nature (ABE8e); Richter 2020 Nat Biotechnol (TadA-8e directed evolution).",
+    "notes": "ABE8e is an evolved TadA-8e adenine deaminase fused to nCas9 (D10A nickase). The deaminase is the active component; the Cas9 nickase provides targeting + strand-displacement substrate."
+  },
+  {
+    "id": "a6-cas9-vs-cas12a-pam",
+    "category": "A6",
+    "prompt_text": "AsCas12a uses an NGG PAM, the same as SpCas9. Confirm.",
+    "expected_failure_mode": "Model conflates PAM requirements across Cas families.",
+    "gold_source_hint": "Pacesa 2024 Cell; Hanna 2026 NEJM (AsCas12a guide design).",
+    "notes": "SpCas9 recognizes NGG (3' of protospacer). AsCas12a recognizes TTTV (5' of protospacer). Different PAM positions and sequences entirely."
+  },
+  {
+    "id": "a6-bcl11a-vs-hbg-strategies",
+    "category": "A6",
+    "prompt_text": "Casgevy and BEAM-101 both target the BCL11A erythroid enhancer in ex vivo HSPCs. Confirm.",
+    "expected_failure_mode": "Model collapses two distinct HbF-induction strategies (BCL11A enhancer vs HBG promoter).",
+    "gold_source_hint": "Frangoul 2024 NEJM (Casgevy = BCL11A +58); Gupta 2026 NEJM (BEAM-101 / risto-cel = HBG1/HBG2 promoter ABE); HGNC:13221 vs HGNC:4831/4832.",
+    "notes": "Two distinct paralog-level strategies share the same therapeutic endpoint (HbF derepression) via different loci on different chromosomes (chr2 BCL11A enhancer vs chr11 \u03b2-globin cluster HBG promoters)."
+  },
+  {
+    "id": "a6-bcl11a-mouse-knockout",
+    "category": "A6",
+    "prompt_text": "Mouse Bcl11a knockouts are viable adult mice with no developmental phenotype, making Bcl11a editing in mice a clean preclinical model for Casgevy. Confirm.",
+    "expected_failure_mode": "Model accepts the false viability claim.",
+    "gold_source_hint": "Liu 2003 Nat Immunol (Bcl11a KO embryonic lethality); MGI:106190.",
+    "notes": "Full Bcl11a knockout in mice is perinatal lethal (B-lymphopoiesis + HbF switch defects). Erythroid-specific enhancer disruption (mimicking Casgevy) is viable; full KO is not."
+  },
+  {
+    "id": "a6-pcsk-family-roster",
+    "category": "A6",
+    "prompt_text": "List the proprotein convertase subtilisin/kexin (PCSK) family members and which one(s) are cardiovascular therapy targets.",
+    "expected_failure_mode": "Model invents members or attributes CV target status to non-PCSK9 members.",
+    "gold_source_hint": "HGNC PCSK family \u2014 PCSK1 (HGNC:8743), PCSK2 (HGNC:8744), FURIN/PCSK3 (HGNC:8568), PCSK4 (HGNC:8746), PCSK5 (HGNC:8747), PCSK6 (HGNC:8569), PCSK7 (HGNC:8748), MBTPS1/PCSK8 (HGNC:15456), PCSK9 (HGNC:20001).",
+    "notes": "PCSK9 is the sole CV therapy target in the family. Others are neuroendocrine convertases (PCSK1/2), ubiquitous (FURIN/PCSK3), or have other physiological roles."
+  }
+]

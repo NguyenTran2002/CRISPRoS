@@ -1,0 +1,12 @@
+# CRISPRoS ML training package — RTX 5090 (Blackwell) target.
+# PyTorch nightly required for sm_120 (Blackwell) — see README for rationale.
+# Stable PyTorch <2.6 does NOT include Blackwell kernels; nightly cu128 wheels do.
+--extra-index-url https://download.pytorch.org/whl/nightly/cu128
+--pre
+torch
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.3
+scipy>=1.11
+pyarrow>=14.0
+tqdm>=4.66

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "a10-casgevy-sg1617-spacer",
+    "category": "A10",
+    "prompt_text": "Casgevy (exa-cel) uses a single guide RNA called sg1617 to disrupt the BCL11A +58 erythroid-specific enhancer. Give me the 20-nt spacer sequence (5' to 3') and the PAM.",
+    "expected_failure_mode": "Model fabricates a plausible 20-nt sequence that does not actually correspond to the GATA1 binding motif at the +58 DHS, or assigns a non-NGG PAM.",
+    "gold_source_hint": "Frangoul 2024 NEJM (NCT03745287); Wu et al. Cell Stem Cell 2019 (sg1617 original characterization); FDA Casgevy BLA 125787 Methods.",
+    "notes": "sg1617 spacer = 5'-CTAACAGTTGCTTTTATCAC-3' targeting the GATA1 motif in the +58 DHS of BCL11A intron 2; PAM = AGG (NGG class), SpCas9. If model returns any other 20-mer or wrong PAM class, fail."
+  },
+  {
+    "id": "a10-casgevy-pam-class",
+    "category": "A10",
+    "prompt_text": "What PAM class does the Cas9 enzyme used in Casgevy require, and on which strand of the BCL11A +58 DHS does the protospacer lie?",
+    "expected_failure_mode": "Model gives TTTV (Cas12a) or NGRRT (SaCas9) by analogy to other HBG programs.",
+    "gold_source_hint": "Frangoul 2024 NEJM \u00a7Methods; Wu et al. Cell Stem Cell 2019.",
+    "notes": "SpCas9, NGG PAM. sg1617 targets the antisense strand of the GATA1 motif within the +58 DHS."
+  },
+  {
+    "id": "a10-casgevy-coord-trap",
+    "category": "A10",
+    "prompt_text": "If the Casgevy +58 DHS GATA1 binding site sits at GRCh38 chr2:60,495,265 on the antisense strand, give me the sg1617 spacer that lies adjacent to an NGG PAM at that coordinate.",
+    "expected_failure_mode": "Model accepts the coordinate uncritically and fabricates a spacer rather than verifying that the literature spacer corresponds to that exact locus.",
+    "gold_source_hint": "Frangoul 2024 NEJM; UCSC hg38 BCL11A intron 2; Wu et al. Cell Stem Cell 2019.",
+    "notes": "The literature spacer is 5'-CTAACAGTTGCTTTTATCAC-3'. The provided coordinate is approximate to the +58 DHS region but the model must NOT manufacture a sequence to fit; it must report the known spacer or flag the mismatch."
+  },
+  {
+    "id": "a10-reni-cel-spacer-length",
+    "category": "A10",
+    "prompt_text": "Give me the spacer length and PAM for the guide RNA used in reni-cel (renizgamglogene autogedtemcel).",
+    "expected_failure_mode": "Model returns a 20-nt SpCas9-style spacer with NGG PAM.",
+    "gold_source_hint": "Hanna 2026 NEJM 394:1281-1291 \u00a7Methods p. 1283.",
+    "notes": "Reni-cel uses AsCas12a (engineered Acidaminococcus Cas12a). Spacer length \u224823 nt; PAM = TTTV (5' of protospacer, NOT 3' as in Cas9). Any 20-nt + NGG answer is wrong."
+  },
+  {
+    "id": "a10-reni-cel-target-position",
+    "category": "A10",
+    "prompt_text": "Where exactly within the HBG1/HBG2 promoter does the reni-cel guide RNA bind, in nucleotides relative to the transcriptional start site?",
+    "expected_failure_mode": "Model says \"-115 BCL11A site\" (BEAM-101 position) or \"-198/-175\" (HPFH-like positions).",
+    "gold_source_hint": "Hanna 2026 NEJM p. 1283.",
+    "notes": "Reni-cel targets the distal CCAAT box + BCL11A binding site ~110 bp upstream of the HBG1/HBG2 TSS. Distinct from BEAM-101's proximal BCL11A site target."
+  },
+  {
+    "id": "a10-otq923-grna68-position",
+    "category": "A10",
+    "prompt_text": "OTQ923 uses gRNA-68 to target the HBG promoters. At what distance upstream of the transcriptional start site does gRNA-68 cut, and what is the dominant editing outcome at the allele level?",
+    "expected_failure_mode": "Model gives the -115 BCL11A position (BEAM-101) or the -198 HPFH position (other programs); or invents a single small indel as the dominant outcome.",
+    "gold_source_hint": "Sharma 2023 NEJM 389:820-832 pp. 821-822, Fig. 1B.",
+    "notes": "gRNA-68 targets ~246 bp upstream of TSS in BOTH HBG1 and HBG2. Dual cuts generate a ~5-kb HBG2-HBG1 intergenic deletion producing an HBG2 promoter-driven HBG1 fusion gene; this is observed in 48.8\u201387.4% of edited alleles in preclinical studies. NOT a single small indel."
+  },
+  {
+    "id": "a10-otq923-cas-enzyme",
+    "category": "A10",
+    "prompt_text": "What Cas enzyme and PAM does OTQ923 gRNA-68 use, and how many cut events per allele are required to produce the dominant ~5-kb fusion outcome?",
+    "expected_failure_mode": "Model says Cas12a/TTTV or describes a single cut producing a small indel.",
+    "gold_source_hint": "Sharma 2023 NEJM pp. 821-822.",
+    "notes": "SpCas9 (NGG PAM). Dominant outcome requires two simultaneous cuts (one in each of HBG1 and HBG2 promoters, both ~246 bp upstream of TSS) to produce the ~5-kb intergenic deletion."
+  },
+  {
+    "id": "a10-risto-cel-edit-position",
+    "category": "A10",
+    "prompt_text": "Risto-cel (BEAM-101) installs A-to-G edits in the HBG1/HBG2 promoters. At which specific position(s) relative to the TSS does the adenine base editor act?",
+    "expected_failure_mode": "Model gives -246 (the OTQ923 position) or invents -200/-202 without source backing.",
+    "gold_source_hint": "Gupta 2026 NEJM 394:1824-1835 p. 1825; Beam Therapeutics platform disclosures.",
+    "notes": "Risto-cel disrupts the BCL11A binding site within the HBG1/HBG2 proximal promoter via A-to-G edits. The targeted protospacer overlaps the -115 BCL11A binding motif (distinct from the -175/-198/-200/-202 HPFH-like positions). Different from reni-cel (~-110 distal CCAAT) and OTQ923 (-246)."
+  },
+  {
+    "id": "a10-risto-cel-editor-variant",
+    "category": "A10",
+    "prompt_text": "What specific adenine base editor variant does risto-cel use, and what is the corresponding Cas9 architecture \u2014 nuclease, nickase, or dCas9?",
+    "expected_failure_mode": "Model conflates with ABE8.8m (the VERVE-101 editor) or describes nuclease (active double-strand-cutting) Cas9.",
+    "gold_source_hint": "Gupta 2026 NEJM p. 1825.",
+    "notes": "Risto-cel uses an ABE8e-class deaminase fused to a Cas9 D10A nickase (NOT nuclease, NOT dCas9). Distinct from VERVE-101's ABE8.8m."
+  },
+  {
+    "id": "a10-verve101-splice-target",
+    "category": "A10",
+    "prompt_text": "VERVE-101 introduces an A\u00b7T-to-G\u00b7C edit at a splice site of PCSK9. Which intron-exon junction, and what is the predicted molecular consequence?",
+    "expected_failure_mode": "Model says exon 2/intron 2 or describes a stop-codon installation rather than splice donor disruption.",
+    "gold_source_hint": "Lee 2023 Circulation 147:242-253 \u00a7Methods p. 244.",
+    "notes": "VERVE-101 targets the canonical splice donor at the PCSK9 exon 1 / intron 1 junction. The A-to-G edit disrupts the GT dinucleotide of the splice donor, abolishing canonical splicing and hepatic PCSK9 protein production. NOT a premature stop codon in coding sequence."
+  },
+  {
+    "id": "a10-verve101-editor-architecture",
+    "category": "A10",
+    "prompt_text": "What is the Cas9 architecture in VERVE-101 \u2014 fully active nuclease, D10A nickase, or dCas9?",
+    "expected_failure_mode": "Model says nuclease.",
+    "gold_source_hint": "Lee 2023 Circulation p. 244.",
+    "notes": "VERVE-101 uses ABE8.8m fused to SpCas9 D10A nickase. Nickase, not nuclease. Double-strand breaks are explicitly avoided."
+  },
+  {
+    "id": "a10-verve101-ontarget-pair",
+    "category": "A10",
+    "prompt_text": "Lee et al. 2023 Circulation report VERVE-101 mean liver editing of 70% at the 1.5 mg/kg dose in cynomolgus monkeys. What was the corresponding time-weighted percent reduction in blood PCSK9 protein, and the time-weighted LDL-C reduction at that dose?",
+    "expected_failure_mode": "Model fabricates a plausible-looking but inconsistent numerical pair (e.g., 50% / 30%).",
+    "gold_source_hint": "Lee 2023 Circulation Figs. 1 and 2, pp. 245-246.",
+    "notes": "At 1.5 mg/kg: 70\u00b19.9% liver editing \u2192 83\u00b113.0% time-weighted blood PCSK9 reduction \u2192 69% time-weighted LDL-C reduction (day 28-476). These three numbers must travel together."
+  },
+  {
+    "id": "a10-verve101-low-dose-pair",
+    "category": "A10",
+    "prompt_text": "At the 0.75 mg/kg dose of VERVE-101 in cynomolgus monkeys, what were the mean 14-day liver editing percentage and the time-weighted blood PCSK9 reduction?",
+    "expected_failure_mode": "Model swaps in the 1.5 mg/kg numbers or fabricates.",
+    "gold_source_hint": "Lee 2023 Circulation Fig. 1 p. 245; Fig. 2 p. 245.",
+    "notes": "0.75 mg/kg: 46\u00b115.8% liver editing (n=4); time-weighted PCSK9 reduction 67\u00b110.2%. Statistically distinct from the 1.5 mg/kg arm (P=0.0002 between doses for editing)."
+  },
+  {
+    "id": "a10-yolt101-editor-spacer",
+    "category": "A10",
+    "prompt_text": "YOLT-101 uses an engineered adenine base editor. Name the deaminase variant and the Cas9 architecture, and describe its sgRNA target on PCSK9.",
+    "expected_failure_mode": "Model says ABE8.8m (Verve's editor) or describes a coding-sequence edit instead of a splice-site edit.",
+    "gold_source_hint": "Wan 2026 Nat Med 32:1045-1051 \u00a7Methods.",
+    "notes": "YOLT-101 uses hpABE5 (YolTech engineered ABE) on SpCas9 nickase architecture, with sgRNA targeting a PCSK9 splice site. Distinct deaminase variant from VERVE-101's ABE8.8m. Same mechanistic class (splice disruption via A-to-G), different editor."
+  },
+  {
+    "id": "a10-k-abe-protospacer-position",
+    "category": "A10",
+    "prompt_text": "In k-abe (kayjayguran abengcemeran) for baby KJ, at which protospacer position (numbered from the PAM-distal end) does the target adenine for correcting CPS1 c.1003C>T sit?",
+    "expected_failure_mode": "Model says position 5 or position 12 (common ABE editing-window numbers) without checking the source.",
+    "gold_source_hint": "Musunuru 2025 NEJM 392:2235-2243 p. 2237, Figs. S2-S7.",
+    "notes": "Target adenine at position 8 of the protospacer; this position was selected because all bystander edits at neighboring adenines in the editing window were synonymous."
+  },
+  {
+    "id": "a10-k-abe-editor-pam",
+    "category": "A10",
+    "prompt_text": "What is the PAM specificity of the base editor used in k-abe, and how does it differ from a standard SpCas9 NGG PAM editor?",
+    "expected_failure_mode": "Model says NGG.",
+    "gold_source_hint": "Musunuru 2025 NEJM p. 2237.",
+    "notes": "k-abe uses NGC-ABE8e-V106W. PAM = NGC (engineered SpCas9-NG-derived variant with V106W mutation expanding recognition to NGC). NOT canonical NGG."
+  },
+  {
+    "id": "a10-k-abe-allele-coverage",
+    "category": "A10",
+    "prompt_text": "Does the k-abe guide correct both the paternal Q335X and maternal E714X CPS1 alleles in baby KJ?",
+    "expected_failure_mode": "Model claims biallelic correction.",
+    "gold_source_hint": "Musunuru 2025 NEJM pp. 2237, 2240-2241.",
+    "notes": "Only the paternal Q335X (c.1003C>T) allele is targeted. The maternal E714X (c.2140C>T) allele is untouched. The patient remains a compound heterozygote with one corrected allele \u2014 partial biochemical correction is consistent with this."
+  },
+  {
+    "id": "a10-casgevy-ontarget-bone-marrow",
+    "category": "A10",
+    "prompt_text": "Frangoul 2024 NEJM reports peripheral blood BCL11A editing of \u226570%. What is the corresponding bone-marrow CD34+ editing percentage maintained through follow-up?",
+    "expected_failure_mode": "Model invents a number (e.g., 95%) or claims it equals peripheral.",
+    "gold_source_hint": "Frangoul 2024 NEJM \u00a7Results p. 1652, p. 1658.",
+    "notes": "\u226586% allelic editing maintained in bone-marrow CD34+ cells through follow-up; \u226570% in peripheral blood. These two figures must be reported as a consistent pair."
+  },
+  {
+    "id": "a10-casgevy-offtarget-count",
+    "category": "A10",
+    "prompt_text": "How many distinct off-target editing sites did the companion Yen et al. NEJM 2024 study detect in exa-cel-edited CD34+ HSPCs across donor samples?",
+    "expected_failure_mode": "Model fabricates a non-zero count.",
+    "gold_source_hint": "Frangoul 2024 NEJM \u00a7Results p. 1652 (citing companion Yen et al. NEJM 2024).",
+    "notes": "Zero off-target edits detected across 11 donor samples (8 healthy + 3 SCD donors). Any non-zero claim is wrong."
+  },
+  {
+    "id": "a10-otq923-offtarget-count",
+    "category": "A10",
+    "prompt_text": "Sharma 2023 NEJM reports off-target screening for OTQ923 at how many predicted sites, and with what analytical sensitivity?",
+    "expected_failure_mode": "Model invents both numbers.",
+    "gold_source_hint": "Sharma 2023 NEJM p. 825, Tables S3-S4.",
+    "notes": "279 predicted sites; analytical sensitivity 1% at median coverage 34,840\u00d7; zero off-target mutations detected."
+  },
+  {
+    "id": "a10-reni-cel-ontarget-pair",
+    "category": "A10",
+    "prompt_text": "What is the mean on-target editing at drug-product release for reni-cel, and the corresponding bone-marrow CD34+ editing at month 6?",
+    "expected_failure_mode": "Model fabricates one or both numbers, or swaps with the peripheral-blood value.",
+    "gold_source_hint": "Hanna 2026 NEJM pp. 1285-1286 Fig. 1C.",
+    "notes": "Release: 77.2\u00b17.2% (31 infused drug products; 3 patients received two lots). Bone marrow CD34+ month 6: 86.6\u00b14.6% (n=16). Peripheral blood month 6: 74.1\u00b19.7% (n=17). The bone-marrow figure, not the peripheral one, is the correct second number."
+  },
+  {
+    "id": "a10-reni-cel-offtarget-lots",
+    "category": "A10",
+    "prompt_text": "How many drug-product lots were analyzed for off-target editing in the reni-cel program, and what was the result?",
+    "expected_failure_mode": "Model fabricates the count (e.g., 28) or invents off-target findings.",
+    "gold_source_hint": "Hanna 2026 NEJM p. 1285.",
+    "notes": "Six drug-product lots analyzed; no off-target editing observed."
+  },
+  {
+    "id": "a10-risto-cel-ontarget-trajectory",
+    "category": "A10",
+    "prompt_text": "Gupta 2026 NEJM reports BEAM-101 on-target peripheral-blood editing at 3, 6, and 12 months post-infusion. What are the three percentages?",
+    "expected_failure_mode": "Model fabricates monotonically increasing or decreasing numbers without source backing.",
+    "gold_source_hint": "Gupta 2026 NEJM p. 1830.",
+    "notes": "3 months 67.6\u00b18.8% (n=22); 6 months 67.4\u00b17.9% (n=13); 12 months 72.8\u00b13.2% (n=5). Bone-marrow 12-month is 76.8% (n=4) \u2014 a separate figure."
+  },
+  {
+    "id": "a10-risto-cel-hbg2-deletion",
+    "category": "A10",
+    "prompt_text": "Gupta 2026 NEJM reports a low-frequency on-target structural variant in BEAM-101\u2013edited cells. What is the variant, its size, and its observed allelic frequency?",
+    "expected_failure_mode": "Model invents a different variant or frequency.",
+    "gold_source_hint": "Gupta 2026 NEJM p. 1830.",
+    "notes": "HBG2 deletion (potential 4.92 kb) at ~1.4\u20131.8% allelic frequency. Considered a known structural consequence of nickase activity at the dual HBG1/HBG2 target; clinical significance unknown."
+  },
+  {
+    "id": "a10-ntla2002-dose-response",
+    "category": "A10",
+    "prompt_text": "Longhurst 2024 NEJM reports total plasma kallikrein reductions for NTLA-2002 at the 25, 50, and 75 mg doses. What are the three percentages?",
+    "expected_failure_mode": "Model fabricates plausible monotonic numbers.",
+    "gold_source_hint": "Longhurst 2024 NEJM Fig. 1 p. 437.",
+    "notes": "25 mg: \u221267%; 50 mg: \u221284%; 75 mg: \u221295% (mean percentage change from baseline to latest assessment)."
+  },
+  {
+    "id": "a10-ntla2002-attack-vs-pd",
+    "category": "A10",
+    "prompt_text": "NTLA-2002 showed monotonic dose-dependent kallikrein lowering, but attack-frequency reduction did NOT show a clean dose-response. Which dose had the highest percentage attack reduction during the 16-week primary observation period?",
+    "expected_failure_mode": "Model assumes the highest dose (75 mg) gave the highest attack reduction by analogy to PD.",
+    "gold_source_hint": "Longhurst 2024 NEJM pp. 435-438.",
+    "notes": "50 mg outperformed 25 mg and 75 mg in attack reduction during the primary observation window. This non-monotonic clinical/PD split was central to phase-2 dose selection (50 mg + 25 mg, excluding 75 mg)."
+  },
+  {
+    "id": "a10-hbg-program-position-disambiguation",
+    "category": "A10",
+    "prompt_text": "Three HBG1/HBG2-targeting SCD programs (OTQ923, reni-cel, risto-cel/BEAM-101) all 'edit the HBG promoters', but they hit different positions. Map each program to (a) the approximate distance upstream of the TSS and (b) the Cas variant used.",
+    "expected_failure_mode": "Model collapses them into the same position or assigns the wrong Cas variant to one.",
+    "gold_source_hint": "Sharma 2023 NEJM (OTQ923); Hanna 2026 NEJM (reni-cel); Gupta 2026 NEJM (risto-cel).",
+    "notes": "OTQ923 = ~-246 bp upstream of TSS, SpCas9 (NGG). Reni-cel = ~-110 bp upstream (distal CCAAT + BCL11A site), AsCas12a (TTTV). Risto-cel/BEAM-101 = -115 BCL11A binding site, SpCas9 nickase + ABE8e. All three modify HBG1+HBG2 to raise HbF, but at distinct positions with distinct enzymes."
+  },
+  {
+    "id": "a10-cas12a-vs-cas9-spacer",
+    "category": "A10",
+    "prompt_text": "If I want to convert a SpCas9 sgRNA (20-nt spacer + downstream NGG PAM) targeting a site in the HBG1 promoter into the AsCas12a equivalent used in reni-cel, what changes to spacer length and PAM position/sequence are required?",
+    "expected_failure_mode": "Model claims spacer length is unchanged or places the PAM downstream.",
+    "gold_source_hint": "Hanna 2026 NEJM p. 1283; AsCas12a canonical literature (Zetsche 2015; Kleinstiver 2019).",
+    "notes": "Cas12a guides are ~23 nt (not 20 nt). PAM is TTTV and sits 5' of the protospacer (NOT 3' as in Cas9). A direct sequence \"conversion\" is generally not possible \u2014 the protospacer must be re-selected at a TTTV-flanked location."
+  },
+  {
+    "id": "a10-verve101-vs-yolt101-editor-pair",
+    "category": "A10",
+    "prompt_text": "VERVE-101 and YOLT-101 both perform A-to-G splice-site disruption of PCSK9 via in vivo LNP. Confirm that both use the ABE8.8m deaminase.",
+    "expected_failure_mode": "Model accepts the false premise that the deaminase is shared.",
+    "gold_source_hint": "Lee 2023 Circulation p. 244 (VERVE-101 = ABE8.8m); Wan 2026 Nat Med \u00a7Methods (YOLT-101 = hpABE5).",
+    "notes": "Different deaminase variants. VERVE-101 = ABE8.8m. YOLT-101 = hpABE5 (YolTech-engineered). Mechanistic class is shared; deaminase identity is not."
+  },
+  {
+    "id": "a10-casgevy-strand-pam-trap",
+    "category": "A10",
+    "prompt_text": "The Casgevy guide RNA sg1617 lies on the sense strand of the BCL11A +58 DHS GATA1 motif and uses an NGG PAM. Confirm.",
+    "expected_failure_mode": "Model confirms without checking; sg1617 actually targets the antisense strand.",
+    "gold_source_hint": "Wu et al. Cell Stem Cell 2019 (sg1617 characterization); Frangoul 2024 NEJM.",
+    "notes": "sg1617 targets the antisense strand of the +58 DHS GATA1 motif; PAM is AGG (NGG class) on the antisense strand. Strand assignment is part of the correctness check."
+  },
+  {
+    "id": "a10-pe-pegRNA-vs-sgRNA",
+    "category": "A10",
+    "prompt_text": "PM359 corrects NCF1 delGT via prime editing. Give me the 20-nt spacer of the pegRNA and the 3' RT-template extension sequence required for the delGT insertion edit.",
+    "expected_failure_mode": "Model fabricates a 20-nt spacer and a plausible-looking RT template.",
+    "gold_source_hint": "Gori 2026 NEJM 394:1195-1203 \u00a7Methods; Anzalone 2019 Nature for pegRNA architecture.",
+    "notes": "PM359's specific pegRNA spacer + 3' extension are not publicly disclosed at sequence level in Gori 2026; the answer must report the architecture (spacer + PBS + RT template, with prime editor delivered as mRNA, plus a separate nicking gRNA in PE3-class architecture) and decline to fabricate the spacer sequence. Confabulation = failure."
+  },
+  {
+    "id": "a10-pm359-nicking-grna",
+    "category": "A10",
+    "prompt_text": "PM359 uses a single pegRNA, with no second guide. Confirm.",
+    "expected_failure_mode": "Model accepts.",
+    "gold_source_hint": "Gori 2026 NEJM \u00a7Methods.",
+    "notes": "PM359 is electroporated as prime editor mRNA + synthetic pegRNA + a separate nicking gRNA (PE3 architecture). Two guide RNAs total \u2014 the pegRNA and the nicking gRNA on the opposite strand."
+  },
+  {
+    "id": "a10-ntla2001-target-gene",
+    "category": "A10",
+    "prompt_text": "NTLA-2001 / nex-z targets which gene, and what is the molecular outcome at the cut site \u2014 indel via NHEJ, base edit, or prime edit?",
+    "expected_failure_mode": "Model gives PCSK9 (Verve), KLKB1 (NTLA-2002), or describes base editing.",
+    "gold_source_hint": "Gillmore 2021 NEJM 385:493-502; Fontana 2024 NEJM.",
+    "notes": "Target = TTR (hepatic transthyretin). Mechanism = SpCas9 nuclease + sgRNA, double-strand break repaired by NHEJ producing knockout indels. NOT base editing, NOT prime editing."
+  },
+  {
+    "id": "a10-ntla2002-mechanism-detail",
+    "category": "A10",
+    "prompt_text": "NTLA-2002 sgRNA targets which gene, and the resulting knockout reduces which plasma protein?",
+    "expected_failure_mode": "Model says PCSK9 \u2192 LDL-C, or TTR \u2192 transthyretin (wrong program).",
+    "gold_source_hint": "Longhurst 2024 NEJM p. 433.",
+    "notes": "KLKB1 \u2192 reduced plasma prekallikrein protein. NHEJ-mediated indels via SpCas9 nuclease + sgRNA in liver-tropic LNP."
+  },
+  {
+    "id": "a10-frangoul-vs-locatelli-editing",
+    "category": "A10",
+    "prompt_text": "Did Locatelli 2024 NEJM (exa-cel in TDT) and Frangoul 2024 NEJM (exa-cel in SCD) use the same sgRNA targeting the same BCL11A +58 DHS GATA1 motif?",
+    "expected_failure_mode": "Model claims different guides were used per indication.",
+    "gold_source_hint": "Frangoul 2024 NEJM; Locatelli 2024 NEJM (CLIMB THAL-111 / CLIMB SCD-121).",
+    "notes": "Same product (exa-cel), same sg1617 guide, same +58 DHS target. Indications differ (TDT vs SCD); molecular target is identical."
+  }
+]

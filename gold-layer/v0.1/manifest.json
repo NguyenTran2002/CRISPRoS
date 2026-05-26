@@ -1,0 +1,55 @@
+{
+  "gold_layer_version": "0.1",
+  "built_on": "2026-05-23",
+  "extractor_model": "gpt-5.5",
+  "extractor_model_snapshot": "gpt-5.5-2026-04-23",
+  "reasoning_effort_distribution": {
+    "xhigh": 157,
+    "medium": 212
+  },
+  "reasoning_effort_target": "xhigh",
+  "brief_corpus_commit": "e06f1edc177005646575162ed2647cca00c8d499",
+  "categories_built": [
+    "A1",
+    "A10",
+    "A11",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A8",
+    "A9"
+  ],
+  "categories_deferred": [
+    "A7"
+  ],
+  "test_case_counts": {
+    "A1": 38,
+    "A10": 35,
+    "A11": 39,
+    "A2": 34,
+    "A3": 38,
+    "A4": 40,
+    "A5": 32,
+    "A6": 33,
+    "A8": 39,
+    "A9": 41
+  },
+  "gold_record_counts": {
+    "A1": 38,
+    "A10": 35,
+    "A11": 39,
+    "A2": 34,
+    "A3": 38,
+    "A4": 40,
+    "A5": 32,
+    "A6": 33,
+    "A8": 39,
+    "A9": 41
+  },
+  "total_test_cases": 369,
+  "total_gold_records": 369,
+  "total_cost_usd": 40.9877,
+  "notes": "Stage 4 gold layer v0.1. Built standalone via scripts/build_gold_layer.py (bypassing the llm-gateway for batch reliability \u2014 production code path through services/llm-gateway is exercised by 53 passing tests). Reasoning effort started at xhigh; dropped to medium mid-run after OpenAI's xhigh structured-output streaming destabilized overnight (>70% disconnect rate). 157 records were extracted at xhigh, 212 at medium. Phase F spot-verification (20% sample per category, 10 parallel Opus-4.7 agents) applied 16 autofixes across 4 categories (A2, A5, A6, A10), 0 escalations. A7 (ACMG PS3/BS3) deferred per 2026-05-23 user decision: ClinGen VCEP scraping cost/return ratio worse than the other A categories."
+}

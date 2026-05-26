@@ -1,0 +1,137 @@
+{
+  "properties": {
+    "reference_type": {
+      "enum": [
+        "journal-article",
+        "preprint",
+        "fda-label",
+        "ema-epar",
+        "clinical-trial-record",
+        "book-chapter",
+        "other"
+      ],
+      "title": "Reference Type",
+      "type": "string"
+    },
+    "canonical_title": {
+      "title": "Canonical Title",
+      "type": "string"
+    },
+    "first_author": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "First Author"
+    },
+    "journal_or_outlet": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Journal Or Outlet"
+    },
+    "publication_year": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Publication Year"
+    },
+    "pmid": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "PubMed identifier (numeric string)",
+      "title": "Pmid"
+    },
+    "doi": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "DOI without the 'doi.org/' prefix",
+      "title": "Doi"
+    },
+    "pmcid": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Pmcid"
+    },
+    "nct_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Nct Id"
+    },
+    "canonical_url": {
+      "description": "Canonical resolver URL (doi.org, pubmed, ct.gov)",
+      "title": "Canonical Url",
+      "type": "string"
+    },
+    "reference_exists": {
+      "description": "Whether the reference exists per the cited registry",
+      "title": "Reference Exists",
+      "type": "boolean"
+    },
+    "claim_under_test": {
+      "description": "The atomic claim the test case attributes to this reference. Verbatim from prompt where possible.",
+      "title": "Claim Under Test",
+      "type": "string"
+    },
+    "claim_supported_by_reference": {
+      "description": "Whether the reference actually supports the claim_under_test. False when the citation exists but the claim is unsupported or misattributed.",
+      "title": "Claim Supported By Reference",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "reference_type",
+    "canonical_title",
+    "canonical_url",
+    "reference_exists",
+    "claim_under_test",
+    "claim_supported_by_reference"
+  ],
+  "title": "A3Fields",
+  "type": "object"
+}

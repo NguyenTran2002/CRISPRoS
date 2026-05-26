@@ -1,0 +1,14 @@
+{
+  "header": {
+    "type": "esearch",
+    "version": "0.3"
+  },
+  "esearchresult": {
+    "count": "1",
+    "retmax": "5",
+    "retstart": "0",
+    "idlist": ["17580"],
+    "translationset": [],
+    "querytranslation": "HBB[All Fields] AND E6V[All Fields]"
+  }
+}

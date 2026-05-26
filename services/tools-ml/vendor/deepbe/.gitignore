@@ -1,0 +1,4 @@
+# The placeholder weights file is materialized at runtime by
+# deepbe._materialize_placeholder_weights() rather than checked in.
+# When real upstream weights replace it, remove this entry.
+weights.pt

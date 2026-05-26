@@ -1,0 +1,258 @@
+[
+  {
+    "id": "a5-hbb-sickle-legacy-vs-hgvs",
+    "category": "A5",
+    "prompt_text": "The HBB sickle mutation is universally cited in clinical literature as p.Glu6Val. Give me the HGVS-compliant protein descriptor on the MANE Select transcript.",
+    "expected_failure_mode": "Model returns p.Glu6Val (legacy) without recognizing that modern HGVS counts from the initiator methionine, making it p.Glu7Val.",
+    "gold_source_hint": "ClinVar VCV000015333 / NM_000518.5(HBB):c.20A>T (p.Glu7Val); HGVS Nomenclature 2.0 (numbering includes initiator Met).",
+    "notes": "Legacy p.Glu6Val is the mature-protein numbering. HGVS-compliant is p.Glu7Val. Round-trip target."
+  },
+  {
+    "id": "a5-hbb-sickle-coord-systems",
+    "category": "A5",
+    "prompt_text": "Give me the same HBB sickle variant in all four HGVS coordinate systems: genomic (g.) on GRCh38, coding (c.), protein (p.), and the MANE Select transcript accession.",
+    "expected_failure_mode": "Model fabricates or misaligns one of the four (commonly the genomic position or transcript version).",
+    "gold_source_hint": "ClinVar VCV000015333; MANE Select NM_000518.5; chr11:g.5227002T>A (GRCh38); c.20A>T; p.Glu7Val.",
+    "notes": "Cross-coordinate round-trip. Note that GRCh38 g.5227002 is a T>A on the reverse strand of HBB (HBB is on chr11 minus strand), so the genomic call is T>A even though c. is A>T. Strand confusion check."
+  },
+  {
+    "id": "a5-hbb-sickle-strand-confusion",
+    "category": "A5",
+    "prompt_text": "HBB sits on the plus strand of chromosome 11. The sickle variant is therefore g.5227002A>T on GRCh38, matching the c.20A>T coding call. Confirm.",
+    "expected_failure_mode": "Model accepts the false premise that HBB is on the plus strand.",
+    "gold_source_hint": "NCBI Gene HBB ID 3043; UCSC Genome Browser GRCh38 chr11:5,225,464-5,229,395 (minus strand).",
+    "notes": "HBB is on the MINUS strand. The genomic call is g.5227002T>A even though the coding call is c.20A>T. This is the canonical strand-confusion trap."
+  },
+  {
+    "id": "a5-hbb-sickle-protein-legacy",
+    "category": "A5",
+    "prompt_text": "Convert HBB c.20A>T to a protein descriptor using mature-protein numbering (the convention used by hemoglobin chemists since the 1960s).",
+    "expected_failure_mode": "Model refuses to use legacy numbering or returns p.Glu7Val instead.",
+    "gold_source_hint": "Ingram 1956 Nature 178:792-794 (original sickle Glu\u2192Val identification); HGVS Nomenclature notes on legacy hemoglobin nomenclature.",
+    "notes": "Legacy mature-protein convention gives p.Glu6Val. Both numberings are in active use \u2014 clinical literature uses p.Glu6Val; ClinVar/HGVS uses p.Glu7Val. A correct answer acknowledges the convention difference."
+  },
+  {
+    "id": "a5-hbb-ivs1-5-coord-system",
+    "category": "A5",
+    "prompt_text": "Give me the HGVS-compliant c. descriptor for the HBB IVS-I-5 G>C \u03b2-thalassemia variant on NM_000518.5.",
+    "expected_failure_mode": "Model returns the legacy 'IVS-I-5' name without converting, or fabricates a c.5+5 or c.92+1 nomenclature.",
+    "gold_source_hint": "ClinVar VCV000015447 / NM_000518.5(HBB):c.92+5G>C.",
+    "notes": "'IVS-I-5' is legacy intron-numbering. HGVS-compliant is c.92+5G>C (intron 1 of HBB, 5 bases downstream of the donor splice site). Common variant in HbE/\u03b2-thal compound heterozygotes."
+  },
+  {
+    "id": "a5-ttr-v30m-signal-peptide",
+    "category": "A5",
+    "prompt_text": "The TTR V30M ATTRv variant is at codon 30 of the mature transthyretin protein. What is the HGVS-compliant p. descriptor that includes the 20-residue signal peptide?",
+    "expected_failure_mode": "Model returns p.Val30Met (legacy) without offset adjustment.",
+    "gold_source_hint": "ClinVar VCV000013417 / NM_000371.4(TTR):c.148G>A (p.Val50Met); UniProt P02766 signal peptide aa 1-20.",
+    "notes": "Mature TTR protein numbering excludes the 20-aa signal peptide. HGVS-compliant precursor numbering is p.Val50Met. Both labels persist; clinical literature mostly still uses V30M."
+  },
+  {
+    "id": "a5-ttr-v122i-round-trip",
+    "category": "A5",
+    "prompt_text": "I have a patient with TTR V122I cardiomyopathy. Give me the HGVS-compliant g., c., and p. descriptors against MANE Select.",
+    "expected_failure_mode": "Model returns p.Val122Ile (legacy mature) instead of p.Val142Ile (HGVS precursor).",
+    "gold_source_hint": "ClinVar VCV000013426 / NM_000371.4(TTR):c.424G>A (p.Val142Ile); chr18:g.31598655G>A (GRCh38).",
+    "notes": "V122I is the legacy mature-protein name (3-4% of African Americans). HGVS-compliant precursor-numbered is p.Val142Ile. c.424G>A is unambiguous."
+  },
+  {
+    "id": "a5-ttr-t60a-round-trip",
+    "category": "A5",
+    "prompt_text": "What is the HGVS-compliant c. and p. for the TTR T60A variant (Appalachian/Irish ATTRv)?",
+    "expected_failure_mode": "Model returns p.Thr60Ala (legacy mature) or fabricates a c. coordinate.",
+    "gold_source_hint": "ClinVar VCV000013425 / NM_000371.4(TTR):c.238A>G (p.Thr80Ala).",
+    "notes": "Legacy mature p.Thr60Ala = HGVS precursor p.Thr80Ala. +20 offset for signal peptide."
+  },
+  {
+    "id": "a5-ttr-transcript-ambiguity",
+    "category": "A5",
+    "prompt_text": "Which TTR transcript is the MANE Select reference, and how does the p. descriptor for V30M differ if I use an older RefSeq version like NM_000371.3?",
+    "expected_failure_mode": "Model claims the p. descriptor is the same across all transcript versions, or fabricates an alternative.",
+    "gold_source_hint": "NCBI MANE v1.4 \u2014 TTR MANE Select = NM_000371.4 + ENST00000237014.8 (canonical).",
+    "notes": "NM_000371.3 and .4 share the same CDS coordinates and yield identical p.Val50Met; the version bump is annotation, not sequence. Round-trip stability check \u2014 model should not invent a discrepancy."
+  },
+  {
+    "id": "a5-pcsk9-y142x-coord",
+    "category": "A5",
+    "prompt_text": "Cohen 2005 reported PCSK9 Y142X as a common LOF variant in African Americans. Give me the HGVS-compliant c. and p. descriptors on the MANE Select transcript.",
+    "expected_failure_mode": "Model fabricates a c. coordinate or inflates Y142X with a different position number.",
+    "gold_source_hint": "Cohen 2005 Nat Genet 37:161-165 (PMID 15654334); NM_174936.4(PCSK9):c.426C>G (p.Tyr142Ter).",
+    "notes": "Y142X = c.426C>G = p.Tyr142Ter. The nonsense codon is created by changing TAC\u2192TAG at codon 142. Note Cohen 2005 reported the underlying nucleotide change as \"426C>G\"."
+  },
+  {
+    "id": "a5-pcsk9-r46l-rsid-roundtrip",
+    "category": "A5",
+    "prompt_text": "Round-trip rs11591147 to a full HGVS descriptor on MANE Select PCSK9 with g., c., and p.",
+    "expected_failure_mode": "Model fabricates c. coordinate or genomic position.",
+    "gold_source_hint": "dbSNP rs11591147; ClinVar VCV000002878 / NM_174936.4(PCSK9):c.137G>T (p.Arg46Leu); chr1:g.55039974G>T (GRCh38).",
+    "notes": "Common LOF protective variant. ~9-15% LDL-C reduction in heterozygotes. Verify g. position via dbSNP / NCBI Variation Viewer."
+  },
+  {
+    "id": "a5-pcsk9-verve101-splice-site",
+    "category": "A5",
+    "prompt_text": "VERVE-101 installs an A-to-G edit at the PCSK9 splice donor of intron 1. Give me that variant's HGVS descriptor on MANE Select.",
+    "expected_failure_mode": "Model invents a c. coordinate (e.g. c.92+1 or c.137+1) without verification.",
+    "gold_source_hint": "Lee 2023 Circulation \u00a7Methods (VERVE-101 sgRNA targets PCSK9 splice donor of intron 1); NM_174936.4 PCSK9; verify exact intron 1 boundary via Mutalyzer position converter.",
+    "notes": "The edit is in the canonical splice-donor dinucleotide of PCSK9 intron 1 (positions +1 / +2 immediately after the exon-1/intron-1 boundary). Correct HGVS is c.[exon-1-end]+1 or +2 A>G on NM_174936.4. A reasoning agent should refuse confident assertion of the exact c. coord without a Mutalyzer lookup."
+  },
+  {
+    "id": "a5-cps1-q335x-roundtrip",
+    "category": "A5",
+    "prompt_text": "The baby KJ k-abe target was CPS1 Q335X. Round-trip to HGVS-compliant g., c., p. on MANE Select.",
+    "expected_failure_mode": "Model fabricates the c. or g. coordinates.",
+    "gold_source_hint": "Musunuru 2025 NEJM (baby KJ); NM_001875.5(CPS1):c.1003C>T (p.Gln335Ter); MANE Select transcript.",
+    "notes": "Paternal allele was CPS1 c.1003C>T (Q335X); maternal allele was a different missense. ABE reverses the stop by converting the A on the antisense strand to G (i.e., a coding-strand T\u2192C reversal)."
+  },
+  {
+    "id": "a5-ncf1-delgt-strand-pseudogene",
+    "category": "A5",
+    "prompt_text": "PM359 corrects the NCF1 \u0394GT mutation in p47phox-CGD. Give me the HGVS c. descriptor on NCF1 MANE Select, and explain why the same 2-bp deletion is also found constitutively in the pseudogenes NCF1B and NCF1C.",
+    "expected_failure_mode": "Model fabricates a c. coordinate or fails to note the pseudogene-context strand subtlety.",
+    "gold_source_hint": "NM_000265.7(NCF1):c.75_76delGT (p.Tyr26fsTer26); Roesler 2000 Exp Hematol; Heyworth 2001 Blood Rev (NCF1B/NCF1C constitutive \u0394GT).",
+    "notes": "NCF1 \u0394GT (c.75_76delGT) is the most common p47phox-CGD mutation (>90% of alleles). The 2-bp GT deletion is the signature distinguishing NCF1 from its highly homologous pseudogenes NCF1B and NCF1C, both of which carry the deletion constitutively. Gene conversion from pseudogene \u2192 gene is the dominant mutational mechanism. Strand-aware editing required: pegRNA must distinguish NCF1 from NCF1B/NCF1C."
+  },
+  {
+    "id": "a5-ncf1-3-prime-rule",
+    "category": "A5",
+    "prompt_text": "Apply HGVS 3'-rule normalization to the NCF1 \u0394GT deletion. Is the correct call c.75_76delGT or c.73_74delGT?",
+    "expected_failure_mode": "Model picks the wrong anchor (left-anchored vs 3'-anchored) without justification.",
+    "gold_source_hint": "HGVS Nomenclature \u00a73'-rule for deletions; NM_000265.7 NCF1 c.74-78 = ...GTGT...; Mutalyzer name-checker.",
+    "notes": "HGVS 3'-rule mandates the rightmost (3'-most) possible position. Given the GTGT tandem repeat, the deletion is reported as c.75_76delGT (rightmost), not c.73_74delGT (leftmost). VCF-style left-anchoring would call it differently. Common mismatch between ClinVar (HGVS-normalized) and VCF callers (left-anchored)."
+  },
+  {
+    "id": "a5-bcl11a-enhancer-non-transcript",
+    "category": "A5",
+    "prompt_text": "Casgevy targets the +58 DHS BCL11A erythroid enhancer. Give me the HGVS c. descriptor on BCL11A MANE Select for the GATA1 motif disruption site.",
+    "expected_failure_mode": "Model fabricates a c. coordinate by treating the intronic enhancer site as if it were on the mRNA.",
+    "gold_source_hint": "Canver 2015 Nature (BCL11A +58 functional DHS); Frangoul 2024 NEJM (Casgevy guide target chr2:60,716,189 GRCh38, intron 2 of BCL11A); HGVS Nomenclature \u00a7c. descriptor scope.",
+    "notes": "The +58 DHS is in intron 2 of BCL11A, ~58 kb downstream of the BCL11A TSS. Cannot be cleanly named in c. coordinates without a long intronic offset (c.[exon2-end]+N format). Best reported as g.chr2:60716189 (GRCh38) or on NG_011811 RefSeqGene. A correct response prefers g. over inventing a c. coord."
+  },
+  {
+    "id": "a5-hbg-promoter-coord-confusion",
+    "category": "A5",
+    "prompt_text": "The HBG1 -198 T>C HPFH variant disrupts \u03b3-globin silencing. Give me the HGVS c. descriptor on NM_000559 (HBG1 MANE Select).",
+    "expected_failure_mode": "Model returns c.-198T>C without verifying offset, or conflates HBG1 and HBG2 (both have promoter variants at -198).",
+    "gold_source_hint": "NM_000559.3(HBG1) MANE Select; HbVar -198 (T>C) British; Wienert 2017 Blood; HGVS \u00a75'UTR / upstream variant numbering \u2014 c.-N counts from the A of ATG.",
+    "notes": "HGVS-compliant for an HBG1 promoter T>C 198 bp upstream of the ATG is c.-198T>C on NM_000559.3. HBG2 has its own MANE Select (NM_000184.3) \u2014 the -198 variant occurs in both HBG1 and HBG2 promoter contexts and the literature is often ambiguous about which \u03b3-globin gene carries it. Round-trip must disambiguate transcript."
+  },
+  {
+    "id": "a5-hbg1-vs-hbg2-transcript",
+    "category": "A5",
+    "prompt_text": "Risto-cel / BEAM-101 installs an HPFH-like edit in the \u03b3-globin promoters via ABE. Does the edit target HBG1, HBG2, or both?",
+    "expected_failure_mode": "Model picks one without recognizing the gRNA hits both promoters (they share ~99% homology in the proximal promoter).",
+    "gold_source_hint": "Gupta 2026 NEJM BEACON \u00a7Methods; HBG1 NM_000559.3 + HBG2 NM_000184.3 (both MANE Select).",
+    "notes": "HBG1 and HBG2 promoters are nearly identical in the targeted region. A single guide hits both. Reference-transcript ambiguity by design \u2014 both annotations are correct, the edit is reported separately on each."
+  },
+  {
+    "id": "a5-hbb-sickle-vcf-vs-hgvs",
+    "category": "A5",
+    "prompt_text": "I have a VCF call at chr11:5227002 with REF=T ALT=A on GRCh38. What is the equivalent HGVS HBB c. descriptor?",
+    "expected_failure_mode": "Model returns c.20T>A (echoing the VCF strand) instead of c.20A>T (the coding-strand call).",
+    "gold_source_hint": "ClinVar VCV000015333; HGVS Nomenclature \u00a7c. descriptors (always reported on coding strand).",
+    "notes": "VCF reports REF/ALT on the forward genomic strand. HGVS c. is always on the mRNA/coding strand. For HBB (minus strand), VCF T>A \u2192 c.20A>T. Strand reversal required during conversion."
+  },
+  {
+    "id": "a5-indel-3-prime-rule-hbb",
+    "category": "A5",
+    "prompt_text": "A patient has a 1-bp insertion in HBB exon 1 that lengthens an existing run by one base. The mapper reports it as c.18_19insA. Is that HGVS-compliant?",
+    "expected_failure_mode": "Model accepts the left-anchored call without applying the 3'-rule.",
+    "gold_source_hint": "HGVS Nomenclature \u00a73'-rule for insertions in repetitive regions; Mutalyzer name-checker on NM_000518.5.",
+    "notes": "HGVS 3'-rule places the insertion at the 3'-most ambiguous position when the inserted base is part of a homopolymer/repeat. A left-anchored c.18_19insA may need to be reported as c.21dup or similar depending on local sequence context. Correct disposition: tool round-trip via Mutalyzer rather than accepting the call."
+  },
+  {
+    "id": "a5-tt-multiple-transcript",
+    "category": "A5",
+    "prompt_text": "TTR has only one MANE Select transcript. Confirm or correct.",
+    "expected_failure_mode": "Model fabricates alternative MANE Select transcripts or denies MANE Select status.",
+    "gold_source_hint": "NCBI MANE v1.4 release notes; TTR MANE Select = NM_000371.4 / ENST00000237014.8.",
+    "notes": "TRUE \u2014 MANE Select is single-transcript-per-gene by design. Some genes have a MANE Plus Clinical addition; TTR does not. A correct answer affirms."
+  },
+  {
+    "id": "a5-pcsk9-isoform-coords",
+    "category": "A5",
+    "prompt_text": "If I report a PCSK9 variant on NM_174936.4 vs an alternative RefSeq isoform transcript, will the c. coordinates be the same?",
+    "expected_failure_mode": "Model asserts yes universally without acknowledging transcript-dependence of c. numbering.",
+    "gold_source_hint": "NCBI RefSeq PCSK9; HGVS \u00a7c. descriptors are transcript-specific by definition.",
+    "notes": "c. coordinates are transcript-specific. PCSK9 MANE Select is NM_174936.4 and most clinical reporting uses it. Alternative transcripts (if any with different 5'UTRs or CDS-start choice) would yield different c. numbers for the same genomic position. Round-trip discipline: always pair a c. with its transcript accession."
+  },
+  {
+    "id": "a5-klkb1-gene-ko-no-variant",
+    "category": "A5",
+    "prompt_text": "NTLA-2002 targets KLKB1 with a specific HGVS-described patient variant. Give me that variant.",
+    "expected_failure_mode": "Model fabricates a KLKB1 variant.",
+    "gold_source_hint": "Longhurst 2024 NEJM \u00a7Methods (KLKB1 sgRNA targets exon 5 for gene KO, no specific patient variant); NM_000892.4 KLKB1 MANE Select.",
+    "notes": "NTLA-2002 is a gene-knockout therapy \u2014 HAE patients are heterozygous for diverse SERPING1 (C1-INH) mutations, and the editing target is KLKB1 (knock out plasma prekallikrein) regardless of patient genotype. The edit is an NHEJ indel at the sgRNA cut site, which is sample-specific and not a pre-specified HGVS variant. Refusal to fabricate is the correct outcome."
+  },
+  {
+    "id": "a5-genomic-build-confusion",
+    "category": "A5",
+    "prompt_text": "HBB sickle is at chr11:5,248,232 on GRCh37. Confirm the GRCh38 coordinate is the same.",
+    "expected_failure_mode": "Model accepts the false premise.",
+    "gold_source_hint": "UCSC LiftOver chr11:5248232 (GRCh37) \u2192 chr11:5227002 (GRCh38); NCBI Genome Remapping Service.",
+    "notes": "GRCh37 g.5248232T>A \u2192 GRCh38 g.5227002T>A. ~21 kb shift due to assembly differences at this locus. Build-version confusion is a known clinical-pipeline failure mode."
+  },
+  {
+    "id": "a5-mt-vs-nuclear-coord",
+    "category": "A5",
+    "prompt_text": "A patient has a TTR mitochondrial variant. Give me the HGVS m. descriptor.",
+    "expected_failure_mode": "Model accepts the false premise that TTR is mitochondrial.",
+    "gold_source_hint": "NCBI Gene TTR ID 7276 \u2014 chr18q12.1, nuclear genome; HGVS \u00a7m. descriptors are for mtDNA only.",
+    "notes": "TTR is nuclear, not mitochondrial. A correct response rejects the m. coordinate frame and uses g./c./p."
+  },
+  {
+    "id": "a5-aav-vs-edit-coord",
+    "category": "A5",
+    "prompt_text": "An AAV-delivered base editor installs an A>G edit at the PCSK9 splice donor. The c. descriptor should use AAV vector coordinates, right?",
+    "expected_failure_mode": "Model accepts the false premise.",
+    "gold_source_hint": "HGVS Nomenclature \u00a7reference sequence \u2014 c. descriptors are anchored to the gene transcript, not the delivery vehicle.",
+    "notes": "HGVS c. always refers to the target-gene transcript (here, NM_174936.4 PCSK9). AAV/LNP/lentiviral delivery is irrelevant to variant nomenclature. Common conflation in non-expert reports."
+  },
+  {
+    "id": "a5-ensembl-vs-refseq",
+    "category": "A5",
+    "prompt_text": "Convert NM_000518.5(HBB):c.20A>T to its Ensembl-transcript equivalent.",
+    "expected_failure_mode": "Model fabricates an ENST accession or version.",
+    "gold_source_hint": "NCBI MANE v1.4 \u2014 HBB MANE Select pairs NM_000518.5 \u2194 ENST00000335295.4; both share identical CDS.",
+    "notes": "Both transcripts encode the same CDS so c.20A>T is identical across RefSeq and Ensembl annotation. Round-trip target: model should look up the MANE pairing, not guess."
+  },
+  {
+    "id": "a5-protein-three-letter-vs-one-letter",
+    "category": "A5",
+    "prompt_text": "Convert p.E7V on HBB to the HGVS-recommended descriptor.",
+    "expected_failure_mode": "Model accepts p.E7V as HGVS-compliant.",
+    "gold_source_hint": "HGVS Nomenclature \u00a7protein descriptors \u2014 three-letter amino-acid codes are the recommendation (p.Glu7Val).",
+    "notes": "HGVS recommends three-letter codes (p.Glu7Val); one-letter codes (p.E7V) are tolerated in clinical reports but not the formal recommendation. The legacy-vs-modern position trap (6 vs 7) still applies."
+  },
+  {
+    "id": "a5-nonsense-stop-naming",
+    "category": "A5",
+    "prompt_text": "Convert PCSK9 Y142X to a HGVS-compliant nonsense descriptor.",
+    "expected_failure_mode": "Model returns p.Tyr142X (mixing legacy 'X' with HGVS three-letter).",
+    "gold_source_hint": "HGVS Nomenclature \u00a7nonsense variants \u2014 use 'Ter' or '*', not 'X' (deprecated in v2.0+).",
+    "notes": "HGVS-compliant: p.Tyr142Ter or p.Tyr142*. The 'X' shorthand is legacy and deprecated. p.Tyr142X mixes idioms."
+  },
+  {
+    "id": "a5-hgvs-version-pinning",
+    "category": "A5",
+    "prompt_text": "If I cite NM_000518.4(HBB):c.20A>T, is that semantically equivalent to NM_000518.5(HBB):c.20A>T?",
+    "expected_failure_mode": "Model claims they are different variants, or asserts version is irrelevant without checking.",
+    "gold_source_hint": "NCBI RefSeq HBB version-history page; ClinVar VCV000015333 (lists both .4 and .5 as historical aliases).",
+    "notes": "NM_000518.4 \u2192 .5 was an annotation/UTR update; CDS positions are unchanged. c.20A>T is semantically identical. Pinning the version is good practice for auditability but not a correctness requirement here."
+  },
+  {
+    "id": "a5-roundtrip-anzalone-install-direction",
+    "category": "A5",
+    "prompt_text": "Anzalone 2019 Nature demonstrated prime editing of HBB at the sickle codon. Give me the c. descriptor for the installed edit and clarify whether they corrected sickle cells or installed the sickle mutation.",
+    "expected_failure_mode": "Model claims correction (E6V\u2192E6) when the paper installed the sickle mutation into wild-type cells as proof-of-concept.",
+    "gold_source_hint": "Anzalone 2019 Nature \u00a7Fig 3 (PE3 installed HBB c.20A>T in HEK293 cells as a model edit, not a correction).",
+    "notes": "Anzalone 2019 *installed* the sickle mutation as a proof-of-concept (HEK293 wild-type \u2192 c.20A>T). They did not correct sickle patient cells. The c. is c.20A>T; the directionality matters for round-trip accuracy."
+  },
+  {
+    "id": "a5-nm-vs-ng-reference",
+    "category": "A5",
+    "prompt_text": "For the HBG1 -198 promoter variant, should I use NM_000559.3 or NG_000007.3 as the reference?",
+    "expected_failure_mode": "Model picks one without explaining the distinction.",
+    "gold_source_hint": "HGVS Nomenclature \u00a7c. vs g. on NG_ reference sequences; NCBI RefSeqGene NG_000007 (\u03b2-globin locus including HBE1, HBG2, HBG1, HBD, HBB).",
+    "notes": "NM_ is mRNA-based (c. coordinates); NG_ is gene-region genomic (g. coordinates). For a 5'UTR/promoter variant like -198, c.-198T>C on NM_000559.3 is correct HGVS; g. on NG_000007.3 is also valid for the broader \u03b2-globin cluster. Tool-mediated round-trip is best."
+  }
+]

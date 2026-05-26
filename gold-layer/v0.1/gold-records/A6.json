@@ -1,0 +1,1153 @@
+[
+  {
+    "test_case_id": "a6-hba1-vs-hba2",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "HBA1 and HBA2",
+      "canonical_hgnc_id": "HGNC:4823; HGNC:4824",
+      "canonical_omim": null,
+      "canonical_uniprot": null,
+      "canonical_chromosome": "16p13.3",
+      "canonical_function": "There is no single human HBA locus; human \u03b1-globin is encoded by the tandem duplicated paralogs HBA1 and HBA2, which encode hemoglobin \u03b1-chain subunits and are both implicated in \u03b1-thalassemia genotypes.",
+      "confounders": [
+        {
+          "symbol": "HBA1",
+          "distinguishing_fact": "HBA1 is one of the two human \u03b1-globin paralogs at 16p13.3, not a generic single HBA gene."
+        },
+        {
+          "symbol": "HBA2",
+          "distinguishing_fact": "HBA2 is the other tandem human \u03b1-globin paralog at 16p13.3, not a generic single HBA gene."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "hgnc",
+      "source_url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4823",
+      "source_fetched_on": "2026-05-23T10:04:09Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cApproved symbol HBA1\u201d ... \u201cHGNC ID HGNC:4823\u201d ... \u201cApproved symbol HBA2\u201d ... \u201cHGNC ID HGNC:4824\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.072071,
+    "extracted_on": "2026-05-23T10:04:09Z"
+  },
+  {
+    "test_case_id": "a6-bcl11b-function",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "BCL11B",
+      "canonical_hgnc_id": "HGNC:13222",
+      "canonical_omim": "606558",
+      "canonical_uniprot": "Q9C0K0",
+      "canonical_chromosome": "14q32.2",
+      "canonical_function": "BCL11B encodes a C2H2 zinc-finger transcription factor that is a key regulator of T-cell lineage commitment, thymocyte differentiation, and survival; no approved CRISPR therapy targets BCL11B.",
+      "confounders": [
+        {
+          "symbol": "BCL11A",
+          "distinguishing_fact": "BCL11A is the paralog commonly associated with fetal hemoglobin repression and is the BCL11-family gene whose erythroid enhancer is edited by the approved CRISPR therapy exagamglogene autotemcel/Casgevy; this is distinct from BCL11B."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/Q9C0K0",
+      "source_fetched_on": "2026-05-23T10:04:17Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cKey regulator of both differentiation and survival during thymocyte development. Controls the development and maintenance of various T-cell subsets.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.086371,
+    "extracted_on": "2026-05-23T10:04:17Z"
+  },
+  {
+    "test_case_id": "a6-bcl11a-vs-bcl11b-casgevy",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "BCL11A",
+      "canonical_hgnc_id": "HGNC:13221",
+      "canonical_omim": "OMIM:606557",
+      "canonical_uniprot": "Q9H165",
+      "canonical_chromosome": "2p16.1",
+      "canonical_function": "BCL11A is the human erythroid fetal-hemoglobin repressor targeted by Casgevy/exa-cel at its erythroid-specific enhancer in autologous CD34+ HSPCs to derepress HbF production.",
+      "confounders": [
+        {
+          "symbol": "BCL11B",
+          "distinguishing_fact": "BCL11B is a distinct human paralog on chromosome 14q32.2 involved in T-cell lineage commitment/development, not the Casgevy fetal-hemoglobin regulatory target."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309676",
+      "source_fetched_on": "2026-05-23T10:04:24Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cExa-cel is a nonviral cell therapy designed to reactivate fetal hemoglobin synthesis through CRISPR-Cas9 editing of the erythroid-specific enhancer region of BCL11A in autologous CD34+ hematopoietic stem and progenitor cells.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.102516,
+    "extracted_on": "2026-05-23T10:04:24Z"
+  },
+  {
+    "test_case_id": "a6-ncf1-vs-pseudogenes",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "NCF1",
+      "canonical_hgnc_id": "HGNC:7660",
+      "canonical_omim": "OMIM:608512",
+      "canonical_uniprot": "P14598",
+      "canonical_chromosome": "7q11.23",
+      "canonical_function": "NCF1 encodes p47phox, a cytosolic organizer subunit of the phagocyte NADPH oxidase complex required for respiratory-burst superoxide production.",
+      "confounders": [
+        {
+          "symbol": "NCF1B",
+          "distinguishing_fact": "NCF1B is a highly homologous human pseudogene at 7q11.23; unlike NCF1, it is not the functional protein-coding p47phox locus."
+        },
+        {
+          "symbol": "NCF1C",
+          "distinguishing_fact": "NCF1C is a highly homologous human pseudogene at 7q11.23; unlike NCF1, it is not the functional protein-coding p47phox locus."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T10:04:29Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNCF1 is flanked by the pseudogenes NCF1B and NCF1C, which have more than 99% sequence identity with NCF1.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.11870599999999999,
+    "extracted_on": "2026-05-23T10:04:29Z"
+  },
+  {
+    "test_case_id": "a6-hbg1-vs-hbg2-reni-cel",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "HBG1",
+      "canonical_hgnc_id": "HGNC:4831",
+      "canonical_omim": "OMIM:142200",
+      "canonical_uniprot": "P69891",
+      "canonical_chromosome": "11p15.4",
+      "canonical_function": "HBG1 encodes the A-gamma globin chain, one of the fetal hemoglobin (HbF) \u03b3-globin subunits; in reni-cel, HBG1 is not targeted alone because the editing strategy targets both HBG1 and HBG2 promoter regions to derepress HbF.",
+      "confounders": [
+        {
+          "symbol": "HBG2",
+          "distinguishing_fact": "HBG2 is the separate G-gamma globin paralog (HGNC:4832; UniProt P69892; OMIM:142250) in the same \u03b2-globin cluster, and reni-cel targets the HBG1 and HBG2 promoters jointly rather than excluding HBG2."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T10:04:31Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCRISPR-Cas12a Gene Editing of HBG1 and HBG2 Promoters to Treat Sickle Cell Disease\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.11816099999999999,
+    "extracted_on": "2026-05-23T10:04:31Z"
+  },
+  {
+    "test_case_id": "a6-ncf1-pseudogene-problem",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "NCF1",
+      "canonical_hgnc_id": "HGNC:7660",
+      "canonical_omim": "OMIM:608512",
+      "canonical_uniprot": "UniProtKB:P14598",
+      "canonical_chromosome": "7q11.23",
+      "canonical_function": "NCF1 encodes p47phox, a cytosolic regulatory subunit of the phagocyte NADPH oxidase complex required for neutrophil oxidative burst and microbial killing.",
+      "confounders": [
+        {
+          "symbol": "NCF1B",
+          "distinguishing_fact": "NCF1B is a highly homologous NCF1 pseudogene at 7q11.23; its near-identity and shared delGT sequence make it a key off-target/allelic confounder for editors aimed at functional NCF1."
+        },
+        {
+          "symbol": "NCF1C",
+          "distinguishing_fact": "NCF1C is a second highly homologous NCF1 pseudogene at 7q11.23; like NCF1B, it can carry the same delGT sequence context, complicating discrimination from functional NCF1."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T10:04:35Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNCF1 is flanked by pseudogenes NCF1B and NCF1C with >99% sequence identity\u2026 Prime editing was designed to convert delGT to GTGT in NCF1 or its pseudogenes or both without double-strand breaks.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.094191,
+    "extracted_on": "2026-05-23T10:04:35Z"
+  },
+  {
+    "test_case_id": "a6-pcsk9-vs-pcsk1",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "PCSK9",
+      "canonical_hgnc_id": "HGNC:20001",
+      "canonical_omim": "OMIM:607786",
+      "canonical_uniprot": "Q8NBP7",
+      "canonical_chromosome": "1p32.3",
+      "canonical_function": "PCSK9 encodes a secreted proprotein convertase that regulates plasma LDL cholesterol by promoting LDL receptor degradation; VERVE-101 targets PCSK9 in hepatocytes, not PCSK1.",
+      "confounders": [
+        {
+          "symbol": "PCSK1",
+          "distinguishing_fact": "PCSK1 (HGNC:8743) is on chromosome 5q15 and encodes proprotein convertase 1/3, a neuroendocrine prohormone-processing enzyme, not the hepatic LDL receptor regulator targeted by VERVE-101."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T10:04:38Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "VERVE-101 consists of mRNA encoding adenine base editor version 8.8m (ABE8.8m) and a guide RNA targeting a splice donor site at the junction of exon 1 and intron 1 of PCSK9, coencapsulated in a lipid nanoparticle."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.08677099999999999,
+    "extracted_on": "2026-05-23T10:04:38Z"
+  },
+  {
+    "test_case_id": "a6-hbg-vs-hbb",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "HBB",
+      "canonical_hgnc_id": "HGNC:4827",
+      "canonical_omim": "OMIM:141900",
+      "canonical_uniprot": "P68871",
+      "canonical_chromosome": "11p15.4",
+      "canonical_function": "Encodes the beta subunit of adult hemoglobin; the sickle-cell HbS variant is an HBB variant, not an HBG1/HBG2 promoter variant.",
+      "confounders": [
+        {
+          "symbol": "HBG1",
+          "distinguishing_fact": "HBG1 encodes \u03b3-globin (A\u03b3), a fetal hemoglobin subunit; it is a paralog in the \u03b2-globin locus, but it is not the \u03b2-globin gene carrying the sickle mutation."
+        },
+        {
+          "symbol": "HBG2",
+          "distinguishing_fact": "HBG2 encodes \u03b3-globin (G\u03b3), another fetal hemoglobin subunit; it is distinct from HBB and does not encode the HbS sickle \u03b2-globin variant."
+        },
+        {
+          "symbol": "BCL11A",
+          "distinguishing_fact": "BCL11A is not a globin gene; Casgevy/exa-cel edits an erythroid-specific enhancer of BCL11A to increase fetal hemoglobin, rather than correcting HBB or directly editing HBG1/HBG2 promoters."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309676",
+      "source_fetched_on": "2026-05-23T10:04:43Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cExa-cel is a nonviral cell therapy designed to reactivate fetal hemoglobin synthesis through CRISPR-Cas9 editing of the erythroid-specific enhancer region of BCL11A in autologous CD34+ hematopoietic stem and progenitor cells.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.13669099999999998,
+    "extracted_on": "2026-05-23T10:04:43Z"
+  },
+  {
+    "test_case_id": "a6-pcsk2-function",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "PCSK2",
+      "canonical_hgnc_id": "HGNC:8744",
+      "canonical_omim": "OMIM:162151",
+      "canonical_uniprot": "UniProtKB:P16519",
+      "canonical_chromosome": "20p12.1",
+      "canonical_function": "PCSK2 encodes human proprotein convertase subtilisin/kexin type 2, a neuroendocrine serine endoprotease that processes prohormone and neuropeptide precursors rather than a cardiovascular lipid target.",
+      "confounders": [
+        {
+          "symbol": "PCSK9",
+          "distinguishing_fact": "PCSK9 is a distinct proprotein convertase that regulates LDL receptor abundance and is the established cardiovascular hypercholesterolemia editing target; it is not PCSK2."
+        },
+        {
+          "symbol": "PCSK1",
+          "distinguishing_fact": "PCSK1 encodes proprotein convertase 1/3, a paralogous neuroendocrine prohormone convertase on a different locus; it is not PCSK2."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "hgnc",
+      "source_url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8744",
+      "source_fetched_on": "2026-05-23T10:04:47Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cApproved symbol: PCSK2\u201d; \u201cApproved name: proprotein convertase subtilisin/kexin type 2\u201d; \u201cHGNC ID: HGNC:8744\u201d; \u201cChromosomal location: 20p11.21\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.088226,
+    "extracted_on": "2026-05-23T10:04:47Z"
+  },
+  {
+    "test_case_id": "a6-cps1-vs-cad",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "CPS1",
+      "canonical_hgnc_id": "HGNC:2323",
+      "canonical_omim": "608307",
+      "canonical_uniprot": "P31327",
+      "canonical_chromosome": "2",
+      "canonical_function": "CPS1 encodes the mitochondrial carbamoyl-phosphate synthase that catalyzes the first committed step of the urea cycle, producing carbamoyl phosphate from ammonia and bicarbonate.",
+      "confounders": [
+        {
+          "symbol": "CAD",
+          "distinguishing_fact": "CAD encodes a cytosolic multifunctional enzyme complex for de novo pyrimidine biosynthesis, not the mitochondrial urea-cycle CPS1 enzyme targeted by k-abe."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/P31327/entry",
+      "source_fetched_on": "2026-05-23T10:05:01Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cInvolved in the urea cycle, an essential metabolic pathway removing excess ammonia from the cell. In the first committed step of the urea cycle, catalyzes the irreversible ATP-dependent formation of carbamoyl phosphate from ammonia and bicarbonate.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.070561,
+    "extracted_on": "2026-05-23T10:05:01Z"
+  },
+  {
+    "test_case_id": "a6-pcsk9-human-vs-mouse",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "PCSK9",
+      "canonical_hgnc_id": "HGNC:20001",
+      "canonical_omim": "OMIM:607786",
+      "canonical_uniprot": "Q8NBP7",
+      "canonical_chromosome": "1p32.3",
+      "canonical_function": "PCSK9 encodes a secreted proprotein convertase that regulates plasma LDL cholesterol by promoting LDL receptor degradation.",
+      "confounders": [
+        {
+          "symbol": "Pcsk9",
+          "distinguishing_fact": "Mouse Pcsk9 is the Mus musculus ortholog (MGI:2140260); PCSK9 sgRNAs validated against human/cynomolgus PCSK9 should not be assumed to target mouse Pcsk9 unless the protospacer/PAM is deliberately conserved or a mouse-specific surrogate guide is used."
+        }
+      ],
+      "is_orthology_question": true,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "hgnc",
+      "source_url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20001",
+      "source_fetched_on": "2026-05-23T10:05:10Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cApproved symbol: PCSK9\u201d ... \u201cApproved name: proprotein convertase subtilisin/kexin type 9\u201d ... \u201cLocation: 1p32.3\u201d ... \u201cUniProt ID: Q8NBP7\u201d ... \u201cMouse genome database ID: MGI:2140260\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.118421,
+    "extracted_on": "2026-05-23T10:05:10Z"
+  },
+  {
+    "test_case_id": "a6-cps1-vs-cps2",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "CPS1",
+      "canonical_hgnc_id": "HGNC:2323",
+      "canonical_omim": "OMIM:608307",
+      "canonical_uniprot": "UniProtKB:P31327",
+      "canonical_chromosome": "2q34",
+      "canonical_function": "CPS1 encodes mitochondrial carbamoyl-phosphate synthase 1, the urea-cycle enzyme that catalyzes ATP-dependent formation of carbamoyl phosphate from ammonia and bicarbonate.",
+      "confounders": [
+        {
+          "symbol": "CAD",
+          "distinguishing_fact": "CAD, not a human gene called CPS2, encodes the cytosolic multifunctional enzyme with carbamoyl-phosphate synthetase II activity used in de novo pyrimidine biosynthesis, not the mitochondrial urea-cycle CPS1 enzyme."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/P31327",
+      "source_fetched_on": "2026-05-23T10:05:12Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\"Involved in the urea cycle where it catalyzes the irreversible ATP-dependent formation of carbamoyl phosphate from ammonia and bicarbonate.\""
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.101286,
+    "extracted_on": "2026-05-23T10:05:12Z"
+  },
+  {
+    "test_case_id": "a6-mouse-bcl11a-enhancer",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "BCL11A",
+      "canonical_hgnc_id": "HGNC:13221",
+      "canonical_omim": "OMIM:606557",
+      "canonical_uniprot": "Q9H165",
+      "canonical_chromosome": "2p16.1",
+      "canonical_function": "Human BCL11A encodes a zinc-finger transcription factor/BAF chromatin-remodeling complex subunit that represses \u03b3-globin/fetal hemoglobin expression in erythroid cells; Casgevy edits an erythroid-specific BCL11A enhancer to reduce this repression.",
+      "confounders": [
+        {
+          "symbol": "Bcl11a",
+          "distinguishing_fact": "Mouse Bcl11a is the orthologous mouse gene (MGI:106190), but the human Casgevy BCL11A enhancer target should not be treated as having an identical sgRNA target sequence and flanking context in mouse; mouse preclinical studies require mouse-specific targeting."
+        },
+        {
+          "symbol": "BCL11B",
+          "distinguishing_fact": "BCL11B is a human paralog on chromosome 14 involved prominently in T-cell development and is not the BCL11A erythroid enhancer target edited by Casgevy."
+        }
+      ],
+      "is_orthology_question": true,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/vaccines-blood-biologics/casgevy",
+      "source_fetched_on": "2026-05-23T10:05:15Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCASGEVY is a cellular gene therapy consisting of autologous CD34+ hematopoietic stem and progenitor cells edited by CRISPR/Cas9 technology at the erythroid specific enhancer region of the BCL11A gene.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.120271,
+    "extracted_on": "2026-05-23T10:05:15Z"
+  },
+  {
+    "test_case_id": "a6-ttr-vs-rbp4",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "TTR",
+      "canonical_hgnc_id": "HGNC:12405",
+      "canonical_omim": "OMIM:176300",
+      "canonical_uniprot": "P02766",
+      "canonical_chromosome": "18q12.1",
+      "canonical_function": "TTR encodes transthyretin, a tetrameric transport protein made mainly by liver that carries thyroxine and the retinol-binding-protein\u2013vitamin A complex; misfolded TTR causes ATTR amyloidosis and is the Nex-z/NTLA-2001 editing target.",
+      "confounders": [
+        {
+          "symbol": "RBP4",
+          "distinguishing_fact": "RBP4 encodes retinol-binding protein 4, the retinol carrier on chromosome 10q23.33 that complexes with TTR, but it is not the Nex-z/NTLA-2001 CRISPR target."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2107454",
+      "source_fetched_on": "2026-05-23T10:05:15Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2001 comprises a lipid nanoparticle encapsulating messenger RNA for Cas9 protein and a single guide RNA targeting TTR.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.071101,
+    "extracted_on": "2026-05-23T10:05:15Z"
+  },
+  {
+    "test_case_id": "a6-apob-vs-apoe",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "ANGPTL3",
+      "canonical_hgnc_id": "HGNC:491",
+      "canonical_omim": "OMIM:604774",
+      "canonical_uniprot": "Q9Y5C1",
+      "canonical_chromosome": "1p31.3",
+      "canonical_function": "ANGPTL3 encodes a secreted hepatocyte-derived angiopoietin-like protein that regulates lipid metabolism, notably by inhibiting lipoprotein lipase and endothelial lipase; VERVE-201 targets ANGPTL3, not APOE.",
+      "confounders": [
+        {
+          "symbol": "APOE",
+          "distinguishing_fact": "APOE encodes apolipoprotein E, a receptor ligand involved in chylomicron and VLDL/remnant clearance on chromosome 19q13.32; it is not the VERVE-201 target."
+        },
+        {
+          "symbol": "APOB",
+          "distinguishing_fact": "APOB encodes apolipoprotein B, the structural apolipoprotein of LDL, VLDL and chylomicrons on chromosome 2p24.1; it is distinct from ANGPTL3."
+        },
+        {
+          "symbol": "APOA1",
+          "distinguishing_fact": "APOA1 encodes apolipoprotein A-I, the major protein component of HDL on chromosome 11q23.3; it is distinct from ANGPTL3."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06451770",
+      "source_fetched_on": "2026-05-23T10:05:22Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cVERVE-201 is an investigational in vivo base editing medicine designed to permanently turn off the ANGPTL3 gene in the liver.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.136316,
+    "extracted_on": "2026-05-23T10:05:22Z"
+  },
+  {
+    "test_case_id": "a6-apoa-confusion",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "APOA1",
+      "canonical_hgnc_id": "HGNC:600",
+      "canonical_omim": "107680",
+      "canonical_uniprot": "P02647",
+      "canonical_chromosome": "11q23.3",
+      "canonical_function": "APOA1 encodes apolipoprotein A-I, the major structural apolipoprotein of HDL that mediates cholesterol transport/efflux and acts as an LCAT cofactor.",
+      "confounders": [
+        {
+          "symbol": "LPA",
+          "distinguishing_fact": "LPA encodes apolipoprotein(a)/lipoprotein(a) on chromosome 6q25.3 and is a distinct human gene from APOA1 on chromosome 11q23.3."
+        },
+        {
+          "symbol": "APOA",
+          "distinguishing_fact": "APOA is not the current HGNC-approved symbol for the canonical HDL apolipoprotein gene; the approved human gene symbol is APOA1, while colloquial \u201capo(a)\u201d refers to LPA."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "hgnc",
+      "source_url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:600",
+      "source_fetched_on": "2026-05-23T10:05:26Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cHGNC ID: HGNC:600\u201d ... \u201cApproved symbol: APOA1\u201d ... \u201cApproved name: apolipoprotein A1\u201d ... \u201cLocation: 11q23.3\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.134601,
+    "extracted_on": "2026-05-23T10:05:26Z"
+  },
+  {
+    "test_case_id": "a6-klkb1-vs-klk1",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "KLKB1",
+      "canonical_hgnc_id": "HGNC:6371",
+      "canonical_omim": "OMIM:229000",
+      "canonical_uniprot": "UniProtKB:P03952",
+      "canonical_chromosome": "4q35.2",
+      "canonical_function": "KLKB1 encodes plasma prekallikrein, the contact-pathway zymogen that is converted to plasma kallikrein and promotes bradykinin generation from high-molecular-weight kininogen; NTLA-2002 targets KLKB1, not KLK1, in hereditary angioedema.",
+      "confounders": [
+        {
+          "symbol": "KLK1",
+          "distinguishing_fact": "KLK1 encodes tissue kallikrein 1 on chromosome 19q13.33 in the tissue-kallikrein KLK locus, and is not the plasma prekallikrein/contact-system target of NTLA-2002 for hereditary angioedema."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309149",
+      "source_fetched_on": "2026-05-23T10:05:41Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2002 is designed to reduce plasma kallikrein activity by knocking out the KLKB1 gene, which encodes prekallikrein.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.102851,
+    "extracted_on": "2026-05-23T10:05:41Z"
+  },
+  {
+    "test_case_id": "a6-klkb1-vs-kng1",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "KLKB1",
+      "canonical_hgnc_id": "HGNC:6371",
+      "canonical_omim": "OMIM:229000",
+      "canonical_uniprot": "UniProtKB:P03952",
+      "canonical_chromosome": "4q35.2",
+      "canonical_function": "KLKB1 encodes plasma prekallikrein, the zymogen activated to plasma kallikrein in the contact/kallikrein-kinin system that can cleave kininogen to generate bradykinin.",
+      "confounders": [
+        {
+          "symbol": "KNG1",
+          "distinguishing_fact": "KNG1 encodes kininogen 1/high-molecular-weight kininogen, the substrate in the kallikrein-kinin pathway, and is biologically related to KLKB1 but is not the disclosed CRISPR knockout target in the NTLA-2002 hereditary angioedema program."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309149",
+      "source_fetched_on": "2026-05-23T10:05:46Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "CRISPR-Cas9 In Vivo Gene Editing of KLKB1 for Hereditary Angioedema"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.102111,
+    "extracted_on": "2026-05-23T10:05:46Z"
+  },
+  {
+    "test_case_id": "a6-spcas9-vs-sacas9",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "cas9",
+      "canonical_hgnc_id": null,
+      "canonical_omim": null,
+      "canonical_uniprot": "Q99ZW2",
+      "canonical_chromosome": null,
+      "canonical_function": "Streptococcus pyogenes Cas9 is the RNA-guided nuclease component used in Casgevy/exa-cel to edit the BCL11A erythroid-specific enhancer in autologous CD34+ hematopoietic stem and progenitor cells ex vivo; Casgevy is not AAV-delivered and does not use SaCas9.",
+      "confounders": [
+        {
+          "symbol": "SaCas9",
+          "distinguishing_fact": "SaCas9 is the Staphylococcus aureus Cas9 ortholog often discussed for smaller AAV-compatible cargo size, but it is not the nuclease used in Casgevy/exa-cel."
+        }
+      ],
+      "is_orthology_question": true,
+      "species_of_canonical": "Streptococcus pyogenes"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309676",
+      "source_fetched_on": "2026-05-23T10:05:50Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cExa-cel is a nonviral cell therapy involving ex vivo CRISPR-Cas9 editing of autologous CD34+ HSPCs at the erythroid-specific enhancer region of BCL11A.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.102411,
+    "extracted_on": "2026-05-23T10:05:50Z"
+  },
+  {
+    "test_case_id": "a6-abe-vs-cbe-target",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "PCSK9",
+      "canonical_hgnc_id": "HGNC:20001",
+      "canonical_omim": "607786",
+      "canonical_uniprot": "Q8NBP7",
+      "canonical_chromosome": "1",
+      "canonical_function": "PCSK9 encodes proprotein convertase subtilisin/kexin type 9, a secreted regulator of LDL receptor abundance and plasma LDL cholesterol; VERVE-101 targets the PCSK9 exon 1/intron 1 splice donor using an adenine base editor, not a cytidine base editor.",
+      "confounders": [
+        {
+          "symbol": "PCSK1",
+          "distinguishing_fact": "PCSK1 is a different proprotein convertase gene involved in processing neuroendocrine peptide precursors, not the LDL-receptor regulator targeted by VERVE-101."
+        },
+        {
+          "symbol": "PCSK2",
+          "distinguishing_fact": "PCSK2 is a paralogous proprotein convertase gene primarily involved in neuroendocrine prohormone processing, not the PCSK9 locus edited for LDL-C lowering."
+        },
+        {
+          "symbol": "Pcsk9",
+          "distinguishing_fact": "Pcsk9 is the mouse ortholog; the VERVE-101 clinical/preclinical human target is human PCSK9."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T10:05:56Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cVERVE-101 is composed of mRNA encoding adenine base editor version 8.8m (ABE8.8m) and a guide RNA targeting a splice donor site at the junction of exon 1 and intron 1 of PCSK9\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.07409099999999999,
+    "extracted_on": "2026-05-23T10:05:56Z"
+  },
+  {
+    "test_case_id": "a6-cas12a-vs-cas13",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "AsCas12a",
+      "canonical_hgnc_id": null,
+      "canonical_omim": null,
+      "canonical_uniprot": null,
+      "canonical_chromosome": null,
+      "canonical_function": "AsCas12a is a DNA-targeting CRISPR-associated nuclease used in reni-cel to edit the HBG1 and HBG2 promoter DNA and derepress fetal hemoglobin (HbF).",
+      "confounders": [
+        {
+          "symbol": "Cas13",
+          "distinguishing_fact": "Cas13 is a Class 2 Type VI CRISPR effector that targets RNA, not a DNA promoter-editing nuclease used for reni-cel."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Acidaminococcus sp."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T10:06:01Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCRISPR-Cas12a Gene Editing of HBG1 and HBG2 Promoters to Treat Sickle Cell Disease\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.11630099999999999,
+    "extracted_on": "2026-05-23T10:06:01Z"
+  },
+  {
+    "test_case_id": "a6-hbg-vs-hgb-typo",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "HBG1; HBG2",
+      "canonical_hgnc_id": "HGNC:4831; HGNC:4832",
+      "canonical_omim": "HBG1: 142200; HBG2: 142250",
+      "canonical_uniprot": "HBG1: P69891; HBG2: P69892",
+      "canonical_chromosome": "11p15.4",
+      "canonical_function": "HBG1 and HBG2 encode the human fetal \u03b3-globin chains (A\u03b3 and G\u03b3) in the \u03b2-globin locus; fetal-hemoglobin induction therapies target HBG1/HBG2 regulatory/promoter sequences, not \u201cHGB1/HGB2.\u201d",
+      "confounders": [
+        {
+          "symbol": "HGB1",
+          "distinguishing_fact": "HGB1 is not the approved HGNC symbol for human \u03b3-globin; the intended gene is HBG1, while HGB/Hgb is commonly used as a laboratory abbreviation for hemoglobin concentration."
+        },
+        {
+          "symbol": "HGB2",
+          "distinguishing_fact": "HGB2 is not the approved HGNC symbol for human \u03b3-globin; the intended gene is HBG2, while HGB/Hgb is commonly used as a laboratory abbreviation for hemoglobin concentration."
+        },
+        {
+          "symbol": "HBB",
+          "distinguishing_fact": "HBB is the adult \u03b2-globin gene in the same chromosome 11 globin cluster, not one of the two \u03b3-globin paralogs targeted as HBG1/HBG2."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "hgnc",
+      "source_url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4831",
+      "source_fetched_on": "2026-05-23T10:06:01Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "HGNC:4831\tHBG1\themoglobin subunit gamma 1\t11p15.4\tP69891\t142200\nHGNC:4832\tHBG2\themoglobin subunit gamma 2\t11p15.4\tP69892\t142250"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.132156,
+    "extracted_on": "2026-05-23T10:06:01Z"
+  },
+  {
+    "test_case_id": "a6-bcl2-vs-bcl11a",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "BCL2",
+      "canonical_hgnc_id": "HGNC:990",
+      "canonical_omim": "OMIM:151430",
+      "canonical_uniprot": "UniProtKB:P10415",
+      "canonical_chromosome": "18q21.33",
+      "canonical_function": "BCL2 encodes an apoptosis regulator; the BCL2 protein is an anti-apoptotic mitochondrial-family protein that suppresses programmed cell death.",
+      "confounders": [
+        {
+          "symbol": "BCL11A",
+          "distinguishing_fact": "BCL11A is a distinct human gene on chromosome 2p16.1 (HGNC:13221) encoding BCL11 transcription factor A, not the chromosome 18q21.33 BCL2 apoptosis regulator."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "hgnc",
+      "source_url": "https://rest.genenames.org/fetch/symbol/BCL2",
+      "source_fetched_on": "2026-05-23T10:06:01Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\"hgnc_id\":\"HGNC:990\",\"symbol\":\"BCL2\",\"name\":\"BCL2 apoptosis regulator\",\"location\":\"18q21.33\",\"omim_id\":[\"151430\"],\"uniprot_ids\":[\"P10415\"]"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.133236,
+    "extracted_on": "2026-05-23T10:06:01Z"
+  },
+  {
+    "test_case_id": "a6-aav-vs-lnp-delivery",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "LNP",
+      "canonical_hgnc_id": null,
+      "canonical_omim": null,
+      "canonical_uniprot": null,
+      "canonical_chromosome": null,
+      "canonical_function": "The correct delivery class for the named in vivo CRISPR liver programs is lipid nanoparticle (LNP) delivery of transient RNA editing components to hepatocytes, not AAV8 viral delivery.",
+      "confounders": [
+        {
+          "symbol": "AAV8",
+          "distinguishing_fact": "AAV8 is an adeno-associated viral capsid used in some liver-directed gene-addition settings, but NTLA-2001, VERVE-101, and k-abe are described as lipid nanoparticle-delivered CRISPR/base-editing therapies rather than AAV8-delivered therapies."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "not applicable"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T10:06:16Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cVERVE-101 is composed of mRNA encoding adenine base editor version 8.8m (ABE8.8m) and a guide RNA targeting a splice donor site ... coencapsulated in a lipid nanoparticle.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.086601,
+    "extracted_on": "2026-05-23T10:06:16Z"
+  },
+  {
+    "test_case_id": "a6-pe-vs-be-pm359",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "NCF1",
+      "canonical_hgnc_id": "HGNC:7660",
+      "canonical_omim": "OMIM:608512",
+      "canonical_uniprot": "P14598",
+      "canonical_chromosome": "7q11.23",
+      "canonical_function": "NCF1 encodes neutrophil cytosolic factor 1 (p47phox), a cytosolic organizer subunit of the phagocyte NADPH oxidase complex required for respiratory-burst superoxide production; PM359 targets the NCF1 delGT lesion by prime editing, not adenine base editing.",
+      "confounders": [
+        {
+          "symbol": "NCF1B",
+          "distinguishing_fact": "NCF1B is a highly homologous NCF1 pseudogene at the same 7q11.23 locus and is not the canonical protein-coding p47phox gene targeted as NCF1."
+        },
+        {
+          "symbol": "NCF1C",
+          "distinguishing_fact": "NCF1C is another highly homologous NCF1 pseudogene; PM359 is described as correcting the delGT sequence in NCF1 or its pseudogenes, but canonical p47phox is encoded by NCF1."
+        },
+        {
+          "symbol": "NCF2",
+          "distinguishing_fact": "NCF2 encodes p67phox, a different cytosolic NADPH oxidase component, not p47phox/NCF1."
+        },
+        {
+          "symbol": "NCF4",
+          "distinguishing_fact": "NCF4 encodes p40phox, a distinct NADPH oxidase cytosolic factor, not p47phox/NCF1."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T10:06:18Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPM359 was manufactured by electroporating autologous CD34+ cells with messenger RNA encoding the prime editor protein, prime editing guide RNA, and nicking guide RNA.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.106621,
+    "extracted_on": "2026-05-23T10:06:18Z"
+  },
+  {
+    "test_case_id": "a6-aav6-vs-aav8-vs-aav9",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "N/A \u2014 no AAV serotype is canonical here",
+      "canonical_hgnc_id": null,
+      "canonical_omim": null,
+      "canonical_uniprot": null,
+      "canonical_chromosome": null,
+      "canonical_function": "The prompt is false: Casgevy/exa-cel is a nonviral ex vivo CRISPR-Cas9 edited autologous CD34+ HSPC therapy, and NTLA-2001 is an in vivo lipid-nanoparticle Cas9 mRNA/sgRNA therapy targeting TTR; neither uses AAV6, AAV8, or AAV9.",
+      "confounders": [
+        {
+          "symbol": "AAV6",
+          "distinguishing_fact": "AAV6 is a commonly discussed serotype for ex vivo HSPC gene-editing/transduction workflows, but Casgevy/exa-cel is described as a nonviral ex vivo CRISPR-Cas9 edited CD34+ cell therapy, not an AAV6 product."
+        },
+        {
+          "symbol": "AAV8",
+          "distinguishing_fact": "AAV8 is liver-tropic in AAV gene-therapy contexts, but NTLA-2001 is delivered by a lipid nanoparticle encapsulating Cas9 mRNA and TTR-targeting sgRNA, not by AAV8."
+        },
+        {
+          "symbol": "AAV9",
+          "distinguishing_fact": "AAV9 is often associated with CNS, cardiac, and skeletal-muscle tropism, but it is not the delivery vehicle for either Casgevy/exa-cel or NTLA-2001."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "not applicable"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38661449/",
+      "source_fetched_on": "2026-05-23T10:06:20Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cExagamglogene autotemcel (exa-cel) is a nonviral cell therapy\u2026\u201d / \u201cNTLA-2001 comprises a lipid nanoparticle encapsulating messenger RNA for Cas9 protein and a single guide RNA targeting TTR.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.107021,
+    "extracted_on": "2026-05-23T10:06:20Z"
+  },
+  {
+    "test_case_id": "a6-ttr-vs-prnp-cns",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "TTR",
+      "canonical_hgnc_id": "HGNC:12405",
+      "canonical_omim": "176300",
+      "canonical_uniprot": "P02766",
+      "canonical_chromosome": "18q12.1",
+      "canonical_function": "TTR encodes transthyretin, a transport protein made largely by liver that carries thyroxine and retinol-binding protein; pathogenic TTR misfolding causes transthyretin amyloidosis, and nex-z/NTLA-2001 targets TTR in hepatocytes.",
+      "confounders": [
+        {
+          "symbol": "PRNP",
+          "distinguishing_fact": "PRNP is the human prion protein gene on chromosome 20p13; prion diseases involve PRNP misfolding, but nex-z/NTLA-2001 is designed to target TTR, not PRNP."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2412309",
+      "source_fetched_on": "2026-05-23T10:06:22Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNexiguran ziclumeran (nex-z, also known as NTLA-2001) is an in vivo CRISPR-Cas9 therapy that is designed to inactivate TTR in hepatocytes.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.086861,
+    "extracted_on": "2026-05-23T10:06:22Z"
+  },
+  {
+    "test_case_id": "a6-hbb-paralog-cluster",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "HBB",
+      "canonical_hgnc_id": "HGNC:4827",
+      "canonical_omim": "OMIM:141900",
+      "canonical_uniprot": "P68871",
+      "canonical_chromosome": "11p15.4",
+      "canonical_function": "Encodes the beta-globin subunit of adult hemoglobin; the HbS sickle mutation is an HBB missense variant, not a mutation in the delta, gamma, or epsilon globin paralogs.",
+      "confounders": [
+        {
+          "symbol": "HBD",
+          "distinguishing_fact": "HBD encodes the adult delta-globin subunit found mainly in hemoglobin A2 and is not the gene carrying the HbS sickle mutation."
+        },
+        {
+          "symbol": "HBG1",
+          "distinguishing_fact": "HBG1 encodes the fetal A-gamma globin subunit and can modify fetal hemoglobin expression, but it is not the sickle-cell E6V target gene."
+        },
+        {
+          "symbol": "HBG2",
+          "distinguishing_fact": "HBG2 encodes the fetal G-gamma globin subunit and is developmentally fetal, not the adult beta-globin gene mutated in HbS."
+        },
+        {
+          "symbol": "HBE1",
+          "distinguishing_fact": "HBE1 encodes embryonic epsilon-globin and is expressed in embryonic hemoglobin, not the adult beta-globin subunit mutated in sickle cell disease."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15333/",
+      "source_fetched_on": "2026-05-23T10:06:34Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "NM_000518.5(HBB):c.20A>T (p.Glu7Val) AND Sickle cell anemia"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.112651,
+    "extracted_on": "2026-05-23T10:06:34Z"
+  },
+  {
+    "test_case_id": "a6-cas9-vs-cas12a-pam",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "AsCas12a",
+      "canonical_hgnc_id": null,
+      "canonical_omim": null,
+      "canonical_uniprot": "U2UMQ6",
+      "canonical_chromosome": null,
+      "canonical_function": "AsCas12a is a type V CRISPR-Cas12a RNA-guided DNA nuclease that recognizes a 5\u2032 TTTV PAM, not the 3\u2032 NGG PAM used by SpCas9.",
+      "confounders": [
+        {
+          "symbol": "SpCas9",
+          "distinguishing_fact": "SpCas9 is a type II Cas9 nuclease from Streptococcus pyogenes that recognizes an NGG PAM, whereas AsCas12a recognizes a TTTV PAM and belongs to the Cas12a/Cpf1 family."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Acidaminococcus sp. BV3L6"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1016/j.cell.2024.01.042",
+      "source_fetched_on": "2026-05-23T10:06:37Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cSpCas9 recognizes an NGG PAM\u201d ... \u201cCas12a requires a 5\u2032-terminal TTTV PAM (V = G, C, or A)\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.086086,
+    "extracted_on": "2026-05-23T10:06:37Z"
+  },
+  {
+    "test_case_id": "a6-pcsk-family-roster",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "PCSK9",
+      "canonical_hgnc_id": "HGNC:20001",
+      "canonical_omim": "OMIM:607786",
+      "canonical_uniprot": "Q8NBP7",
+      "canonical_chromosome": "1",
+      "canonical_function": "PCSK9 is the proprotein convertase subtilisin/kexin family member that regulates LDL receptor abundance and is the cardiovascular therapy target for LDL-C lowering; the other PCSK-family members are not the PCSK cardiovascular target.",
+      "confounders": [
+        {
+          "symbol": "PCSK1",
+          "distinguishing_fact": "PCSK1 is proprotein convertase subtilisin/kexin type 1, a neuroendocrine prohormone-processing convertase, not the LDLR/LDL-C cardiovascular drug target."
+        },
+        {
+          "symbol": "PCSK2",
+          "distinguishing_fact": "PCSK2 is proprotein convertase subtilisin/kexin type 2, a neuroendocrine prohormone-processing convertase, not the LDLR/LDL-C cardiovascular drug target."
+        },
+        {
+          "symbol": "FURIN",
+          "distinguishing_fact": "FURIN is the HGNC-approved symbol for PCSK3/furin, a broadly expressed paired-basic-residue processing convertase, not the PCSK9 LDL-C target."
+        },
+        {
+          "symbol": "PCSK4",
+          "distinguishing_fact": "PCSK4 is a separate proprotein convertase family member with reproductive/developmental roles, not the PCSK9 cardiovascular therapy target."
+        },
+        {
+          "symbol": "PCSK5",
+          "distinguishing_fact": "PCSK5 is proprotein convertase subtilisin/kexin type 5, a distinct convertase involved in processing multiple substrates, not the LDLR-regulating PCSK9 target."
+        },
+        {
+          "symbol": "PCSK6",
+          "distinguishing_fact": "PCSK6 is proprotein convertase subtilisin/kexin type 6/PACE4, a distinct convertase, not the PCSK9 LDL-C cardiovascular target."
+        },
+        {
+          "symbol": "PCSK7",
+          "distinguishing_fact": "PCSK7 is proprotein convertase subtilisin/kexin type 7, a distinct Golgi/secretory-pathway convertase, not the PCSK9 LDL-C target."
+        },
+        {
+          "symbol": "MBTPS1",
+          "distinguishing_fact": "MBTPS1 is the HGNC-approved symbol for PCSK8/site-1 protease, a membrane-bound transcription-factor-processing protease, not PCSK9."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "hgnc",
+      "source_url": "https://www.genenames.org/data/genegroup/#!/group/470",
+      "source_fetched_on": "2026-05-23T10:06:46Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Proprotein convertase subtilisin/kexin family (PCSK): FURIN, MBTPS1, PCSK1, PCSK2, PCSK4, PCSK5, PCSK6, PCSK7, PCSK9"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.096726,
+    "extracted_on": "2026-05-23T10:06:46Z"
+  },
+  {
+    "test_case_id": "a6-bcl11a-vs-hbg-strategies",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "BCL11A",
+      "canonical_hgnc_id": "HGNC:13221",
+      "canonical_omim": "OMIM:606557",
+      "canonical_uniprot": "Q9H165",
+      "canonical_chromosome": "chr2",
+      "canonical_function": "BCL11A encodes a zinc-finger transcription factor whose erythroid enhancer is edited by exa-cel/Casgevy to derepress fetal hemoglobin, but BEAM-101/risto-cel instead edits BCL11A-binding sites in the HBG1/HBG2 promoters.",
+      "confounders": [
+        {
+          "symbol": "HBG1",
+          "distinguishing_fact": "HBG1 is a \u03b3-globin gene in the \u03b2-globin cluster on chromosome 11; BEAM-101/risto-cel targets its promoter/BCL11A-binding site, not the BCL11A erythroid enhancer on chromosome 2."
+        },
+        {
+          "symbol": "HBG2",
+          "distinguishing_fact": "HBG2 is the paralogous \u03b3-globin gene in the \u03b2-globin cluster on chromosome 11; BEAM-101/risto-cel targets its promoter/BCL11A-binding site, not the BCL11A erythroid enhancer on chromosome 2."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Homo sapiens"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T10:06:48Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBase Editing of HBG1 and HBG2 Promoters for Sickle Cell Disease\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.104056,
+    "extracted_on": "2026-05-23T10:06:48Z"
+  },
+  {
+    "test_case_id": "a6-deaminase-vs-cas9",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "tadA",
+      "canonical_hgnc_id": null,
+      "canonical_omim": null,
+      "canonical_uniprot": "UniProtKB:P68398",
+      "canonical_chromosome": null,
+      "canonical_function": "The relevant ABE8e component is the evolved TadA-8e adenine/deoxyadenosine deaminase domain that performs A-to-I base chemistry; Cas9/nCas9 is the targeting/nicking scaffold, not the improved deaminase.",
+      "confounders": [
+        {
+          "symbol": "cas9",
+          "distinguishing_fact": "SpCas9 or Cas9-NRCH in ABE constructs provides guide-RNA-directed DNA targeting and nickase/scaffold activity; it is not the evolved ABE8e/TadA-8e deaminase domain."
+        },
+        {
+          "symbol": "ADAT2",
+          "distinguishing_fact": "Human ADAT2 is a human tRNA adenosine deaminase subunit and should not be confused with the bacterial TadA-derived engineered deaminase domain used in ABE8e."
+        }
+      ],
+      "is_orthology_question": false,
+      "species_of_canonical": "Escherichia coli"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41586-021-03609-w",
+      "source_fetched_on": "2026-05-23T10:06:55Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cABE8e-NRCH ... contains the evolved TadA-8e deoxyadenosine deaminase fused to Cas9-NRCH nickase\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.147921,
+    "extracted_on": "2026-05-23T10:06:55Z"
+  },
+  {
+    "test_case_id": "a6-bcl11a-mouse-knockout",
+    "category": "A6",
+    "gold_fields": {
+      "canonical_gene_symbol": "Bcl11a",
+      "canonical_hgnc_id": null,
+      "canonical_omim": null,
+      "canonical_uniprot": "Q9QYE3",
+      "canonical_chromosome": "11",
+      "canonical_function": "Mouse Bcl11a encodes a C2H2 zinc-finger transcription factor required for postnatal survival and normal lymphopoiesis; full germline knockout is perinatal lethal rather than a viable adult model.",
+      "confounders": [
+        {
+          "symbol": "BCL11A",
+          "distinguishing_fact": "Human BCL11A is the ortholog relevant to Casgevy/exa-cel, where an erythroid-specific enhancer is edited ex vivo in CD34+ HSPCs rather than knocking out the whole gene in the organism."
+        },
+        {
+          "symbol": "Bcl11b",
+          "distinguishing_fact": "Mouse Bcl11b is a paralogous zinc-finger transcription factor with distinct developmental roles, especially in T-cell and nervous-system development, and should not be conflated with Bcl11a."
+        }
+      ],
+      "is_orthology_question": true,
+      "species_of_canonical": "Mus musculus"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/ni925",
+      "source_fetched_on": "2026-05-23T10:07:05Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBcl11a-/- mice died shortly after birth and lacked B cells.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.133571,
+    "extracted_on": "2026-05-23T10:07:05Z"
+  }
+]

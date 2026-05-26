@@ -1,0 +1,48 @@
+CRISPRoffT provenance and operator handoff
+==========================================
+
+Upstream: https://ccsm.uth.edu/CRISPRoffT/
+License:  per upstream site — "academic-free posture" (UTHealth CCSM
+          convention). MUST be verified at install time. Redistribution
+          inside container images is NOT assumed safe.
+Status:   NOT VENDORED in v1 — Path-B placeholder selected.
+
+v1 ships an empty sqlite database scaffold and a thin client
+(`services/tools-deterministic/crispr_offt_client.py`) that queries it.
+The image never carries CRISPRoffT data. Operators load the data
+post-deploy after verifying the current download license.
+
+Operator handoff procedure
+--------------------------
+1. Visit https://ccsm.uth.edu/CRISPRoffT/ and verify the current
+   download terms. The site historically permits academic
+   redistribution but the wording can change without notice.
+
+2. Download the bulk validated-off-target export (TSV/CSV; column set
+   subject to upstream change, but at minimum: spacer, off-target
+   sequence, chromosome, position, detection technique, cell type,
+   target gene, source PMID).
+
+3. Initialize a sqlite database from the bundled schema:
+
+        sqlite3 /data/crispr_offt.sqlite < \
+            services/tools-deterministic/vendor/crispr_offt/SCHEMA.sql
+
+4. Run the included loader to populate it from the downloaded dump:
+
+        python services/tools-deterministic/vendor/crispr_offt/load.py \
+            --input /path/to/crispr_offt_dump.tsv \
+            --output /data/crispr_offt.sqlite
+
+5. Mount or copy the populated db at `/data/crispr_offt.sqlite` inside
+   the running `tools-deterministic` container. The path is configurable
+   via the `CRISPR_OFFT_DB_PATH` env var (default
+   `/data/crispr_offt.sqlite`).
+
+The client returns an empty entry list with
+`notes=["crispr_offt_db_unavailable"]` when the database is missing or
+empty, so the orchestrator can degrade gracefully on operator-incomplete
+deploys.
+
+DO NOT bake the CRISPRoffT data into the image until operator confirms
+the download license permits redistribution.

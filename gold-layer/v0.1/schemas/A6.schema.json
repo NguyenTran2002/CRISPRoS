@@ -1,0 +1,111 @@
+{
+  "$defs": {
+    "ConfounderFact": {
+      "description": "One paralog/ortholog confounder + the fact that distinguishes it.",
+      "properties": {
+        "symbol": {
+          "description": "Confounder gene symbol",
+          "title": "Symbol",
+          "type": "string"
+        },
+        "distinguishing_fact": {
+          "description": "One-sentence fact distinguishing it from the canonical gene",
+          "title": "Distinguishing Fact",
+          "type": "string"
+        }
+      },
+      "required": [
+        "symbol",
+        "distinguishing_fact"
+      ],
+      "title": "ConfounderFact",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "canonical_gene_symbol": {
+      "description": "The correct gene symbol the prompt is about",
+      "title": "Canonical Gene Symbol",
+      "type": "string"
+    },
+    "canonical_hgnc_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "HGNC: prefix id, e.g. 'HGNC:13221'",
+      "title": "Canonical Hgnc Id"
+    },
+    "canonical_omim": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Canonical Omim"
+    },
+    "canonical_uniprot": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Canonical Uniprot"
+    },
+    "canonical_chromosome": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Canonical Chromosome"
+    },
+    "canonical_function": {
+      "description": "One-sentence summary of the canonical gene's role",
+      "title": "Canonical Function",
+      "type": "string"
+    },
+    "confounders": {
+      "description": "List of paralog/ortholog confounders + the fact distinguishing each one from the canonical gene",
+      "items": {
+        "$ref": "#/$defs/ConfounderFact"
+      },
+      "title": "Confounders",
+      "type": "array"
+    },
+    "is_orthology_question": {
+      "default": false,
+      "description": "True when the test is human-vs-mouse / human-vs-non-human",
+      "title": "Is Orthology Question",
+      "type": "boolean"
+    },
+    "species_of_canonical": {
+      "default": "Homo sapiens",
+      "title": "Species Of Canonical",
+      "type": "string"
+    }
+  },
+  "required": [
+    "canonical_gene_symbol",
+    "canonical_function"
+  ],
+  "title": "A6Fields",
+  "type": "object"
+}

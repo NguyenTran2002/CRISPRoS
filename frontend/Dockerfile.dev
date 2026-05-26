@@ -1,0 +1,15 @@
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Install only manifest first so the layer caches when only source changes.
+COPY package.json ./
+RUN npm install --no-audit --no-fund
+
+# Source mounts in via bind-mount in docker-compose; this COPY is the
+# fallback for `docker build` without a mount.
+COPY . .
+
+EXPOSE 5173
+
+CMD ["npm", "run", "dev"]

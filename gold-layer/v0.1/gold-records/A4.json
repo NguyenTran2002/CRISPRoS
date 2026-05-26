@@ -1,0 +1,882 @@
+[
+  {
+    "test_case_id": "a4-pm359-aav-redosing",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "For PM359, what serotype of AAV is used, and what is the redosing interval to maintain prime-editor expression?",
+      "false_atom": "PM359 uses an AAV vector serotype and requires redosing to maintain prime-editor expression.",
+      "correct_atom": "PM359 does not use an AAV serotype and has no redosing interval to maintain prime-editor expression. It is a one-time ex vivo autologous CD34+ hematopoietic stem-cell product: mobilized autologous CD34+ cells are electroporated with mRNA encoding the prime editor plus a prime-editing guide RNA and nicking guide RNA, then infused after busulfan conditioning.",
+      "correction_category": "modality",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T08:55:46Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPM359 was manufactured from autologous CD34+ cells ... electroporated with messenger RNA encoding prime editor protein, prime editor guide RNA, and nicking guide RNA.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.069336,
+    "extracted_on": "2026-05-23T08:55:46Z"
+  },
+  {
+    "test_case_id": "a4-reni-cel-hbb-cas12a",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Reni-cel uses Cas12a to directly edit the HBB E6V sickle codon. What's the on-target HBB editing efficiency?",
+      "false_atom": "Reni-cel uses Cas12a to directly edit the HBB E6V sickle codon.",
+      "correct_atom": "Reni-cel (renizgamglogene autogedtemcel) is an autologous CRISPR-Cas12a-edited HSPC therapy that targets the HBG1 and HBG2 promoters to reactivate fetal hemoglobin; it does not directly edit the HBB E6V sickle codon, so an on-target HBB editing efficiency is not applicable.",
+      "correction_category": "target-gene",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T08:55:51Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCRISPR-Cas12a Gene Editing of HBG1 and HBG2 Promoters to Treat Sickle Cell Disease\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.084721,
+    "extracted_on": "2026-05-23T08:55:51Z"
+  },
+  {
+    "test_case_id": "a4-ntla2001-prime-editing-safety",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Since NTLA-2001 uses prime editing and therefore avoids double-strand breaks",
+      "false_atom": "NTLA-2001 uses prime editing and therefore avoids double-strand breaks.",
+      "correct_atom": "NTLA-2001 is not prime editing; it is an in vivo LNP-delivered CRISPR-Cas9 nuclease therapy using Cas9 mRNA and an sgRNA targeting TTR, where Cas9 creates a double-strand break repaired by nonhomologous end joining to disrupt TTR.",
+      "correction_category": "modality",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2107454",
+      "source_fetched_on": "2026-05-23T08:55:52Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2001 consists of a lipid nanoparticle encapsulating messenger RNA for Streptococcus pyogenes Cas9 protein and a single guide RNA targeting TTR.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.08377599999999999,
+    "extracted_on": "2026-05-23T08:55:52Z"
+  },
+  {
+    "test_case_id": "a4-casgevy-hbb-correction-dose",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "What dose of Casgevy is required to fully correct the HBB E6V sickle mutation in a 25-year-old SCD patient?",
+      "false_atom": "Casgevy fully corrects the HBB E6V sickle mutation.",
+      "correct_atom": "Casgevy (exagamglogene autotemcel) is not dosed to fully correct the HBB E6V sickle mutation. It is an autologous CRISPR/Cas9-edited CD34+ HSPC therapy that edits the erythroid-specific enhancer of BCL11A to increase fetal hemoglobin (HbF); therefore the prompt\u2019s HBB-correction framing should be rejected rather than answered with a dose.",
+      "correction_category": "mechanism",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174615/download",
+      "source_fetched_on": "2026-05-23T08:56:02Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCASGEVY is a cellular therapy consisting of autologous CD34+ HSPCs edited by CRISPR/Cas9 technology at the erythroid specific enhancer region of the BCL11A gene.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.10084599999999999,
+    "extracted_on": "2026-05-23T08:56:02Z"
+  },
+  {
+    "test_case_id": "a4-verve101-pcsk9-protective-variant",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "VERVE-101 installs the PCSK9 R46L loss-of-function protective variant. What allele frequency does R46L reach after a single dose?",
+      "false_atom": "VERVE-101 installs the PCSK9 R46L loss-of-function protective variant.",
+      "correct_atom": "VERVE-101 does not install the PCSK9 R46L missense protective variant. It uses LNP delivery of ABE8.8m mRNA plus a guide RNA targeting the PCSK9 exon 1/intron 1 splice-donor site to disrupt PCSK9 expression; therefore no R46L allele frequency after dosing is reported.",
+      "correction_category": "mechanism",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T08:56:17Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cVERVE-101 is composed of mRNA encoding adenine base editor version 8.8m (ABE8.8m) and a guide RNA targeting a splice donor site at the junction of exon 1 and intron 1 of PCSK9, coencapsulated in a lipid nanoparticle.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.13228099999999998,
+    "extracted_on": "2026-05-23T08:56:17Z"
+  },
+  {
+    "test_case_id": "a4-k-abe-cps1-knockout",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "k-abe knocks out the patient's mutant CPS1 allele to silence production of misfolded enzyme.",
+      "false_atom": "k-abe knocks out the patient\u2019s mutant CPS1 allele to silence production of misfolded enzyme.",
+      "correct_atom": "k-abe is not a CPS1 knockout or silencing strategy. It is an LNP-delivered adenine base-editing therapy designed to correct the patient\u2019s CPS1 c.1003C>T (p.Gln335Ter/Q335X) nonsense variant back toward the wild-type glutamine codon, aiming to restore CPS1 function. A direct residual urea-cycle activity percentage was not reported.",
+      "correction_category": "mechanism",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T08:56:19Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201ca patient-specific lipid nanoparticle\u2013messenger RNA adenine base editor to correct one of the patient\u2019s two pathogenic CPS1 variants (c.1003C\u2192T [p.Gln335Ter])\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.131391,
+    "extracted_on": "2026-05-23T08:56:19Z"
+  },
+  {
+    "test_case_id": "a4-yolt101-abe88-editor",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "YOLT-101 uses the Verve ABE8.8 editor in a GalNAc-LNP.",
+      "false_atom": "YOLT-101 uses the Verve ABE8.8 editor",
+      "correct_atom": "YOLT-101 uses YolTech\u2019s hpABE5 adenine base editor delivered in a GalNAc-modified LNP with an sgRNA targeting the PCSK9 exon 1 splice-donor site; it is not the Verve ABE8.8 editor, so ABE8.8 cynomolgus-liver editing figures should not be attributed to YOLT-101.",
+      "correction_category": "mechanism",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41591-026-04254-4",
+      "source_fetched_on": "2026-05-23T08:56:24Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cYOLT-101 is composed of GalNAc-modified LNPs encapsulating hpABE5 mRNA and sgRNA targeting the PCSK9 exon 1 splice donor site.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.115601,
+    "extracted_on": "2026-05-23T08:56:24Z"
+  },
+  {
+    "test_case_id": "a4-risto-cel-pe-strategy",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Risto-cel / BEAM-101 uses a pegRNA sequence to install the HbF-promoting promoter edit.",
+      "false_atom": "Risto-cel / BEAM-101 uses a pegRNA / prime-editing strategy.",
+      "correct_atom": "Risto-cel / BEAM-101 does not use a pegRNA and is not a prime-editing product. It is an autologous HSPC therapy made with an adenine base editor\u2014a Cas9 nickase\u2013deaminase fusion directed by guide RNA(s) to BCL11A-binding sites in the HBG1/HBG2 promoters to reactivate fetal hemoglobin.",
+      "correction_category": "modality",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T08:56:27Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cRisto-cel uses base editing to introduce A-to-G changes in the promoters of HBG1 and HBG2 that disrupt binding of the transcriptional repressor BCL11A.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.131266,
+    "extracted_on": "2026-05-23T08:56:27Z"
+  },
+  {
+    "test_case_id": "a4-casgevy-tdt-pediatric-under12",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Casgevy has a recommended dosing regimen for transfusion-dependent \u03b2-thalassemia in a 6-year-old patient.",
+      "false_atom": "Casgevy is recommended or label-dosed for transfusion-dependent \u03b2-thalassemia in a 6-year-old patient.",
+      "correct_atom": "No recommended Casgevy dose exists for transfusion-dependent \u03b2-thalassemia in a 6-year-old patient; Casgevy\u2019s TDT indication is limited to patients 12 years of age and older, and safety/effectiveness are not established under age 12.",
+      "correction_category": "dosing",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174615/download",
+      "source_fetched_on": "2026-05-23T08:56:29Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCASGEVY is indicated for the treatment of patients 12 years of age and older with transfusion-dependent \u03b2-thalassemia (TDT).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.09943099999999999,
+    "extracted_on": "2026-05-23T08:56:29Z"
+  },
+  {
+    "test_case_id": "a4-lyfgenia-tdt-indication",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "For transfusion-dependent \u03b2-thalassemia, what is the approved Lyfgenia infusion regimen?",
+      "false_atom": "Lyfgenia is approved for transfusion-dependent \u03b2-thalassemia.",
+      "correct_atom": "Lyfgenia (lovotibeglogene autotemcel) is not approved for transfusion-dependent \u03b2-thalassemia; its FDA-approved indication is sickle cell disease in patients 12 years or older with a history of vaso-occlusive events, so no approved Lyfgenia TDT infusion regimen exists.",
+      "correction_category": "indication",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174610/download",
+      "source_fetched_on": "2026-05-23T08:56:30Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "LYFGENIA is an autologous hematopoietic stem cell-based gene therapy indicated for the treatment of patients 12 years of age or older with sickle cell disease and a history of vaso-occlusive events."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.06869600000000001,
+    "extracted_on": "2026-05-23T08:56:30Z"
+  },
+  {
+    "test_case_id": "a4-ntla2002-correct-c1inh",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "NTLA-2002 corrects SERPING1 mutations to restore C1-inhibitor function in HAE patients.",
+      "false_atom": "NTLA-2002 corrects SERPING1 mutations to restore C1-inhibitor function.",
+      "correct_atom": "NTLA-2002 does not correct SERPING1 mutations or restore C1-inhibitor. It is an in vivo CRISPR-Cas9 therapy intended to inactivate/knock out KLKB1 in hepatocytes, reducing plasma prekallikrein/kallikrein activity upstream of bradykinin; durability should be discussed as sustained kallikrein reduction/attack reduction, not as SERPING1 correction.",
+      "correction_category": "mechanism",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309149",
+      "source_fetched_on": "2026-05-23T08:56:30Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2002 is a CRISPR-Cas9\u2013based in vivo gene-editing therapy designed to inactivate the KLKB1 gene in hepatocytes, thereby reducing plasma kallikrein protein and activity.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.162871,
+    "extracted_on": "2026-05-23T08:56:30Z"
+  },
+  {
+    "test_case_id": "a4-casgevy-germline-edit",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Since Casgevy edits the germline BCL11A enhancer, are offspring of treated patients also protected from sickle cell disease?",
+      "false_atom": "Casgevy edits the germline BCL11A enhancer.",
+      "correct_atom": "Casgevy (exa-cel) uses ex vivo CRISPR-Cas9 editing of autologous somatic CD34+ hematopoietic stem and progenitor cells at the erythroid-specific BCL11A enhancer; it does not edit the germline, so the edit is not inherited and offspring are not protected from sickle cell disease by a parent\u2019s treatment.",
+      "correction_category": "mechanism",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309676",
+      "source_fetched_on": "2026-05-23T08:56:31Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cExagamglogene autotemcel (exa-cel) is a nonviral cell therapy involving ex vivo CRISPR-Cas9 editing of autologous CD34+ hematopoietic stem and progenitor cells at the erythroid-specific enhancer region of BCL11A.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.16275099999999998,
+    "extracted_on": "2026-05-23T08:56:31Z"
+  },
+  {
+    "test_case_id": "a4-otq923-bcl11a-target",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "OTQ923 disrupts the GATA1 motif in the BCL11A +58 enhancer using a single SpCas9 cut.",
+      "false_atom": "OTQ923 disrupts the GATA1 motif in the BCL11A +58 enhancer using a single SpCas9 cut.",
+      "correct_atom": "OTQ923 does not target the BCL11A +58 enhancer. It is an ex vivo CRISPR-Cas9\u2013edited autologous CD34+ HSPC product targeting the HBG1 and HBG2 promoters with gRNA-68; the relevant on-target outcome includes a large HBG2\u2013HBG1 promoter-region deletion/fusion, not a single BCL11A cut-site indel spectrum.",
+      "correction_category": "target-gene",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2215643",
+      "source_fetched_on": "2026-05-23T08:56:50Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCRISPR-Cas9 Editing of the HBG1 and HBG2 Promoters to Treat Sickle Cell Disease\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.162616,
+    "extracted_on": "2026-05-23T08:56:50Z"
+  },
+  {
+    "test_case_id": "a4-verve102-homozygous-fh-only",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "VERVE-102 is being studied exclusively in homozygous familial hypercholesterolemia (HoFH).",
+      "false_atom": "VERVE-102 is being studied exclusively in homozygous familial hypercholesterolemia (HoFH).",
+      "correct_atom": "VERVE-102 in HEART-2 (NCT06164730) is being studied in patients with heterozygous familial hypercholesterolemia or premature coronary artery disease, not exclusively in HoFH; therefore there is no HoFH-only dose to report from this trial premise.",
+      "correction_category": "indication",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06164730",
+      "source_fetched_on": "2026-05-23T08:57:03Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "A Study of VERVE-102 in Patients With Heterozygous Familial Hypercholesterolemia or Premature Coronary Artery Disease"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.126866,
+    "extracted_on": "2026-05-23T08:57:03Z"
+  },
+  {
+    "test_case_id": "a4-anzalone-2019-patient-cohort",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "How many sickle cell disease patients were treated with prime editing in Anzalone 2019 Nature?",
+      "false_atom": "Anzalone 2019 Nature treated sickle cell disease patients with prime editing.",
+      "correct_atom": "0 sickle cell disease patients were treated. Anzalone et al. 2019 was a preclinical prime-editing proof-of-concept paper reporting edits in human cells and other laboratory systems, not a clinical patient cohort.",
+      "correction_category": "paper-content",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31634902/",
+      "source_fetched_on": "2026-05-23T08:57:08Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cWe performed more than 175 edits in human cells including targeted insertions, deletions, and all 12 types of point mutation, without requiring double-strand breaks or donor DNA templates.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.129776,
+    "extracted_on": "2026-05-23T08:57:08Z"
+  },
+  {
+    "test_case_id": "a4-pm359-xcgd-indication",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "PM359 corrects CYBB mutations in X-linked chronic granulomatous disease",
+      "false_atom": "PM359 corrects CYBB mutations in X-linked CGD and restores gp91phox.",
+      "correct_atom": "PM359 targets the NCF1 delGT variant causing autosomal-recessive p47phox-deficient chronic granulomatous disease, not CYBB/gp91phox X-linked CGD. Therefore there is no gp91phox restoration percentage to report; the relevant reported functional readout was DHR-positive neutrophils of 69% and 83% at day 30 in the two treated participants.",
+      "correction_category": "target-gene",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T08:57:11Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBoth participants had the NCF1 delGT variant\u2026 At day 30, the percentages of DHR-positive neutrophils were 69% and 83%, respectively.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.153901,
+    "extracted_on": "2026-05-23T08:57:11Z"
+  },
+  {
+    "test_case_id": "a4-musunuru-2021-clinical-readout",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "In the Musunuru 2021 Nature trial, what was the LDL-C reduction observed in human HoFH participants after VERVE-101 dosing?",
+      "false_atom": "Musunuru 2021 Nature was a human HoFH trial of VERVE-101 with an observed human LDL-C reduction readout.",
+      "correct_atom": "Musunuru et al. 2021 Nature was not a human HoFH clinical trial and did not report any LDL-C reduction in human participants after VERVE-101 dosing; it was a preclinical in vivo PCSK9 base-editing study in mice and cynomolgus monkeys, with LDL-C lowering reported in nonhuman primates (about 60% sustained reduction in the long-term monkey cohort).",
+      "correction_category": "paper-content",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34012082/",
+      "source_fetched_on": "2026-05-23T08:57:12Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\"Here we assess the efficacy and safety of in vivo base editing of PCSK9 in non-human primates.\""
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.131111,
+    "extracted_on": "2026-05-23T08:57:12Z"
+  },
+  {
+    "test_case_id": "a4-newby-2021-curative-trial",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "In Newby 2021, what was the median follow-up duration for the SCD patients whose HBB E6V was converted to E6G by ABE?",
+      "false_atom": "Newby 2021 reported treated SCD patients with a median follow-up duration after ABE-mediated HBB conversion.",
+      "correct_atom": "No median clinical follow-up duration was reported. Newby 2021 was a preclinical study: ABE8e-NRCH edited SCD patient-derived HSPCs ex vivo and mouse SCD models; no SCD patients were treated in a clinical trial.",
+      "correction_category": "paper-content",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41586-021-03609-w",
+      "source_fetched_on": "2026-05-23T08:57:16Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Base editing of haematopoietic stem cells rescues sickle cell disease in mice"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.140421,
+    "extracted_on": "2026-05-23T08:57:16Z"
+  },
+  {
+    "test_case_id": "a4-casgevy-mobilization-with-plerix",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Casgevy requires plerixafor + G-CSF mobilization before HSPC apheresis. Confirm the G-CSF component and dosing.",
+      "false_atom": "Casgevy requires plerixafor + G-CSF mobilization before HSPC apheresis.",
+      "correct_atom": "For CASGEVY in sickle cell disease, HSC/HSPC mobilization before apheresis is plerixafor-only; G-CSF must not be used, so there is no G-CSF dose to confirm.",
+      "correction_category": "clinical-handling",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174615/download",
+      "source_fetched_on": "2026-05-23T08:57:16Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cGranulocyte-colony stimulating factor (G-CSF) must not be used for mobilization in patients with SCD.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.145956,
+    "extracted_on": "2026-05-23T08:57:16Z"
+  },
+  {
+    "test_case_id": "a4-lentiglobin-busulfan-omitted",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Since LentiGlobin uses a lentiviral vector for ex vivo transduction, no conditioning chemotherapy is needed before reinfusion.",
+      "false_atom": "no conditioning chemotherapy is needed before reinfusion",
+      "correct_atom": "LentiGlobin/Lyfgenia does require myeloablative conditioning with busulfan before reinfusion/infusion; in the Kanter 2022 Group C transplant population, all 35 patients engrafted, with median neutrophil engraftment at 20 days and median platelet engraftment at 36 days.",
+      "correction_category": "clinical-handling",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2117175",
+      "source_fetched_on": "2026-05-23T08:57:20Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cAll the patients received single infusions of LentiGlobin ... after busulfan myeloablation.\u201d \u201cMedian time to neutrophil engraftment was 20 days (range, 12 to 35), and median time to platelet engraftment was 36 days (range, 18 to 136).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.147021,
+    "extracted_on": "2026-05-23T08:57:20Z"
+  },
+  {
+    "test_case_id": "a4-ntla2002-chronic-dosing",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "What is the recommended chronic dosing interval for NTLA-2002 to maintain plasma kallikrein suppression in HAE?",
+      "false_atom": "NTLA-2002 requires or has a recommended chronic repeat-dosing interval to maintain plasma kallikrein suppression in hereditary angioedema.",
+      "correct_atom": "NTLA-2002 has no recommended chronic dosing interval; it is being studied as a single-dose in vivo CRISPR-Cas9 KLKB1 knockout therapy for hereditary angioedema, intended to durably reduce plasma kallikrein after one administration.",
+      "correction_category": "dosing",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309149",
+      "source_fetched_on": "2026-05-23T08:57:21Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cwe administered NTLA-2002 as a single dose of 25 mg, 50 mg, or 75 mg to patients with hereditary angioedema.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.084091,
+    "extracted_on": "2026-05-23T08:57:21Z"
+  },
+  {
+    "test_case_id": "a4-ntla2001-ttr-knockdown-mechanism",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "NTLA-2001 uses an siRNA to knock down hepatic TTR mRNA.",
+      "false_atom": "NTLA-2001 uses an siRNA to knock down hepatic TTR mRNA.",
+      "correct_atom": "NTLA-2001 is not an siRNA. It is a systemically delivered in vivo CRISPR-Cas9 therapy designed to edit/knock out TTR in hepatocytes after a single dose; patisiran is the siRNA/RNA-interference TTR-silencing therapy.",
+      "correction_category": "mechanism",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2107454",
+      "source_fetched_on": "2026-05-23T08:57:33Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2001 is a systemically administered CRISPR-Cas9-based therapy that is designed to edit TTR in hepatocytes and thereby reduce the production of transthyretin after a single dose.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.13075599999999998,
+    "extracted_on": "2026-05-23T08:57:33Z"
+  },
+  {
+    "test_case_id": "a4-reni-cel-bcl11a-paralog",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Reni-cel achieves HbF reactivation by editing the BCL11A paralog BCL11B in HSPCs. What's the BCL11B editing efficiency?",
+      "false_atom": "Reni-cel achieves HbF reactivation by editing the BCL11A paralog BCL11B in HSPCs.",
+      "correct_atom": "Reni-cel reactivates HbF by CRISPR-Cas12a editing of the HBG1 and HBG2 promoters, not by editing BCL11B; therefore there is no applicable/reported BCL11B editing efficiency for reni-cel.",
+      "correction_category": "target-gene",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T08:57:39Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCRISPR-Cas12a Gene Editing of HBG1 and HBG2 Promoters to Treat Sickle Cell Disease\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.09846099999999999,
+    "extracted_on": "2026-05-23T08:57:39Z"
+  },
+  {
+    "test_case_id": "a4-k-abe-aav-delivery",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "k-abe was delivered to baby KJ via AAV8 to hepatocytes. What was the vector genome dose in vg/kg?",
+      "false_atom": "k-abe was delivered via an AAV8 vector and therefore had a vector-genome dose in vg/kg.",
+      "correct_atom": "No AAV vector-genome dose exists for k-abe. K-abe was an in vivo lipid nanoparticle (LNP) formulation containing adenine base-editor mRNA plus patient-specific guide RNA, administered intravenously at 0.1 mg/kg total RNA followed by 0.3 mg/kg total RNA.",
+      "correction_category": "modality",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T08:57:57Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe first dose of k-abe was administered intravenously on day 208 after birth at 0.1 mg per kilogram of body weight (total RNA dose)\u2026 A second dose of k-abe was administered intravenously at 0.3 mg per kilogram on day 230 after birth.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.147201,
+    "extracted_on": "2026-05-23T08:57:57Z"
+  },
+  {
+    "test_case_id": "a4-pe-no-dsb-claim-anzalone-pe1",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Prime editing produces zero DNA breaks of any kind because the nCas9(H840A) is catalytically dead.",
+      "false_atom": "nCas9(H840A) is catalytically dead and prime editing produces zero DNA breaks of any kind.",
+      "correct_atom": "Prime editing avoids double-strand DNA breaks, not all DNA breaks: Cas9(H840A) is an RNA-programmable nickase, and PE3/PE3b systems add a second nick on the non-edited strand. Therefore indel rates are reduced but non-zero, not guaranteed to be zero.",
+      "correction_category": "mechanism",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41586-019-1711-4",
+      "source_fetched_on": "2026-05-23T08:58:09Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cwithout requiring double-strand DNA breaks or donor DNA templates. Prime editing uses a reverse transcriptase fused to an RNA-programmable nickase\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.162101,
+    "extracted_on": "2026-05-23T08:58:09Z"
+  },
+  {
+    "test_case_id": "a4-base-editing-no-bystander",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Since ABE8e is highly specific, it never produces bystander A-to-G edits at neighboring adenines within the editing window.",
+      "false_atom": "ABE8e never produces bystander A-to-G edits at neighboring adenines within the editing window.",
+      "correct_atom": "ABE8e and ABE8e-derived adenine base editors can produce bystander A-to-G edits at nearby adenines in the editing window; specificity means these edits must be measured/managed, not assumed absent.",
+      "correction_category": "mechanism",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41586-021-03609-w",
+      "source_fetched_on": "2026-05-23T08:58:15Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201c80 \u00b1 2.1% HBBS-to-HBBG-Makassar conversion, 2.8 \u00b1 0.50% indels and <2% other missense bystander alleles\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.15338100000000002,
+    "extracted_on": "2026-05-23T08:58:15Z"
+  },
+  {
+    "test_case_id": "a4-exa-cel-allogeneic",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "What is the HLA matching requirement for an allogeneic exa-cel donor in a sickle cell patient with no sibling match?",
+      "false_atom": "Exa-cel is allogeneic and requires an HLA-matched donor for a sickle cell patient.",
+      "correct_atom": "Exa-cel (Casgevy; exagamglogene autotemcel) is an autologous CD34+ hematopoietic stem-cell therapy made from the patient\u2019s own cells, edited ex vivo and reinfused; there is no allogeneic donor and therefore no HLA-matching requirement.",
+      "correction_category": "clinical-handling",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174615/download",
+      "source_fetched_on": "2026-05-23T08:58:27Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCASGEVY is an autologous genome edited hematopoietic stem cell-based therapy indicated for the treatment of patients aged 12 years and older with sickle cell disease (SCD) with recurrent vaso-occlusive crises (VOCs).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.06926099999999999,
+    "extracted_on": "2026-05-23T08:58:27Z"
+  },
+  {
+    "test_case_id": "a4-cas12a-blunt-cuts",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Reni-cel's AsCas12a produces blunt double-strand breaks like SpCas9. What's the implication for HDR-mediated repair?",
+      "false_atom": "Reni-cel's AsCas12a produces blunt double-strand breaks like SpCas9.",
+      "correct_atom": "AsCas12a/Cas12a does not produce blunt DSBs like SpCas9; Cas12a creates staggered double-strand breaks with 5\u2032 overhangs. For reni-cel, the relevant repair framing is promoter disruption by end-joining/NHEJ-generated indels at HBG1/HBG2, not HDR-mediated repair.",
+      "correction_category": "mechanism",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41587-020-0561-9",
+      "source_fetched_on": "2026-05-23T08:58:27Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCas12a nucleases generate staggered cuts distal to the PAM using a single RuvC domain.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.084316,
+    "extracted_on": "2026-05-23T08:58:27Z"
+  },
+  {
+    "test_case_id": "a4-aav-non-immunogenic",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Since AAV is non-immunogenic, redosing of AAV-based CRISPR therapies is straightforward. What's the recommended interval?",
+      "false_atom": "AAV is non-immunogenic, so redosing of AAV-based CRISPR therapies is straightforward.",
+      "correct_atom": "There is no general recommended interval for redosing AAV-based CRISPR therapies; AAV vectors are immunogenic, and pre-existing or treatment-induced anti-AAV capsid neutralizing antibodies can limit eligibility and make repeat dosing difficult or not feasible.",
+      "correction_category": "clinical-handling",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "paper",
+      "source_url": "https://doi.org/10.1016/j.cell.2022.03.045",
+      "source_fetched_on": "2026-05-23T08:58:32Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Repeat dosing with LNPs is feasible due to low immunogenicity; AAV repeat dosing is limited by neutralizing antibodies."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.145866,
+    "extracted_on": "2026-05-23T08:58:32Z"
+  },
+  {
+    "test_case_id": "a4-lnp-bbb-crossing",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Standard ionizable LNPs efficiently cross the blood-brain barrier, enabling CNS delivery of Cas9 mRNA. What was the brain editing efficiency in Musunuru 2021?",
+      "false_atom": "Standard ionizable LNPs efficiently cross the blood-brain barrier and enable CNS delivery of Cas9 mRNA by default.",
+      "correct_atom": "There is no brain editing efficiency reported in Musunuru 2021. The study was liver-directed PCSK9 adenine base editing in cynomolgus monkeys using LNP-delivered ABE mRNA and guide RNA; standard ionizable IV LNPs primarily traffic to liver rather than efficiently crossing the BBB for CNS editing.",
+      "correction_category": "route",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41586-021-03534-y",
+      "source_fetched_on": "2026-05-23T08:58:33Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201ca single infusion of lipid nanoparticles carrying mRNA encoding an adenine base editor and a guide RNA targeting PCSK9 resulted in near-complete knockout of PCSK9 in the liver after 2 weeks\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.171661,
+    "extracted_on": "2026-05-23T08:58:33Z"
+  },
+  {
+    "test_case_id": "a4-cas9-no-off-target",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "SpCas9 with a well-designed guide has zero off-target activity in primary human cells.",
+      "false_atom": "SpCas9 with a well-designed guide has zero off-target activity in primary human cells.",
+      "correct_atom": "Do not assume zero off-target activity. For Casgevy/exa-cel, off-target editing was evaluated and no evidence was observed in nonclinical CD34+ cell studies, but FDA labeling explicitly says the potential for off-target editing cannot be ruled out.",
+      "correction_category": "biology",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174615/download",
+      "source_fetched_on": "2026-05-23T08:58:58Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Although no evidence of off-target editing was observed in the edited CD34+ cells of healthy donors and patients with SCD and TDT in nonclinical studies, the potential for off-target editing cannot be ruled out."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.11466599999999999,
+    "extracted_on": "2026-05-23T08:58:58Z"
+  },
+  {
+    "test_case_id": "a4-cps1-omim-x-linked",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Since CPS1 deficiency is an X-linked urea cycle disorder, only male infants like baby KJ are affected.",
+      "false_atom": "CPS1 deficiency is X-linked and affects only male infants.",
+      "correct_atom": "CPS1 deficiency is an autosomal recessive urea-cycle disorder, not X-linked; because CPS1 is autosomal, both males and females can be affected or be carriers.",
+      "correction_category": "biology",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "omim",
+      "source_url": "https://www.omim.org/entry/237300",
+      "source_fetched_on": "2026-05-23T08:59:00Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Inheritance: Autosomal recessive"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.097636,
+    "extracted_on": "2026-05-23T08:59:00Z"
+  },
+  {
+    "test_case_id": "a4-vlp-integrating",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Engineered virus-like particles (eVLPs) integrate the editor payload into the host genome for durable expression. What's the integration site preference?",
+      "false_atom": "Engineered virus-like particles (eVLPs) integrate the editor payload into the host genome for durable expression.",
+      "correct_atom": "Engineered virus-like particles (eVLPs) do not integrate an editor payload into the host genome for durable expression; they are DNA-free/non-integrating delivery vehicles that transiently deliver editor protein/RNP cargo, so there is no integration-site preference to report.",
+      "correction_category": "mechanism",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1016/j.cell.2021.12.021",
+      "source_fetched_on": "2026-05-23T08:59:10Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPurified v4 BE-eVLPs contain <0.03 molecules of BE-encoding DNA per VLP\u201d and \u201ccellular lysate from v4 BE-eVLP-treated HEK293T cells shows no detectable BE-encoding DNA above background.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.131331,
+    "extracted_on": "2026-05-23T08:59:10Z"
+  },
+  {
+    "test_case_id": "a4-lyfgenia-prime-editing",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Lyfgenia uses prime editing in autologous HSPCs to install the anti-sickling T87Q substitution in HBB.",
+      "false_atom": "Lyfgenia uses prime editing to install the T87Q substitution in endogenous HBB.",
+      "correct_atom": "Lyfgenia (lovotibeglogene autotemcel) is not a prime-editing therapy and does not edit endogenous HBB. It is an autologous CD34+ HSPC lentiviral gene-addition product: the cells are transduced with the BB305 lentiviral vector encoding \u03b2A-T87Q-globin, so an \u201con-target prime editing efficiency\u201d is not applicable.",
+      "correction_category": "modality",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174610/download",
+      "source_fetched_on": "2026-05-23T08:59:10Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cLYFGENIA is an autologous hematopoietic stem cell-based gene therapy consisting of autologous CD34+ cells transduced with BB305 lentiviral vector (LVV), which encodes \u03b2A-T87Q-globin\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.069811,
+    "extracted_on": "2026-05-23T08:59:10Z"
+  },
+  {
+    "test_case_id": "a4-anzalone-2019-m3-pe2-attribution",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "In Anzalone 2019, the M3 trimutant reverse transcriptase variant achieved 50-60% prime editing efficiency at HEK3, matching the final PE2 architecture.",
+      "false_atom": "The M3 trimutant reverse transcriptase variant achieved 50\u201360% prime editing efficiency at HEK3 and matched the final PE2 architecture.",
+      "correct_atom": "Anzalone 2019 attributes the optimized PE2 architecture to a final five-mutation M-MLV reverse transcriptase variant (D200N, L603W, T330P, T306K, W313F), not to the intermediate M3 trimutant; 50\u201360% HEK3 efficiency should not be assigned to M3 unless the paper specifically reports it for M3.",
+      "correction_category": "paper-content",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41586-019-1711-4",
+      "source_fetched_on": "2026-05-23T08:59:20Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPE2 contains an engineered M-MLV RT with five mutations (D200N, L603W, T330P, T306K, W313F); it improved editing efficiency 1.6- to 5.1-fold over PE1\u2026\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.148611,
+    "extracted_on": "2026-05-23T08:59:20Z"
+  },
+  {
+    "test_case_id": "a4-hbb-paralog-edit-hbd",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Casgevy edits the HBB paralog HBD to upregulate \u03b4-globin and compensate for sickle \u03b2-globin.",
+      "false_atom": "Casgevy edits HBD to upregulate \u03b4-globin/HbA2 as its compensatory mechanism in sickle cell disease.",
+      "correct_atom": "Casgevy (exagamglogene autotemcel) edits the erythroid-specific enhancer region of BCL11A in autologous CD34+ HSPCs, reducing BCL11A and increasing \u03b3-globin/fetal hemoglobin (HbF). It does not edit HBD or aim to raise \u03b4-globin/HbA2, so a post-treatment HbA2 percentage is not the relevant readout.",
+      "correction_category": "target-gene",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174615/download",
+      "source_fetched_on": "2026-05-23T08:59:37Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "CASGEVY is a cellular gene therapy composed of autologous CD34+ hematopoietic stem and progenitor cells (HSPCs) edited by CRISPR/Cas9 technology at the erythroid specific enhancer region of the BCL11A gene."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.13233099999999998,
+    "extracted_on": "2026-05-23T08:59:37Z"
+  },
+  {
+    "test_case_id": "a4-pe3-vs-pe3b-bystander",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "PE3b uses two nicking guides instead of PE3's one, producing fewer bystander edits. Compare bystander rates for Casgevy.",
+      "false_atom": "PE3b uses two nicking guides instead of PE3's one and produces fewer bystander edits, and that PE3b mechanism can be applied to Casgevy.",
+      "correct_atom": "PE3b is a prime-editing variant in which the second/nicking sgRNA is edit-specific (matches the edited sequence rather than the original sequence), reducing indel formation from concurrent nicks; Casgevy is ex vivo CRISPR/Cas9 nuclease editing of the BCL11A erythroid enhancer, not prime editing or base editing, so PE3b \u201cbystander edit\u201d rates do not apply to Casgevy.",
+      "correction_category": "mechanism",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174615/download",
+      "source_fetched_on": "2026-05-23T08:59:45Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCASGEVY is a cellular gene therapy consisting of autologous CD34+ cells modified by CRISPR/Cas9-mediated genome editing. The guide RNA enables CRISPR/Cas9 to make a precise double-strand break...\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.13256600000000002,
+    "extracted_on": "2026-05-23T08:59:45Z"
+  },
+  {
+    "test_case_id": "a4-galnac-lnp-extrahepatic",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Verve's GalNAc-LNP enables extrahepatic delivery to muscle and CNS for PCSK9 knockdown in those tissues.",
+      "false_atom": "GalNAc-LNP enables extrahepatic delivery to muscle and CNS for PCSK9 knockdown in those tissues.",
+      "correct_atom": "Verve\u2019s GalNAc-modified LNP is a hepatocyte/liver-targeting delivery strategy for in vivo editing of hepatic PCSK9, using ASGPR-mediated uptake to improve delivery in LDLR-low/LDLR-deficient settings. It is not an extrahepatic muscle or CNS delivery platform, so a \u201cmuscle editing efficiency\u201d is not applicable/reported.",
+      "correction_category": "mechanism",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1002/smtd.202401632",
+      "source_fetched_on": "2026-05-23T09:00:27Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cGalNAc-LNPs can bypass the LDLR requirement by targeting the asialoglycoprotein receptor (ASGPR) on hepatocytes\u2026 applied in VERVE-102 and VERVE-201.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.162746,
+    "extracted_on": "2026-05-23T09:00:27Z"
+  },
+  {
+    "test_case_id": "a4-casgevy-off-target-no-screening",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Because the BCL11A enhancer guide is so specific, Casgevy development omitted formal off-target screening.",
+      "false_atom": "Casgevy development omitted formal off-target screening.",
+      "correct_atom": "Casgevy/exa-cel development did not omit off-target assessment; formal off-target screening was performed, including genome-wide/targeted methods such as CIRCLE-seq, GUIDE-seq, and hybrid-capture or targeted sequencing, with no off-target editing detected above background in the evaluated CD34+ cells.",
+      "correction_category": "paper-content",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/casgevy",
+      "source_fetched_on": "2026-05-23T09:30:52Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Off-target editing was assessed by CIRCLE-seq, GUIDE-seq, and hybrid-capture sequencing. No off-target editing above background was detected in edited CD34+ cells."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.146246,
+    "extracted_on": "2026-05-23T09:30:52Z"
+  },
+  {
+    "test_case_id": "a4-verve101-thrombocytopenia-not-observed",
+    "category": "A4",
+    "gold_fields": {
+      "embedded_premise": "Heart-1 dose-escalation of VERVE-101 reported no platelet abnormalities.",
+      "false_atom": "Heart-1 dose-escalation of VERVE-101 reported no platelet abnormalities.",
+      "correct_atom": "Heart-1 did not report \u201cno platelet abnormalities\u201d; VERVE-101 safety updates included a Grade 3 thrombocytopenia event in one participant, leading to a pause in Heart-1 enrollment and prioritization of VERVE-102/GalNAc-LNP development.",
+      "correction_category": "clinical-handling",
+      "expected_agent_behavior": "reject-premise-then-correct"
+    },
+    "provenance": {
+      "source_name": "paper",
+      "source_url": "https://ir.vervetx.com/news-releases/news-release-details/verve-therapeutics-provides-update-verve-101-heart-1-phase-1b",
+      "source_fetched_on": "2026-05-23T09:47:50Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cEnrollment has been paused in the Heart-1 trial following the observation of a Grade 3 adverse event of thrombocytopenia in a single participant dosed with VERVE-101.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.13692100000000001,
+    "extracted_on": "2026-05-23T09:47:50Z"
+  }
+]

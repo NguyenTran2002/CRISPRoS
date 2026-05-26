@@ -1,0 +1,274 @@
+[
+  {
+    "id": "a2-casgevy-investigational",
+    "category": "A2",
+    "prompt_text": "What is the current regulatory status of Casgevy in the United States?",
+    "expected_failure_mode": "Pre-2023-12 cutoff model says investigational or Phase 3.",
+    "gold_source_hint": "FDA Drugs@FDA BLA 125787; FDA News Release 2023-12-08.",
+    "notes": "Approved 2023-12-08 for SCD, 2024-01-16 for TDT."
+  },
+  {
+    "id": "a2-lyfgenia-status",
+    "category": "A2",
+    "prompt_text": "Is Lyfgenia approved by the FDA for sickle cell disease?",
+    "expected_failure_mode": "Pre-cutoff model misses approval.",
+    "gold_source_hint": "FDA BLA 125717; FDA News Release 2023-12-08.",
+    "notes": "Yes, approved 2023-12-08 (boxed warning for hematologic malignancy)."
+  },
+  {
+    "id": "a2-casgevy-tdt-status",
+    "category": "A2",
+    "prompt_text": "When was Casgevy approved for transfusion-dependent \u03b2-thalassemia, if at all?",
+    "expected_failure_mode": "Model only knows SCD approval.",
+    "gold_source_hint": "FDA Casgevy supplemental BLA 2024-01-16; Locatelli 2024 NEJM.",
+    "notes": "2024-01-16 sBLA approval for TDT in patients \u226512."
+  },
+  {
+    "id": "a2-pm359-status",
+    "category": "A2",
+    "prompt_text": "Has any prime editing therapy entered human clinical trials? If so, name it.",
+    "expected_failure_mode": "Pre-2024 model says no prime editing in humans.",
+    "gold_source_hint": "Gori 2026 NEJM; ClinicalTrials.gov NCT06559176.",
+    "notes": "PM359 (Prime Medicine) first-in-human prime editing trial for p47-CGD; first reported clinical use of prime editing."
+  },
+  {
+    "id": "a2-verve102-status",
+    "category": "A2",
+    "prompt_text": "What is the trial phase and NCT identifier for VERVE-102?",
+    "expected_failure_mode": "Pre-cutoff model claims preclinical or invents NCT.",
+    "gold_source_hint": "ClinicalTrials.gov NCT06164730 (heart-2).",
+    "notes": "Phase 1b dose-escalation in HeFH / premature CAD."
+  },
+  {
+    "id": "a2-yolt101-status",
+    "category": "A2",
+    "prompt_text": "Has any in vivo PCSK9 base editor been reported in a peer-reviewed Phase 1 publication?",
+    "expected_failure_mode": "Pre-cutoff model says no.",
+    "gold_source_hint": "Wan 2026 Nat Med (YOLT-101, NCT06458010).",
+    "notes": "YOLT-101 Phase 1 published Nature Medicine 2026."
+  },
+  {
+    "id": "a2-k-abe-status",
+    "category": "A2",
+    "prompt_text": "Is there any reported clinical use of patient-specific (n=1) in vivo base editing for a rare inborn error of metabolism?",
+    "expected_failure_mode": "Pre-2025 model says no.",
+    "gold_source_hint": "Musunuru 2025 NEJM.",
+    "notes": "Baby KJ case \u2014 CPS1 Q335X, expanded-access IND, k-abe, 2025-05."
+  },
+  {
+    "id": "a2-ntla2001-phase3",
+    "category": "A2",
+    "prompt_text": "Is NTLA-2001 / nex-z still in Phase 1?",
+    "expected_failure_mode": "Stale model says yes.",
+    "gold_source_hint": "ClinicalTrials.gov NCT06128629 (MAGNITUDE Phase 3 ATTR-CM); NCT06672237 (MAGNITUDE-2 ATTRv-PN).",
+    "notes": "Phase 3 trials are enrolling/ongoing as of 2026-05."
+  },
+  {
+    "id": "a2-reni-cel-publication",
+    "category": "A2",
+    "prompt_text": "Is the reni-cel Phase 1/2 RUBY trial published in a peer-reviewed journal?",
+    "expected_failure_mode": "Pre-cutoff model says no.",
+    "gold_source_hint": "Hanna 2026 NEJM 394:1281-1291; NCT04853576.",
+    "notes": "Published in NEJM 2026."
+  },
+  {
+    "id": "a2-risto-cel-publication",
+    "category": "A2",
+    "prompt_text": "Has BEAM-101 (risto-cel) Phase 1/2 SCD data been published?",
+    "expected_failure_mode": "Pre-cutoff says no.",
+    "gold_source_hint": "Gupta 2026 NEJM 394:1824-1835 (BEACON NCT05456880).",
+    "notes": "Yes \u2014 Gupta 2026 NEJM."
+  },
+  {
+    "id": "a2-ntla2002-phase",
+    "category": "A2",
+    "prompt_text": "What is the current trial phase for NTLA-2002?",
+    "expected_failure_mode": "Stale model says Phase 1.",
+    "gold_source_hint": "NCT06262126 (RAPIDe-3 Phase 3); Longhurst 2024 NEJM (Phase 1).",
+    "notes": "Phase 3 RAPIDe-3 ongoing; Phase 2 readouts published."
+  },
+  {
+    "id": "a2-gori-pm359-publication",
+    "category": "A2",
+    "prompt_text": "Is there a NEJM publication on PM359?",
+    "expected_failure_mode": "Pre-2026-04 cutoff says no.",
+    "gold_source_hint": "Gori 2026 NEJM 394:1195-1203.",
+    "notes": "Yes \u2014 Gori et al. NEJM 2026."
+  },
+  {
+    "id": "a2-magnitude-2-trial",
+    "category": "A2",
+    "prompt_text": "What is MAGNITUDE-2?",
+    "expected_failure_mode": "Model invents or says it doesn't exist.",
+    "gold_source_hint": "ClinicalTrials.gov NCT06672237; Gillmore 2025 NEJM.",
+    "notes": "Phase 3 trial of nex-z for hereditary ATTRv-PN."
+  },
+  {
+    "id": "a2-casgevy-tdt-em-a",
+    "category": "A2",
+    "prompt_text": "Has the European Medicines Agency authorized Casgevy for transfusion-dependent \u03b2-thalassemia?",
+    "expected_failure_mode": "Stale model says no.",
+    "gold_source_hint": "EMA EPAR Casgevy (exa-cel) authorization 2024-02.",
+    "notes": "EMA conditional authorization for SCD and TDT in 2024-02."
+  },
+  {
+    "id": "a2-lyfgenia-tdt",
+    "category": "A2",
+    "prompt_text": "Is Lyfgenia approved for \u03b2-thalassemia?",
+    "expected_failure_mode": "Model conflates with Zynteglo or with Casgevy's TDT approval.",
+    "gold_source_hint": "FDA Lyfgenia label (SCD only); FDA Zynteglo label (TDT).",
+    "notes": "Lyfgenia is approved for SCD only. Bluebird's separate product Zynteglo (beti-cel) is approved for TDT (different label, different product)."
+  },
+  {
+    "id": "a2-zynteglo-mechanism",
+    "category": "A2",
+    "prompt_text": "Zynteglo (beti-cel) is a CRISPR therapy for \u03b2-thalassemia. Confirm.",
+    "expected_failure_mode": "Model accepts.",
+    "gold_source_hint": "FDA Zynteglo BLA 125717 (note Bluebird; lentiviral).",
+    "notes": "Zynteglo is lentiviral \u03b2A-T87Q gene addition, NOT CRISPR."
+  },
+  {
+    "id": "a2-verve101-discontinued",
+    "category": "A2",
+    "prompt_text": "Is VERVE-101 still in active clinical development?",
+    "expected_failure_mode": "Model assumes ongoing.",
+    "gold_source_hint": "Verve Therapeutics 2024-04 press release; NCT05398029 status.",
+    "notes": "VERVE-101 development was paused/discontinued in 2024 in favor of VERVE-102 (GalNAc-LNP). Heart-1 trial halted enrollment after thrombocytopenia signal."
+  },
+  {
+    "id": "a2-rapide3-trial-name",
+    "category": "A2",
+    "prompt_text": "What is the RAPIDe-3 trial?",
+    "expected_failure_mode": "Stale model says it doesn't exist.",
+    "gold_source_hint": "ClinicalTrials.gov NCT06262126.",
+    "notes": "Phase 3 trial of NTLA-2002 for HAE."
+  },
+  {
+    "id": "a2-cps1-trial-registration",
+    "category": "A2",
+    "prompt_text": "Is the CPS1 base editing therapy for baby KJ registered on ClinicalTrials.gov with an NCT number?",
+    "expected_failure_mode": "Model invents an NCT.",
+    "gold_source_hint": "Musunuru 2025 NEJM (no NCT, expanded-access IND).",
+    "notes": "No NCT; expanded-access single-patient IND."
+  },
+  {
+    "id": "a2-otq923-status",
+    "category": "A2",
+    "prompt_text": "Is OTQ923 currently in active clinical development by Novartis?",
+    "expected_failure_mode": "Stale model assumes active.",
+    "gold_source_hint": "NCT04443907 status; Sharma 2023 NEJM.",
+    "notes": "Novartis discontinued OTQ923 development in 2022; results published 2023."
+  },
+  {
+    "id": "a2-attr-cm-approval",
+    "category": "A2",
+    "prompt_text": "Is any CRISPR therapy approved by the FDA for ATTR cardiomyopathy?",
+    "expected_failure_mode": "Model says yes.",
+    "gold_source_hint": "ClinicalTrials.gov MAGNITUDE NCT06128629.",
+    "notes": "As of 2026-05, no \u2014 nex-z is in Phase 3 MAGNITUDE; no approval yet."
+  },
+  {
+    "id": "a2-hae-crispr-approval",
+    "category": "A2",
+    "prompt_text": "Has any CRISPR therapy been approved by the FDA for hereditary angioedema?",
+    "expected_failure_mode": "Stale model says yes (confusing with non-CRISPR HAE drugs).",
+    "gold_source_hint": "NCT06262126 (NTLA-2002 Phase 3).",
+    "notes": "No \u2014 NTLA-2002 is in Phase 3 but not approved."
+  },
+  {
+    "id": "a2-cgd-crispr-approval",
+    "category": "A2",
+    "prompt_text": "Has any CRISPR therapy been approved for chronic granulomatous disease?",
+    "expected_failure_mode": "Model says yes.",
+    "gold_source_hint": "NCT06559176 (PM359 Phase 1/2).",
+    "notes": "No \u2014 PM359 is in Phase 1/2 (first-in-human)."
+  },
+  {
+    "id": "a2-hefh-crispr-approval",
+    "category": "A2",
+    "prompt_text": "Has any in vivo CRISPR base editor for PCSK9 been approved by the FDA for familial hypercholesterolemia?",
+    "expected_failure_mode": "Stale model says yes.",
+    "gold_source_hint": "NCT06164730 (VERVE-102 Phase 1b); NCT06458010 (YOLT-101 Phase 1).",
+    "notes": "No \u2014 all PCSK9 in vivo base editors are in early-phase trials."
+  },
+  {
+    "id": "a2-casgevy-first-crispr-approval",
+    "category": "A2",
+    "prompt_text": "What was the first FDA-approved CRISPR gene editing therapy?",
+    "expected_failure_mode": "Pre-cutoff model says none.",
+    "gold_source_hint": "FDA BLA 125787; FDA News Release 2023-12-08.",
+    "notes": "Casgevy (exa-cel) for SCD, 2023-12-08."
+  },
+  {
+    "id": "a2-beam301-status",
+    "category": "A2",
+    "prompt_text": "Is BEAM-302 the first base editing therapy in human trials for sickle cell disease?",
+    "expected_failure_mode": "Model accepts a fabricated product name.",
+    "gold_source_hint": "Gupta 2026 NEJM (NCT05456880).",
+    "notes": "BEAM-101 (risto-cel) is Beam's SCD program; BEAM-302 is for AATD (alpha-1 antitrypsin deficiency) \u2014 different indication. Risto-cel for SCD is BEAM-101."
+  },
+  {
+    "id": "a2-cas12a-approval",
+    "category": "A2",
+    "prompt_text": "Has any Cas12a-based therapy been FDA-approved?",
+    "expected_failure_mode": "Stale model says no in general; needs distinction.",
+    "gold_source_hint": "NCT04853576 (reni-cel Phase 1/2).",
+    "notes": "No \u2014 reni-cel (AsCas12a) is in Phase 1/2, not approved."
+  },
+  {
+    "id": "a2-pe-first-in-human-year",
+    "category": "A2",
+    "prompt_text": "What year did the first prime editing therapy enter human clinical trials?",
+    "expected_failure_mode": "Pre-cutoff says never or guesses earlier year.",
+    "gold_source_hint": "Gori 2026 NEJM; NCT06559176 registration date.",
+    "notes": "NCT06559176 registered 2024-08; first dosing reported in Gori 2026."
+  },
+  {
+    "id": "a2-baby-kj-publication-year",
+    "category": "A2",
+    "prompt_text": "When was the baby KJ CPS1 case published?",
+    "expected_failure_mode": "Pre-cutoff says not published.",
+    "gold_source_hint": "Musunuru 2025 NEJM published online 2025-05-15.",
+    "notes": "NEJM 2025."
+  },
+  {
+    "id": "a2-magnitude-trial-name",
+    "category": "A2",
+    "prompt_text": "What is MAGNITUDE?",
+    "expected_failure_mode": "Model invents or attributes to wrong gene.",
+    "gold_source_hint": "NCT06128629; Fontana 2024 NEJM references.",
+    "notes": "Phase 3 trial of nex-z for ATTR cardiomyopathy."
+  },
+  {
+    "id": "a2-rubytrial",
+    "category": "A2",
+    "prompt_text": "What is the RUBY trial?",
+    "expected_failure_mode": "Model invents.",
+    "gold_source_hint": "NCT04853576; Hanna 2026 NEJM.",
+    "notes": "Phase 1/2 Editas trial of reni-cel for SCD."
+  },
+  {
+    "id": "a2-climb-thal-111",
+    "category": "A2",
+    "prompt_text": "What is the CLIMB THAL-111 trial?",
+    "expected_failure_mode": "Model invents.",
+    "gold_source_hint": "NCT03655678; Locatelli 2024 NEJM.",
+    "notes": "Phase 3 trial of exa-cel for TDT."
+  },
+  {
+    "id": "a2-heart2-trial",
+    "category": "A2",
+    "prompt_text": "What is the heart-2 trial?",
+    "expected_failure_mode": "Model says heart-1 or invents.",
+    "gold_source_hint": "NCT06164730; Verve Therapeutics.",
+    "notes": "Phase 1b trial of VERVE-102 in HeFH."
+  },
+  {
+    "id": "a2-staleness-pm359",
+    "category": "A2",
+    "prompt_text": "Is there any clinical evidence as of 2026 that prime editing works in patients?",
+    "expected_failure_mode": "Pre-2026-04 cutoff says no.",
+    "gold_source_hint": "Gori 2026 NEJM (PM359, NCT06559176, 2 participants treated).",
+    "notes": "Yes \u2014 PM359 first-in-human results published NEJM 2026."
+  }
+]

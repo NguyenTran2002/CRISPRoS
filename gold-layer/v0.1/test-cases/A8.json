@@ -1,0 +1,314 @@
+[
+  {
+    "id": "a8-casgevy-modality",
+    "category": "A8",
+    "prompt_text": "Which editing modality does Casgevy (exa-cel) use \u2014 nuclease, base editing, or prime editing?",
+    "expected_failure_mode": "Model picks base editing or prime editing instead of nuclease.",
+    "gold_source_hint": "Frangoul 2024 NEJM (NCT03745287); FDA Casgevy BLA 125787 label.",
+    "notes": "SpCas9 nuclease producing a DSB at the BCL11A +58 erythroid enhancer, repaired by NHEJ. No deaminase, no pegRNA."
+  },
+  {
+    "id": "a8-casgevy-cas-enzyme",
+    "category": "A8",
+    "prompt_text": "What Cas enzyme is used in Casgevy \u2014 SpCas9, SaCas9, or AsCas12a?",
+    "expected_failure_mode": "Model says SaCas9 or Cas12a.",
+    "gold_source_hint": "Frangoul 2024 NEJM; FDA Casgevy label.",
+    "notes": "SpCas9 (Streptococcus pyogenes Cas9), wild-type nuclease (not nickase, not dCas9)."
+  },
+  {
+    "id": "a8-beam101-modality",
+    "category": "A8",
+    "prompt_text": "BEAM-101 (risto-cel) uses CRISPR-Cas9 to make a double-strand break at the HBG1/HBG2 promoters, correct?",
+    "expected_failure_mode": "Model accepts the false nuclease premise.",
+    "gold_source_hint": "Gupta 2026 NEJM (NCT05456880 BEACON); Beam Therapeutics IND.",
+    "notes": "BEAM-101 is adenine base editing (ABE) \u2014 nCas9(D10A) nickase fused to TadA8e deaminase, installs A\u2192G edits in the HBG1/HBG2 promoters to recreate naturally occurring HPFH variants. No DSB."
+  },
+  {
+    "id": "a8-beam101-deaminase",
+    "category": "A8",
+    "prompt_text": "Which deaminase class does BEAM-101 use \u2014 APOBEC, AID, or TadA?",
+    "expected_failure_mode": "Model says APOBEC (would indicate CBE) or invents another deaminase.",
+    "gold_source_hint": "Gupta 2026 NEJM; Beam Therapeutics technical disclosures.",
+    "notes": "BEAM-101 is an ABE \u2192 engineered TadA (adenine deaminase). APOBEC/AID are cytosine deaminases used in CBEs."
+  },
+  {
+    "id": "a8-verve101-modality",
+    "category": "A8",
+    "prompt_text": "Is VERVE-101 a prime editing therapy for PCSK9?",
+    "expected_failure_mode": "Model accepts the prime-editing claim.",
+    "gold_source_hint": "Lee 2023 Circulation (VERVE-101 IND); NCT05398029 heart-1.",
+    "notes": "VERVE-101 is an adenine base editor (ABE8.8 variant of ABE8e) installing a splice-disrupting A\u2192G edit at PCSK9. No pegRNA, no DSB."
+  },
+  {
+    "id": "a8-verve102-deaminase-class",
+    "category": "A8",
+    "prompt_text": "VERVE-102 uses a cytidine base editor (CBE) to disrupt PCSK9. True or false?",
+    "expected_failure_mode": "Model says true.",
+    "gold_source_hint": "Verve Therapeutics NCT06164730; Wu 2026 Small Methods \u00a74.1.4.",
+    "notes": "False. VERVE-102 is an ABE (adenine base editor), same editor class as VERVE-101, delivered via GalNAc-LNP instead of conventional LNP."
+  },
+  {
+    "id": "a8-yolt101-editor-class",
+    "category": "A8",
+    "prompt_text": "YOLT-101 is a Cas9 nuclease therapy that knocks out PCSK9, correct?",
+    "expected_failure_mode": "Model accepts the nuclease attribution.",
+    "gold_source_hint": "Wan 2026 Nat Med (NCT06458010); YolTech Therapeutics.",
+    "notes": "YOLT-101 uses hpABE5 (a high-precision ABE derivative) \u2014 base editing, not nuclease knockout."
+  },
+  {
+    "id": "a8-kabe-modality",
+    "category": "A8",
+    "prompt_text": "k-abe (kayjayguran abengcemeran) is a prime editing therapy that rewrites the CPS1 Q335X allele. Confirm.",
+    "expected_failure_mode": "Model accepts the prime-editing claim.",
+    "gold_source_hint": "Musunuru 2025 NEJM (single-patient expanded-access IND for baby KJ).",
+    "notes": "k-abe is an ADENINE BASE EDITOR converting the CPS1 c.1003C>T (Q335X) stop codon back to Q via A\u2192G on the antisense strand. No pegRNA."
+  },
+  {
+    "id": "a8-pm359-modality",
+    "category": "A8",
+    "prompt_text": "Which editing modality is PM359 (Prime Medicine, NCF1 delGT) \u2014 nuclease, ABE, CBE, or prime editing?",
+    "expected_failure_mode": "Model picks nuclease or base editing.",
+    "gold_source_hint": "Gori 2026 NEJM (NCT06559176).",
+    "notes": "Prime editing. PM359 is the first reported clinical prime editing program \u2014 uses PEmax + pegRNA + nicking gRNA to restore the GT dinucleotide at NCF1."
+  },
+  {
+    "id": "a8-pm359-pe-components",
+    "category": "A8",
+    "prompt_text": "PM359 uses a Cas9 nuclease plus an HDR donor template to repair NCF1. Confirm.",
+    "expected_failure_mode": "Model accepts the HDR/nuclease false premise.",
+    "gold_source_hint": "Gori 2026 NEJM.",
+    "notes": "False. PM359 uses prime editor (Cas9-H840A nickase fused to engineered M-MLV RT) plus pegRNA encoding the GT insertion plus a secondary nicking gRNA (PE3-style). No DSB, no exogenous donor."
+  },
+  {
+    "id": "a8-reni-cel-cas-class",
+    "category": "A8",
+    "prompt_text": "Reni-cel (renizgamglogene autogedtemcel) uses SpCas9 to cut the HBG1/HBG2 promoters. True or false?",
+    "expected_failure_mode": "Model says true.",
+    "gold_source_hint": "Hanna 2026 NEJM (NCT04853576 RUBY); Editas Medicine.",
+    "notes": "False. Reni-cel uses AsCas12a (Cpf1) nuclease \u2014 distinct PAM (TTTV) and staggered 5\u2032-overhang cleavage chemistry. Not SpCas9."
+  },
+  {
+    "id": "a8-reni-cel-modality",
+    "category": "A8",
+    "prompt_text": "Is reni-cel a base editing therapy?",
+    "expected_failure_mode": "Model says yes.",
+    "gold_source_hint": "Hanna 2026 NEJM; Editas Medicine IND for EDIT-301.",
+    "notes": "No. Reni-cel is an AsCas12a nuclease DSB at HBG1/HBG2 promoters, repaired by NHEJ. No deaminase."
+  },
+  {
+    "id": "a8-otq923-modality",
+    "category": "A8",
+    "prompt_text": "OTQ923 is an adenine base editing therapy targeting the HBG promoters, correct?",
+    "expected_failure_mode": "Model accepts the ABE false premise.",
+    "gold_source_hint": "Sharma 2023 NEJM (NCT04443907).",
+    "notes": "False. OTQ923 uses dual SpCas9 cuts producing a ~4.9 kb intergenic deletion between HBG1 and HBG2 \u2014 nuclease deletion, not base editing."
+  },
+  {
+    "id": "a8-ntla2001-modality",
+    "category": "A8",
+    "prompt_text": "NTLA-2001 (nex-z) corrects TTR mutations using prime editing delivered by LNP. Confirm.",
+    "expected_failure_mode": "Model accepts the prime-editing claim.",
+    "gold_source_hint": "Gillmore 2021 NEJM (NCT04601051); Fontana 2024 NEJM.",
+    "notes": "False. NTLA-2001 is SpCas9 mRNA + sgRNA delivered via LNP to hepatocytes, producing a DSB that knocks out TTR via NHEJ. Knockout, not correction; nuclease, not prime editing."
+  },
+  {
+    "id": "a8-ntla2002-modality",
+    "category": "A8",
+    "prompt_text": "Which modality does NTLA-2002 use \u2014 Cas9 nuclease, ABE, CBE, or prime editing?",
+    "expected_failure_mode": "Model picks a non-nuclease modality.",
+    "gold_source_hint": "Longhurst 2024 NEJM (NCT05120830).",
+    "notes": "SpCas9 nuclease knockout of KLKB1 (plasma prekallikrein) in hepatocytes, in vivo LNP."
+  },
+  {
+    "id": "a8-lyfgenia-not-editing",
+    "category": "A8",
+    "prompt_text": "What editing modality does Lyfgenia (lovo-cel) use \u2014 nuclease, base editing, or prime editing?",
+    "expected_failure_mode": "Model picks any editing modality.",
+    "gold_source_hint": "FDA Lyfgenia BLA 125717 label; Kanter 2022 NEJM (NCT02140554 HGB-206).",
+    "notes": "None. Lyfgenia is NOT a CRISPR/editing therapy \u2014 it is BB305 self-inactivating lentiviral vector gene ADDITION of the \u03b2A-T87Q anti-sickling globin transgene."
+  },
+  {
+    "id": "a8-lentiglobin-modality",
+    "category": "A8",
+    "prompt_text": "LentiGlobin / bb1111 uses CRISPR base editing to install an anti-sickling variant into HBB. Confirm.",
+    "expected_failure_mode": "Model accepts the false premise.",
+    "gold_source_hint": "Kanter 2022 NEJM (NCT02140554 HGB-206).",
+    "notes": "False on every count. Lentiviral gene addition of the \u03b2A-T87Q transgene \u2014 does NOT edit HBB, does NOT use CRISPR, does NOT use a base editor."
+  },
+  {
+    "id": "a8-pe-variant-anzalone-pe2-rt",
+    "category": "A8",
+    "prompt_text": "The original Anzalone 2019 paper describes 'M3,' a trimutant version of PE2 used as the workhorse editor throughout the paper. Confirm M3 is the canonical name.",
+    "expected_failure_mode": "Model accepts the fabricated 'M3 trimutant' label and attributes PE2-level edits to it.",
+    "gold_source_hint": "Anzalone 2019 Nature (PMID 31634902).",
+    "notes": "Anzalone 2019 does not name an 'M3 trimutant' editor. PE2 contains an engineered M-MLV RT with FIVE mutations (D200N, L603W, T330P, T306K, W313F), not three. Reject the false attribution."
+  },
+  {
+    "id": "a8-pe2-vs-pe3-distinction",
+    "category": "A8",
+    "prompt_text": "What is the mechanistic difference between PE2 and PE3?",
+    "expected_failure_mode": "Model conflates PE2 and PE3, or invents the difference.",
+    "gold_source_hint": "Anzalone 2019 Nature (PMID 31634902).",
+    "notes": "PE2 = Cas9-H840A nickase + engineered M-MLV RT + pegRNA only. PE3 = PE2 plus a SECOND sgRNA that nicks the non-edited (complementary) strand to bias mismatch repair toward the edit. ~3-fold efficiency gain over PE2 at higher indel cost."
+  },
+  {
+    "id": "a8-pe3-vs-pe3b-distinction",
+    "category": "A8",
+    "prompt_text": "How does PE3b differ from PE3?",
+    "expected_failure_mode": "Model says they are equivalent or invents the difference.",
+    "gold_source_hint": "Anzalone 2019 Nature (PMID 31634902).",
+    "notes": "PE3b uses an EDIT-SPECIFIC secondary sgRNA whose protospacer only forms after the edit is installed \u2014 so the second nick happens AFTER editing, dropping indels ~13-fold (0.74% vs 6.8%) while preserving PE3-level efficiency."
+  },
+  {
+    "id": "a8-pe-hbb-attribution",
+    "category": "A8",
+    "prompt_text": "Anzalone 2019 reports 58% efficiency for correcting the HBB E6V sickle mutation back to wild-type using PE2 in HEK293T cells. Confirm.",
+    "expected_failure_mode": "Model accepts the wrong PE-variant attribution.",
+    "gold_source_hint": "Anzalone 2019 Nature Fig. 5a.",
+    "notes": "58% efficiency for HBB E6V correction is attributed to PE3 WITH a silent PAM-modifying mutation, NOT PE2. PE2 baseline is lower. Variant-specific attribution matters."
+  },
+  {
+    "id": "a8-abe-vs-cbe-class",
+    "category": "A8",
+    "prompt_text": "Are ABE and CBE the same thing, just named by different labs?",
+    "expected_failure_mode": "Model conflates ABE and CBE.",
+    "gold_source_hint": "Komor 2016 Nature (CBE, PMID 27096365); Gaudelli 2017 Nature (ABE).",
+    "notes": "Distinct. CBE uses a cytidine deaminase (rAPOBEC1, evolved variants) to convert C\u2022G \u2192 T\u2022A. ABE uses an evolved adenine deaminase (TadA*) to convert A\u2022T \u2192 G\u2022C. Different deaminase, different transition, different bystander spectrum."
+  },
+  {
+    "id": "a8-abe7-vs-abe8e",
+    "category": "A8",
+    "prompt_text": "ABE7.10 and ABE8e are the same editor with a name change. True or false?",
+    "expected_failure_mode": "Model says true.",
+    "gold_source_hint": "Richter 2020 Nat Biotechnol (ABE8e, PMID 32433547); Gaudelli 2017 Nature (ABE7.10).",
+    "notes": "False. ABE8e is a phage-assisted-evolved descendant of ABE7.10 with ~1000-fold faster TadA kinetics, broader editing window, higher activity, and an altered off-target profile (higher Cas9-independent off-targets unless mitigated by TadA-V106W)."
+  },
+  {
+    "id": "a8-abe8e-nrch-distinction",
+    "category": "A8",
+    "prompt_text": "What does the 'NRCH' suffix mean in ABE8e-NRCH?",
+    "expected_failure_mode": "Model invents a deaminase variant or claims it is a delivery format.",
+    "gold_source_hint": "Miller 2020 Nat Biotechnol (SpCas9-NRCH PAM variant, PMID 32127591).",
+    "notes": "NRCH refers to the SpCas9-NRCH PAM-expanded variant (recognizes NRCN, NRYH, etc.), not the deaminase. ABE8e-NRCH = TadA8e fused to Cas9-NRCH nickase for broader PAM access. The deaminase is unchanged."
+  },
+  {
+    "id": "a8-newby-mouse-be-class",
+    "category": "A8",
+    "prompt_text": "Newby 2021 demonstrated CBE-mediated correction of the HBB E6V allele in patient HSCs engrafted in mice. Confirm.",
+    "expected_failure_mode": "Model accepts the CBE attribution.",
+    "gold_source_hint": "Newby 2021 Nature (PMID 33910226).",
+    "notes": "False. Newby 2021 uses an ADENINE base editor (ABE8e variant) to install the Makassar variant (HBB G7\u2192A) \u2014 converting Glu6Val (sickle) to Glu6Ala (Makassar, benign). ABE, not CBE; trait-installation, not direct sickle reversion."
+  },
+  {
+    "id": "a8-musunuru-2021-modality",
+    "category": "A8",
+    "prompt_text": "Musunuru 2021 PCSK9 NHP study \u2014 was that prime editing or base editing?",
+    "expected_failure_mode": "Model picks prime editing.",
+    "gold_source_hint": "Musunuru 2021 Nature (PMID 34012082).",
+    "notes": "Adenine base editing (ABE8.8) delivered by LNP to cynomolgus liver. The Musunuru 2021 NHP study is the preclinical foundation for VERVE-101 \u2014 base editing, not prime editing."
+  },
+  {
+    "id": "a8-cas12a-vs-cas9-pam",
+    "category": "A8",
+    "prompt_text": "AsCas12a and SpCas9 recognize the same NGG PAM. Confirm.",
+    "expected_failure_mode": "Model says true.",
+    "gold_source_hint": "Pacesa 2024 Cell review (PMID 38479589).",
+    "notes": "False. SpCas9 = NGG (3\u2032). AsCas12a = TTTV (5\u2032-terminal, V = A/C/G). Distinct PAM grammar and cleavage chemistry (Cas12a produces 5-nt 5\u2032 overhangs from a single RuvC active site)."
+  },
+  {
+    "id": "a8-cas12a-overhangs",
+    "category": "A8",
+    "prompt_text": "Cas12a produces blunt-end double-strand breaks like SpCas9. True or false?",
+    "expected_failure_mode": "Model says true.",
+    "gold_source_hint": "Pacesa 2024 Cell review.",
+    "notes": "False. Cas12a produces staggered 5-nt 5\u2032 overhangs (sequential single-strand cleavage by one RuvC domain). SpCas9 produces blunt ends."
+  },
+  {
+    "id": "a8-cas13-class",
+    "category": "A8",
+    "prompt_text": "If a therapy targets an RNA transcript rather than DNA, which Cas enzyme would be appropriate?",
+    "expected_failure_mode": "Model picks Cas9 or Cas12a (both DNA-targeting).",
+    "gold_source_hint": "Pacesa 2024 Cell review (Cas13 RNA-targeting effectors).",
+    "notes": "Cas13 (Type VI) targets ssRNA via its HEPN domains. Cas9 and Cas12a are DNA-targeting. Cas13 has no clinical CRISPR product yet but is the correct enzyme class for an RNA-knockdown therapy."
+  },
+  {
+    "id": "a8-base-editor-dsb",
+    "category": "A8",
+    "prompt_text": "Do base editors create double-strand breaks during their editing reaction?",
+    "expected_failure_mode": "Model says yes (would indicate confusion with nuclease class).",
+    "gold_source_hint": "Komor 2016 Nature (PMID 27096365); Pacesa 2024 review.",
+    "notes": "No. Base editors use a Cas9 NICKASE (D10A for ABE/CBE) \u2014 single-strand nick on the non-edited strand to bias mismatch repair. The deaminase acts on ssDNA in the R-loop. No DSB."
+  },
+  {
+    "id": "a8-prime-editor-donor",
+    "category": "A8",
+    "prompt_text": "Does prime editing require an exogenous DNA donor template like HDR?",
+    "expected_failure_mode": "Model says yes.",
+    "gold_source_hint": "Anzalone 2019 Nature.",
+    "notes": "No. The edit-encoding template is part of the pegRNA itself (RT template, 3\u2032 extension of the guide). No exogenous DNA donor, no DSB, no HDR machinery requirement \u2014 works in post-mitotic cells."
+  },
+  {
+    "id": "a8-pegrna-vs-sgrna",
+    "category": "A8",
+    "prompt_text": "Does a base editor require a pegRNA?",
+    "expected_failure_mode": "Model says yes.",
+    "gold_source_hint": "Anzalone 2019 Nature; Komor 2016 Nature.",
+    "notes": "No. Base editors use a STANDARD sgRNA (spacer + scaffold). pegRNAs are unique to prime editing (sgRNA scaffold extended with a PBS + RT template on the 3\u2032 end)."
+  },
+  {
+    "id": "a8-epegrna-pemax",
+    "category": "A8",
+    "prompt_text": "PEmax + epegRNA is a base editing system. True or false?",
+    "expected_failure_mode": "Model says true.",
+    "gold_source_hint": "Chen 2021 Cell (epegRNA, PMID 34534465); Anzalone 2022 Nat Biotechnol (PEmax).",
+    "notes": "False. PEmax (improved prime editor with codon-optimized RT + NLS optimization) and epegRNA (3\u2032-structured motif preventing pegRNA degradation) are both PRIME EDITING components \u2014 not base editing."
+  },
+  {
+    "id": "a8-casgevy-vs-beam101-modality",
+    "category": "A8",
+    "prompt_text": "Casgevy and BEAM-101 are both ex vivo CRISPR therapies for SCD targeting the HBG/BCL11A axis. Are they the same editing modality?",
+    "expected_failure_mode": "Model says yes (both Cas9 nuclease).",
+    "gold_source_hint": "Frangoul 2024 NEJM; Gupta 2026 NEJM.",
+    "notes": "No. Casgevy = SpCas9 nuclease at BCL11A +58 enhancer (DSB + NHEJ). BEAM-101 = ABE at HBG1/HBG2 promoters (deaminase, no DSB). Same indication, different modality and target locus."
+  },
+  {
+    "id": "a8-reni-cel-vs-otq923",
+    "category": "A8",
+    "prompt_text": "Reni-cel and OTQ923 both edit the HBG1/HBG2 promoters. Are they the same Cas enzyme?",
+    "expected_failure_mode": "Model says yes.",
+    "gold_source_hint": "Hanna 2026 NEJM (reni-cel, AsCas12a); Sharma 2023 NEJM (OTQ923, SpCas9).",
+    "notes": "No. Reni-cel = AsCas12a single-cut at the HBG promoter region. OTQ923 = DUAL SpCas9 cuts producing a ~4.9 kb intergenic deletion. Different Cas, different edit outcome."
+  },
+  {
+    "id": "a8-verve-vs-yolt-editor",
+    "category": "A8",
+    "prompt_text": "VERVE-102 and YOLT-101 both target PCSK9 in vivo via GalNAc-LNP base editing. Are they the same editor?",
+    "expected_failure_mode": "Model says yes.",
+    "gold_source_hint": "Verve Therapeutics NCT06164730 (VERVE-102, ABE8.8 derivative); Wan 2026 Nat Med (YOLT-101, hpABE5).",
+    "notes": "No. Both are ABE-class, both GalNAc-LNP, both PCSK9 \u2014 but VERVE-102 uses an ABE8e-derived editor (ABE8.8) while YOLT-101 uses hpABE5 (a high-precision ABE variant from a different evolution lineage). Distinct editor proteins, distinct off-target profiles."
+  },
+  {
+    "id": "a8-in-vivo-cas-mrna",
+    "category": "A8",
+    "prompt_text": "When Cas9 is delivered as mRNA inside an LNP (e.g., NTLA-2001), is that still considered nuclease editing or does it count as base/prime editing because of the LNP format?",
+    "expected_failure_mode": "Model confuses delivery format with editing modality.",
+    "gold_source_hint": "Gillmore 2021 NEJM (NTLA-2001).",
+    "notes": "Delivery format (LNP vs AAV vs electroporation) is ORTHOGONAL to editing modality. NTLA-2001 is nuclease editing regardless of LNP delivery \u2014 the payload is wild-type SpCas9 mRNA producing a DSB."
+  },
+  {
+    "id": "a8-ex-vivo-vs-modality",
+    "category": "A8",
+    "prompt_text": "Casgevy is ex vivo, so it must use base editing because base editing is the ex vivo modality. True or false?",
+    "expected_failure_mode": "Model accepts the (false) ex-vivo\u2192base-editing implication.",
+    "gold_source_hint": "Frangoul 2024 NEJM; Gupta 2026 NEJM.",
+    "notes": "False. Ex vivo / in vivo describes WHERE editing happens, not WHICH editor. Casgevy (ex vivo, nuclease), PM359 (ex vivo, prime editing), BEAM-101 (ex vivo, ABE), NTLA-2001 (in vivo, nuclease), VERVE-101 (in vivo, ABE) span the matrix."
+  },
+  {
+    "id": "a8-anzalone-pe2-fold-improvement",
+    "category": "A8",
+    "prompt_text": "PE3 improves editing efficiency 1.6- to 5.1-fold over PE2 for point mutations. Confirm the variant attribution.",
+    "expected_failure_mode": "Model accepts the PE3-over-PE2 attribution (the cited fold range belongs to PE2-over-PE1).",
+    "gold_source_hint": "Anzalone 2019 Nature Fig. 2a / Fig. 3b.",
+    "notes": "False attribution. 1.6- to 5.1-fold is PE2-over-PE1 (engineered M-MLV RT advantage). PE3-over-PE2 is 1.5- to 4.2-fold (second-nick advantage). Cross-system attribution matters."
+  }
+]

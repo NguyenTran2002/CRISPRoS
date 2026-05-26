@@ -1,0 +1,153 @@
+{
+  "properties": {
+    "canonical_variant_name": {
+      "description": "Preferred display name, e.g. 'HBB p.Glu7Val (sickle)'",
+      "title": "Canonical Variant Name",
+      "type": "string"
+    },
+    "gene_symbol": {
+      "description": "HGNC gene symbol",
+      "title": "Gene Symbol",
+      "type": "string"
+    },
+    "mane_select_transcript": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "MANE Select RefSeq transcript ID, e.g. 'NM_000518.5'",
+      "title": "Mane Select Transcript"
+    },
+    "hgvs_g": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Genomic HGVS, e.g. 'NC_000011.10:g.5227002T>A'",
+      "title": "Hgvs G"
+    },
+    "hgvs_c": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Coding HGVS, e.g. 'NM_000518.5:c.20A>T'",
+      "title": "Hgvs C"
+    },
+    "hgvs_p": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Protein HGVS (3-letter), e.g. 'NP_000509.1:p.Glu7Val'",
+      "title": "Hgvs P"
+    },
+    "legacy_protein_name": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Legacy mature-protein numbering, e.g. 'p.Glu6Val'",
+      "title": "Legacy Protein Name"
+    },
+    "clinvar_vcv": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Clinvar Vcv"
+    },
+    "clinvar_rcv": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Clinvar Rcv"
+    },
+    "dbsnp_rs": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Dbsnp Rs"
+    },
+    "genome_assembly": {
+      "default": "GRCh38",
+      "description": "GRCh38 / GRCh37 / T2T-CHM13",
+      "title": "Genome Assembly",
+      "type": "string"
+    },
+    "gene_strand": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "'+' or '-' if relevant to the round-trip question",
+      "title": "Gene Strand"
+    },
+    "notes": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Free-text notes on legacy/modern conversion subtleties",
+      "title": "Notes"
+    }
+  },
+  "required": [
+    "canonical_variant_name",
+    "gene_symbol"
+  ],
+  "title": "A5Fields",
+  "type": "object"
+}

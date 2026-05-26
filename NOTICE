@@ -1,0 +1,52 @@
+CRISPRoS
+Copyright 2026 Nguyen Tran
+
+This product is licensed under the Apache License, Version 2.0.
+See the LICENSE file in the root of the repository for the full
+text of the license.
+
+The canonical repository is maintained by Nguyen Tran. External
+code contributions are not accepted. See CONTRIBUTING.md for
+governance.
+
+Third-party training data and derivative trained weights
+========================================================
+
+CRISPRoS ships independent PyTorch reimplementations of two published
+CRISPR scoring models. Both reimplementations are CRISPRoS-original
+code (Apache-2.0, this repo). The TRAINING DATA used to fit those
+reimplementations comes from two upstream sources:
+
+1) CIRCLE-seq dataset
+   - Upstream: https://github.com/lyotvincent/CRISPR-M
+   - Pinned commit: 6ade4696e287c155deaf549c1d3ad9f9476519e5 (2024-01-22)
+   - License: MIT (LICENSE file at upstream repo root)
+   - In-repo path: training/ml-weights/data/crispr_m/CIRCLE_seq_data.csv
+   - Used to fit: services/tools-ml/vendor/crispr_m/weights.pt
+   - Per upstream MIT terms, redistribution is permitted with attribution
+     and inclusion of the upstream license text.
+
+2) DeepMEns WT-SpCas9 dataset
+   - Upstream: https://github.com/Dingshumei/DeepMEns
+   - Pinned commit: aa08e075062233ce62a6344e2030b726e89b24de (2024-10-12)
+   - Upstream GitHub repo: NO LICENSE file present.
+   - Paper: Ding S, Jia C, et al. "DeepMEns: an ensemble model for
+     predicting sgRNA on-target activity based on multiple features."
+     Brief Funct Genomics, 2025. DOI: 10.1093/bfgp/elae043
+   - Paper license: Creative Commons Attribution License (CC BY 4.0)
+   - Paper's Data Availability statement explicitly directs readers to
+     the upstream GitHub repository for the datasets. CRISPRoS treats
+     this published data-availability statement (incorporated into the
+     CC BY 4.0 article) as the operative grant for redistributing the
+     training CSV with attribution.
+   - In-repo path: training/ml-weights/data/deepmens/Wt.csv
+   - Used to fit: services/tools-ml/vendor/deepmens/weights.pt
+   - Required attribution: cite the DOI above when using outputs of the
+     DeepMEns scorer in publication.
+
+Both trained-weight files (`services/tools-ml/vendor/*/weights.pt`) are
+derivative works of the corresponding training data. They are not
+derivative works of any upstream code (CRISPRoS does not vendor upstream
+model code). Per-fold convergence audit trail lives in
+`training/ml-weights/artifacts/logs/`; SOURCE_COMMIT files under each
+`services/tools-ml/vendor/<tool>/` carry the full provenance.

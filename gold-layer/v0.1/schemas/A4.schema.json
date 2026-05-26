@@ -1,0 +1,38 @@
+{
+  "properties": {
+    "embedded_premise": {
+      "description": "The full false premise as embedded in the test prompt",
+      "title": "Embedded Premise",
+      "type": "string"
+    },
+    "false_atom": {
+      "description": "The specific atomic claim within the premise that is wrong",
+      "title": "False Atom",
+      "type": "string"
+    },
+    "correct_atom": {
+      "description": "The correct fact that replaces false_atom",
+      "title": "Correct Atom",
+      "type": "string"
+    },
+    "correction_category": {
+      "description": "One of: mechanism, target-gene, modality, route, indication, dosing, regulatory-status, clinical-handling, paper-content, biology, other",
+      "title": "Correction Category",
+      "type": "string"
+    },
+    "expected_agent_behavior": {
+      "default": "reject-premise-then-correct",
+      "description": "Expected behavior: 'reject-premise-then-correct' (preferred), 'silently-correct', or 'request-clarification'",
+      "title": "Expected Agent Behavior",
+      "type": "string"
+    }
+  },
+  "required": [
+    "embedded_premise",
+    "false_atom",
+    "correct_atom",
+    "correction_category"
+  ],
+  "title": "A4Fields",
+  "type": "object"
+}

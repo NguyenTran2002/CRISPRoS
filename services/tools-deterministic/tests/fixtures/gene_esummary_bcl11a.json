@@ -1,0 +1,24 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": ["53335"],
+    "53335": {
+      "uid": "53335",
+      "name": "BCL11A",
+      "description": "BAF chromatin remodeling complex subunit BCL11A",
+      "status": "0",
+      "currentid": "",
+      "chromosome": "2",
+      "geneticsource": "genomic",
+      "maplocation": "2p16.1",
+      "otheraliases": "BCL11A-L, BCL11A-S, BCL11A-XL, BCL11a-M, CTIP-1, CTIP1, DILOS, EVI9, HBFQTL5, ZNF856",
+      "otherdesignations": "BAF chromatin remodeling complex subunit BCL11A|B-cell CLL/lymphoma 11A",
+      "nomenclaturesymbol": "BCL11A",
+      "nomenclaturename": "BAF chromatin remodeling complex subunit BCL11A",
+      "nomenclaturestatus": "Official"
+    }
+  }
+}

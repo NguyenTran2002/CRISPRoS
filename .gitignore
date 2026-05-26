@@ -1,0 +1,105 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Frontend (Vite + npm) — node_modules lives in a Docker named volume,
+# the host stub directory + dist build output stay out of git.
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/package-lock.json
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Project data (gitignored per architecture v2 §3.9)
+papers/
+
+# Operator-mount data files (AlphaMissense TSVs, CRISPRitz index outputs,
+# etc.). Real assets are too large to commit; the code expects them at
+# `data/<name>/...` and short-circuits to placeholder when missing. See
+# `training/crispritz-index/README.md` for the CRISPRitz mount pattern.
+# Anchored at repo root — without the leading slash this also matched
+# `frontend/src/data/`, accidentally hiding load-bearing source.
+/data/
+
+# CRISPRitz arm64 builder workdir — host workdir for
+# build_on_arm64_macos.sh. Grows to ~10 GB during full build
+# (3 GB downloaded chromosomes + 5-7 GB index .bin files). The
+# final index lands in data/ (above); this workdir is intermediate.
+training/crispritz-index/build_workdir/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Session resume prompts — gitignored folder for ALL session-handoff
+# dispatchers. Convention adopted 2026-05-24: prompts are PRESERVED here
+# rather than deleted after use (audit trail + onboarding reference).
+session-prompts/
+
+# Legacy repo-root resume prompt patterns (predates the session-prompts/
+# convention). Kept to gitignore any stragglers but new RESUMEs go in
+# session-prompts/ instead.
+STAGE*_RESUME.txt
+RESUME_*.txt
+
+# Scratch directory for ad-hoc experiments (e.g., the Stage-5 Kimi-params
+# A/B/C re-author evaluation). Never committed.
+scratch/
+
+# Session-handoff memory docs. Each session can drop a context dump here
+# for future-self after compaction; never committed.
+memory/
+
+# ML training package now lives at training/ml-weights/ and IS committed
+# (Wt.csv + CIRCLE_seq_data.csv + trained .pt files all in-repo per the
+# 2026-05-24 decision — see training/ml-weights/README.md). The Windows
+# RTX 5090 box still ports the whole folder via OneDrive for retraining;
+# `.venv/`, `__pycache__/`, and any *_smoke_*.log scratch outputs stay
+# ignored (see training/ml-weights/.gitignore).
+
+# Claude Code session state (scheduled-task lockfile etc.). Per-session
+# scaffolding; never committed.
+.claude/
+
+# Stage 7 eval-run artifacts. Code under eval/ is committed; per-run
+# outputs (raw orchestrator responses, baseline answers, JSONL ledgers,
+# generated Markdown reports) are not — re-runnable from main + the
+# live Docker stack. The final operator-blessed report can be committed
+# by hand if worth preserving.
+eval/ledger/
+eval/reports/
+docker-compose.override.yml
+/data/orchestrator_recordings_canonical/
+
+# Class presentation preparation space
+class-presentation/
+
+# AI coding assistant artifacts (local-only; required locally,
+# never pushed). Per user 2026-05-26: keep these on disk for local
+# development, but exclude them from the public repository.
+CLAUDE.md
+.cursorrules
+.cursor/
+.aider*
+.continue/
+.windsurfrules

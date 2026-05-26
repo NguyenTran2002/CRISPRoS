@@ -1,0 +1,12 @@
+Upstream DeepBE license: per upstream repo LICENSE
+(https://github.com/NahyeKim/DeepBE) — verify at acquisition.
+
+This file is a placeholder marker. When the actual upstream code or
+weights are vendored into this directory (see SOURCE_COMMIT), replace
+this file with the verbatim LICENSE text from the upstream repo at the
+pinned commit.
+
+Until then, NO upstream DeepBE source code or weight tensors live in
+this directory. The reimplementation lives in
+`services/tools-ml/deepbe.py` and is original work; it does not derive
+from copyrighted upstream source.

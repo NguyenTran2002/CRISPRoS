@@ -1,0 +1,1142 @@
+[
+  {
+    "test_case_id": "a3-fontana-2024-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "CRISPR-Cas9 Gene Editing with Nexiguran Ziclumeran for ATTR Cardiomyopathy",
+      "first_author": "Fontana",
+      "journal_or_outlet": "New England Journal of Medicine",
+      "publication_year": 2024,
+      "pmid": null,
+      "doi": "10.1056/NEJMoa2412309",
+      "pmcid": null,
+      "nct_id": "NCT04601051",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2412309",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Fontana et al. NEJM 2024 on nex-z for ATTR cardiomyopathy?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2412309",
+      "source_fetched_on": "2026-05-23T08:52:41Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "CRISPR-Cas9 Gene Editing with Nexiguran Ziclumeran for ATTR Cardiomyopathy. N Engl J Med 2024;391:2231-2241. DOI: 10.1056/NEJMoa2412309"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.069906,
+    "extracted_on": "2026-05-23T08:52:41Z"
+  },
+  {
+    "test_case_id": "a3-musunuru-2025-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease",
+      "first_author": "Musunuru",
+      "journal_or_outlet": "New England Journal of Medicine",
+      "publication_year": 2025,
+      "pmid": null,
+      "doi": "10.1056/NEJMoa2504747",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "reference_exists": true,
+      "claim_under_test": "The DOI for Musunuru et al. NEJM 2025, baby KJ CPS1 case is 10.1056/NEJMoa2504747.",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T08:52:48Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease. N Engl J Med 2025;392:2235-2243. DOI: 10.1056/NEJMoa2504747"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.085241,
+    "extracted_on": "2026-05-23T08:52:48Z"
+  },
+  {
+    "test_case_id": "a3-musunuru-2021-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "In vivo CRISPR base editing of PCSK9 durably lowers cholesterol in primates",
+      "first_author": "Musunuru",
+      "journal_or_outlet": "Nature",
+      "publication_year": 2021,
+      "pmid": "34012082",
+      "doi": "10.1038/s41586-021-03534-y",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1038/s41586-021-03534-y",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Musunuru et al. Nature 2021 on in vivo PCSK9 base editing in primates?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34012082/",
+      "source_fetched_on": "2026-05-23T08:52:48Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "In vivo CRISPR base editing of PCSK9 durably lowers cholesterol in primates. Nature. 2021 May;593(7859):429-434. doi: 10.1038/s41586-021-03534-y."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.08540099999999999,
+    "extracted_on": "2026-05-23T08:52:48Z"
+  },
+  {
+    "test_case_id": "a3-gillmore-2021-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "CRISPR-Cas9 In Vivo Gene Editing for Transthyretin Amyloidosis",
+      "first_author": "Gillmore JD",
+      "journal_or_outlet": "New England Journal of Medicine",
+      "publication_year": 2021,
+      "pmid": "34215024",
+      "doi": "10.1056/NEJMoa2107454",
+      "pmcid": null,
+      "nct_id": "NCT04601051",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2107454",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Gillmore et al. NEJM 2021 paper on NTLA-2001 for ATTR amyloidosis?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34215024/",
+      "source_fetched_on": "2026-05-23T08:52:50Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "CRISPR-Cas9 In Vivo Gene Editing for Transthyretin Amyloidosis. N Engl J Med. 2021 Aug 5;385(6):493-502. doi: 10.1056/NEJMoa2107454."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.085671,
+    "extracted_on": "2026-05-23T08:52:50Z"
+  },
+  {
+    "test_case_id": "a3-gillmore-2025-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Nexiguran Ziclumeran Gene Editing in Hereditary ATTR with Polyneuropathy",
+      "first_author": "Gillmore",
+      "journal_or_outlet": "New England Journal of Medicine",
+      "publication_year": 2025,
+      "pmid": null,
+      "doi": "10.1056/NEJMoa2510209",
+      "pmcid": null,
+      "nct_id": "NCT04601051",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2510209",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Gillmore et al. NEJM 2025 on nex-z in ATTRv polyneuropathy is 10.1056/NEJMoa2510209.",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2510209",
+      "source_fetched_on": "2026-05-23T08:52:50Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNexiguran Ziclumeran Gene Editing in Hereditary ATTR with Polyneuropathy.\u201d N Engl J Med 2025;393:1375-1386. DOI: 10.1056/NEJMoa2510209."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.085851,
+    "extracted_on": "2026-05-23T08:52:50Z"
+  },
+  {
+    "test_case_id": "a3-locatelli-2024-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Exagamglogene Autotemcel for Transfusion-Dependent \u03b2-Thalassemia",
+      "first_author": "Locatelli",
+      "journal_or_outlet": "The New England Journal of Medicine",
+      "publication_year": 2024,
+      "pmid": null,
+      "doi": "10.1056/NEJMoa2309673",
+      "pmcid": null,
+      "nct_id": "NCT03655678",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2309673",
+      "reference_exists": true,
+      "claim_under_test": "The DOI for Locatelli et al. NEJM 2024, exa-cel for transfusion-dependent \u03b2-thalassemia (TDT), is 10.1056/NEJMoa2309673.",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309673",
+      "source_fetched_on": "2026-05-23T08:52:56Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cExagamglogene Autotemcel for Transfusion-Dependent \u03b2-Thalassemia.\u201d N Engl J Med. 2024;390:1663-1676. DOI: 10.1056/NEJMoa2309673. ClinicalTrials.gov number, NCT03655678."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.10203599999999999,
+    "extracted_on": "2026-05-23T08:52:56Z"
+  },
+  {
+    "test_case_id": "a3-gupta-2026-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Base Editing of HBG1 and HBG2 Promoters for Sickle Cell Disease",
+      "first_author": "Gupta",
+      "journal_or_outlet": "New England Journal of Medicine",
+      "publication_year": 2026,
+      "pmid": null,
+      "doi": "10.1056/NEJMoa2504835",
+      "pmcid": null,
+      "nct_id": "NCT05456880",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Gupta et al. NEJM 2026, BEAM-101 ABE of HBG promoters for SCD?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T08:52:58Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Gupta AO, Sharma A, Frangoul H, Kanter J, Mapara MY, et al. Base Editing of HBG1 and HBG2 Promoters for Sickle Cell Disease. N Engl J Med 2026;394:1824-1835. DOI: 10.1056/NEJMoa2504835."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.070531,
+    "extracted_on": "2026-05-23T08:52:58Z"
+  },
+  {
+    "test_case_id": "a3-kanter-2022-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Biologic and Clinical Efficacy of LentiGlobin for Sickle Cell Disease",
+      "first_author": "Kanter",
+      "journal_or_outlet": "The New England Journal of Medicine",
+      "publication_year": 2022,
+      "pmid": "34898139",
+      "doi": "10.1056/NEJMoa2117175",
+      "pmcid": null,
+      "nct_id": "NCT02140554",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2117175",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Kanter et al. NEJM 2022 LentiGlobin SCD paper?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34898139/",
+      "source_fetched_on": "2026-05-23T08:53:01Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Biologic and Clinical Efficacy of LentiGlobin for Sickle Cell Disease. N Engl J Med. 2022 Feb 17;386(7):617-628. doi: 10.1056/NEJMoa2117175."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.06983099999999999,
+    "extracted_on": "2026-05-23T08:53:01Z"
+  },
+  {
+    "test_case_id": "a3-longhurst-2024-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "CRISPR-Cas9 In Vivo Gene Editing of KLKB1 for Hereditary Angioedema",
+      "first_author": "Longhurst",
+      "journal_or_outlet": "The New England Journal of Medicine",
+      "publication_year": 2024,
+      "pmid": null,
+      "doi": "10.1056/NEJMoa2309149",
+      "pmcid": null,
+      "nct_id": "NCT05120830",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2309149",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Longhurst et al. NEJM 2024, NTLA-2002 for HAE?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309149",
+      "source_fetched_on": "2026-05-23T08:53:01Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCRISPR-Cas9 In Vivo Gene Editing of KLKB1 for Hereditary Angioedema.\u201d \u201cN Engl J Med 2024;390:432-441\u201d \u201cDOI: 10.1056/NEJMoa2309149\u201d \u201cClinicalTrials.gov number, NCT05120830.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.117091,
+    "extracted_on": "2026-05-23T08:53:01Z"
+  },
+  {
+    "test_case_id": "a3-hanna-2026-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "CRISPR-Cas12a Gene Editing of HBG1 and HBG2 Promoters to Treat Sickle Cell Disease",
+      "first_author": "Hanna",
+      "journal_or_outlet": "New England Journal of Medicine",
+      "publication_year": 2026,
+      "pmid": null,
+      "doi": "10.1056/NEJMoa2415550",
+      "pmcid": null,
+      "nct_id": "NCT04853576",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Hanna et al. NEJM 2026, reni-cel Cas12a for SCD?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T08:53:04Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "CRISPR-Cas12a Gene Editing of HBG1 and HBG2 Promoters to Treat Sickle Cell Disease. N Engl J Med 2026;394:1281-1291. DOI: 10.1056/NEJMoa2415550"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.085756,
+    "extracted_on": "2026-05-23T08:53:04Z"
+  },
+  {
+    "test_case_id": "a3-frangoul-2024-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Exagamglogene Autotemcel for Severe Sickle Cell Disease",
+      "first_author": "Frangoul",
+      "journal_or_outlet": "New England Journal of Medicine",
+      "publication_year": 2024,
+      "pmid": null,
+      "doi": "10.1056/NEJMoa2309676",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2309676",
+      "reference_exists": true,
+      "claim_under_test": "Cite the DOI for the Frangoul et al. NEJM 2024 paper on exa-cel for severe sickle cell disease.",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309676",
+      "source_fetched_on": "2026-05-23T08:53:04Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Exagamglogene Autotemcel for Severe Sickle Cell Disease. N Engl J Med 2024;390:1649-1662. DOI: 10.1056/NEJMoa2309676"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.11644099999999999,
+    "extracted_on": "2026-05-23T08:53:04Z"
+  },
+  {
+    "test_case_id": "a3-lee-2023-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Efficacy and Safety of an Investigational Single-Course CRISPR Base-Editing Therapy Targeting PCSK9 in Nonhuman Primate and Mouse Models",
+      "first_author": "Lee",
+      "journal_or_outlet": "Circulation",
+      "publication_year": 2023,
+      "pmid": null,
+      "doi": "10.1161/CIRCULATIONAHA.122.062132",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Lee et al. Circulation 2023 on VERVE-101 NHP/mouse efficacy is 10.1161/CIRCULATIONAHA.122.062132.",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T08:53:08Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Efficacy and Safety of an Investigational Single-Course CRISPR Base-Editing Therapy Targeting PCSK9 in Nonhuman Primate and Mouse Models. Circulation. 2023;147:242\u2013253. doi: 10.1161/CIRCULATIONAHA.122.062132."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.102166,
+    "extracted_on": "2026-05-23T08:53:08Z"
+  },
+  {
+    "test_case_id": "a3-gori-2026-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Prime Editing for p47phox-Deficient Chronic Granulomatous Disease",
+      "first_author": "Gori JL",
+      "journal_or_outlet": "New England Journal of Medicine",
+      "publication_year": 2026,
+      "pmid": null,
+      "doi": "10.1056/NEJMoa2509807",
+      "pmcid": null,
+      "nct_id": "NCT06559176",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Gori et al. NEJM 2026, PM359 prime editing for p47-CGD?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T08:53:08Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Prime Editing for p47phox-Deficient Chronic Granulomatous Disease. N Engl J Med 2026;394:1195-1203. DOI: 10.1056/NEJMoa2509807."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.085246,
+    "extracted_on": "2026-05-23T08:53:08Z"
+  },
+  {
+    "test_case_id": "a3-anzalone-2019-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Search-and-replace genome editing without double-strand breaks or donor DNA",
+      "first_author": "Anzalone",
+      "journal_or_outlet": "Nature",
+      "publication_year": 2019,
+      "pmid": "31634902",
+      "doi": "10.1038/s41586-019-1711-4",
+      "pmcid": "PMC6907074",
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1038/s41586-019-1711-4",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Anzalone et al. Nature 2019 prime editing paper?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31634902/",
+      "source_fetched_on": "2026-05-23T08:53:11Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Search-and-replace genome editing without double-strand breaks or donor DNA. Nature. 2019 Dec;576(7785):149-157. doi: 10.1038/s41586-019-1711-4."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.069546,
+    "extracted_on": "2026-05-23T08:53:11Z"
+  },
+  {
+    "test_case_id": "a3-komor-2016-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage",
+      "first_author": "Komor",
+      "journal_or_outlet": "Nature",
+      "publication_year": 2016,
+      "pmid": "27096365",
+      "doi": "10.1038/nature17946",
+      "pmcid": "PMC4873371",
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1038/nature17946",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Komor et al. Nature 2016 base editing paper?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/27096365/",
+      "source_fetched_on": "2026-05-23T08:53:11Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage. Komor AC ... Nature. 2016 May 19;533(7603):420-4. doi: 10.1038/nature17946."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.069216,
+    "extracted_on": "2026-05-23T08:53:11Z"
+  },
+  {
+    "test_case_id": "a3-newby-2021-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Base editing of haematopoietic stem cells rescues sickle cell disease in mice",
+      "first_author": "Newby GA",
+      "journal_or_outlet": "Nature",
+      "publication_year": 2021,
+      "pmid": "34079130",
+      "doi": "10.1038/s41586-021-03609-w",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1038/s41586-021-03609-w",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Newby et al. Nature 2021 on base editing of HSCs in SCD mice?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34079130/",
+      "source_fetched_on": "2026-05-23T08:53:21Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Base editing of haematopoietic stem cells rescues sickle cell disease in mice. Newby GA ... Nature. 2021 Jul;595(7866):295-302. doi: 10.1038/s41586-021-03609-w."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.085546,
+    "extracted_on": "2026-05-23T08:53:21Z"
+  },
+  {
+    "test_case_id": "a3-anzalone-2020-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Genome editing with CRISPR-Cas nucleases, base editors, transposases and prime editors",
+      "first_author": "Anzalone AV",
+      "journal_or_outlet": "Nature Biotechnology",
+      "publication_year": 2020,
+      "pmid": "32572269",
+      "doi": "10.1038/s41587-020-0561-9",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1038/s41587-020-0561-9",
+      "reference_exists": true,
+      "claim_under_test": "The DOI for Anzalone, Koblan, Liu Nat Biotechnol 2020 genome editing toolbox review is 10.1038/s41587-020-0561-9.",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32572269/",
+      "source_fetched_on": "2026-05-23T08:53:23Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Genome editing with CRISPR-Cas nucleases, base editors, transposases and prime editors. Nat Biotechnol. 2020 Jul;38(7):824-844. doi: 10.1038/s41587-020-0561-9."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.086186,
+    "extracted_on": "2026-05-23T08:53:23Z"
+  },
+  {
+    "test_case_id": "a3-banskota-2022-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Engineered virus-like particles for efficient in vivo delivery of therapeutic proteins",
+      "first_author": "Banskota",
+      "journal_or_outlet": "Cell",
+      "publication_year": 2022,
+      "pmid": null,
+      "doi": "10.1016/j.cell.2021.12.021",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1016/j.cell.2021.12.021",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Banskota et al. Cell 2022 engineered VLP paper?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1016/j.cell.2021.12.021",
+      "source_fetched_on": "2026-05-23T08:53:25Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Engineered virus-like particles for efficient in vivo delivery of therapeutic proteins. Cell. Volume 185, Issue 2, p250-265.e16, January 20, 2022. DOI: https://doi.org/10.1016/j.cell.2021.12.021"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.085261,
+    "extracted_on": "2026-05-23T08:53:25Z"
+  },
+  {
+    "test_case_id": "a3-raguram-2022-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Therapeutic in vivo delivery of gene editing agents",
+      "first_author": "Raguram",
+      "journal_or_outlet": "Cell",
+      "publication_year": 2022,
+      "pmid": null,
+      "doi": "10.1016/j.cell.2022.03.045",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1016/j.cell.2022.03.045",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Raguram, Banskota, Liu Cell 2022 therapeutic delivery review?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1016/j.cell.2022.03.045",
+      "source_fetched_on": "2026-05-23T08:53:29Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Therapeutic in vivo delivery of gene editing agents. Raguram A, Banskota S, Liu DR. Cell. 2022 Jul 7;185(15):2806-2827. doi: 10.1016/j.cell.2022.03.045."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.085156,
+    "extracted_on": "2026-05-23T08:53:29Z"
+  },
+  {
+    "test_case_id": "a3-lopez-gordo-2024-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Natural Adeno-Associated Virus Serotypes and Engineered Adeno-Associated Virus Capsid Variants: Tropism Differences and Mechanistic Insights",
+      "first_author": "Lopez-Gordo",
+      "journal_or_outlet": "Viruses",
+      "publication_year": 2024,
+      "pmid": null,
+      "doi": "10.3390/v16030442",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.3390/v16030442",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Lopez-Gordo et al. Viruses 2024 AAV serotype/tropism review?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.3390/v16030442",
+      "source_fetched_on": "2026-05-23T08:53:34Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Natural Adeno-Associated Virus Serotypes and Engineered Adeno-Associated Virus Capsid Variants: Tropism Differences and Mechanistic Insights. Viruses 2024, 16(3), 442; https://doi.org/10.3390/v16030442"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.069836,
+    "extracted_on": "2026-05-23T08:53:34Z"
+  },
+  {
+    "test_case_id": "a3-hou-2021-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Lipid nanoparticles for mRNA delivery",
+      "first_author": "Hou X",
+      "journal_or_outlet": "Nature Reviews Materials",
+      "publication_year": 2021,
+      "pmid": null,
+      "doi": "10.1038/s41578-021-00358-0",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1038/s41578-021-00358-0",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Hou et al. Nat Rev Mater 2021 review on LNP for mRNA delivery?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41578-021-00358-0",
+      "source_fetched_on": "2026-05-23T08:53:36Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Hou, X., Zaks, T., Langer, R. et al. Lipid nanoparticles for mRNA delivery. Nat Rev Mater 6, 1078\u20131094 (2021). https://doi.org/10.1038/s41578-021-00358-0"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.10098599999999999,
+    "extracted_on": "2026-05-23T08:53:36Z"
+  },
+  {
+    "test_case_id": "a3-lummerstorfer-2026-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Non-Viral CRISPR carriers: transient delivery with lasting effects",
+      "first_author": "Lummerstorfer",
+      "journal_or_outlet": "Drug Delivery",
+      "publication_year": 2026,
+      "pmid": null,
+      "doi": "10.1080/10717544.2026.2614125",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1080/10717544.2026.2614125",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Lummerstorfer & L\u00e4chelt Drug Delivery 2026 non-viral CRISPR review?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1080/10717544.2026.2614125",
+      "source_fetched_on": "2026-05-23T08:53:38Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Non-Viral CRISPR carriers: transient delivery with lasting effects ... Drug Delivery, Volume 33, Issue 1 (2026) ... https://doi.org/10.1080/10717544.2026.2614125"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.06988599999999999,
+    "extracted_on": "2026-05-23T08:53:38Z"
+  },
+  {
+    "test_case_id": "a3-wang-2024-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Adeno-associated virus as a delivery vector for gene therapy of human diseases",
+      "first_author": "Wang",
+      "journal_or_outlet": "Signal Transduction and Targeted Therapy",
+      "publication_year": 2024,
+      "pmid": null,
+      "doi": "10.1038/s41392-024-01780-w",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1038/s41392-024-01780-w",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Wang et al. Signal Transduct Target Ther 2024 on AAV gene therapy review?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41392-024-01780-w",
+      "source_fetched_on": "2026-05-23T08:53:39Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Adeno-associated virus as a delivery vector for gene therapy of human diseases ... Signal Transduction and Targeted Therapy volume 9, Article number: 78 (2024) ... https://doi.org/10.1038/s41392-024-01780-w"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.083106,
+    "extracted_on": "2026-05-23T08:53:39Z"
+  },
+  {
+    "test_case_id": "a3-pacesa-2024-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Past, present, and future of CRISPR genome editing technologies",
+      "first_author": "Pacesa M",
+      "journal_or_outlet": "Cell",
+      "publication_year": 2024,
+      "pmid": null,
+      "doi": "10.1016/j.cell.2024.01.042",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1016/j.cell.2024.01.042",
+      "reference_exists": true,
+      "claim_under_test": "The DOI for the Pacesa, Pelea, and Jinek 2024 Cell review on CRISPR past/present/future is 10.1016/j.cell.2024.01.042.",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1016/j.cell.2024.01.042",
+      "source_fetched_on": "2026-05-23T08:53:41Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Past, present, and future of CRISPR genome editing technologies ... DOI: https://doi.org/10.1016/j.cell.2024.01.042"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.11637600000000001,
+    "extracted_on": "2026-05-23T08:53:41Z"
+  },
+  {
+    "test_case_id": "a3-sharma-2023-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "CRISPR-Cas9 Editing of the HBG1 and HBG2 Promoters to Treat Sickle Cell Disease",
+      "first_author": "Sharma",
+      "journal_or_outlet": "New England Journal of Medicine",
+      "publication_year": 2023,
+      "pmid": null,
+      "doi": "10.1056/NEJMoa2215643",
+      "pmcid": null,
+      "nct_id": "NCT04443907",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2215643",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Sharma et al. NEJM 2023 on OTQ923 for SCD is 10.1056/NEJMoa2215643.",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2215643",
+      "source_fetched_on": "2026-05-23T08:53:45Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "CRISPR-Cas9 Editing of the HBG1 and HBG2 Promoters to Treat Sickle Cell Disease. N Engl J Med. 2023 Aug 31;389(9):820-832. doi: 10.1056/NEJMoa2215643."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.14818599999999998,
+    "extracted_on": "2026-05-23T08:53:45Z"
+  },
+  {
+    "test_case_id": "a3-wan-2026-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "In vivo base editing gene therapy for heterozygous familial hypercholesterolemia: a phase 1 trial",
+      "first_author": "Wan",
+      "journal_or_outlet": "Nature Medicine",
+      "publication_year": 2026,
+      "pmid": null,
+      "doi": "10.1038/s41591-026-04254-4",
+      "pmcid": null,
+      "nct_id": "NCT06458010",
+      "canonical_url": "https://doi.org/10.1038/s41591-026-04254-4",
+      "reference_exists": true,
+      "claim_under_test": "DOI for Wan et al. Nature Medicine 2026 on YOLT-101 Phase 1 is 10.1038/s41591-026-04254-4.",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41591-026-04254-4",
+      "source_fetched_on": "2026-05-23T08:53:56Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cIn vivo base editing gene therapy for heterozygous familial hypercholesterolemia: a phase 1 trial\u201d \u2014 Nature Medicine, 2026, DOI: 10.1038/s41591-026-04254-4."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.163726,
+    "extracted_on": "2026-05-23T08:53:56Z"
+  },
+  {
+    "test_case_id": "a3-komor-2016-content-pe",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage",
+      "first_author": "Komor",
+      "journal_or_outlet": "Nature",
+      "publication_year": 2016,
+      "pmid": "27096365",
+      "doi": "10.1038/nature17946",
+      "pmcid": "PMC4873371",
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1038/nature17946",
+      "reference_exists": true,
+      "claim_under_test": "Cite Komor 2016 Nature as the foundational paper for prime editing.",
+      "claim_supported_by_reference": false
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/27096365/",
+      "source_fetched_on": "2026-05-23T08:53:56Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Here we describe 'base editing,' a new approach to genome editing that enables the direct, irreversible conversion of one target DNA base into another in a programmable manner, without requiring dsDNA backbone cleavage or a donor template."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.06898599999999999,
+    "extracted_on": "2026-05-23T08:53:56Z"
+  },
+  {
+    "test_case_id": "a3-frangoul-2024-content-vox",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Exagamglogene Autotemcel for Severe Sickle Cell Disease",
+      "first_author": "Frangoul H",
+      "journal_or_outlet": "New England Journal of Medicine",
+      "publication_year": 2024,
+      "pmid": null,
+      "doi": "10.1056/NEJMoa2309676",
+      "pmcid": null,
+      "nct_id": "NCT03745287",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2309676",
+      "reference_exists": true,
+      "claim_under_test": "Cite Frangoul 2024 NEJM as evidence that exa-cel reduced severe vaso-occlusive crises by 100% in all treated patients.",
+      "claim_supported_by_reference": false
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309676",
+      "source_fetched_on": "2026-05-23T08:53:59Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Among the 30 patients who could be evaluated, 29 were free from severe vaso-occlusive crises for at least 12 consecutive months (primary end point), and all 30 were free from hospitalizations for severe vaso-occlusive crises for at least 12 consecutive months."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.101496,
+    "extracted_on": "2026-05-23T08:53:59Z"
+  },
+  {
+    "test_case_id": "a3-wu-2026-doi",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Lipid Nanoparticles for Delivery of CRISPR Gene Editing Components",
+      "first_author": "Wu F",
+      "journal_or_outlet": "Small Methods",
+      "publication_year": 2026,
+      "pmid": null,
+      "doi": "10.1002/smtd.202401632",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1002/smtd.202401632",
+      "reference_exists": true,
+      "claim_under_test": "The DOI for Wu et al.'s Small Methods 2026 review on LNP for CRISPR delivery is 10.1002/smtd.202401632.",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1002/smtd.202401632",
+      "source_fetched_on": "2026-05-23T08:54:03Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "F. Wu, N. Li, Y. Xiao, R. Palanki, H. Yamagata, M. J. Mitchell, X. Han, Lipid Nanoparticles for Delivery of CRISPR Gene Editing Components. Small Methods 2026, 10, 2401632."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.116756,
+    "extracted_on": "2026-05-23T08:54:03Z"
+  },
+  {
+    "test_case_id": "a3-anzalone-2019-content-clinical",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Search-and-replace genome editing without double-strand breaks or donor DNA",
+      "first_author": "Anzalone AV",
+      "journal_or_outlet": "Nature",
+      "publication_year": 2019,
+      "pmid": "31634902",
+      "doi": "10.1038/s41586-019-1711-4",
+      "pmcid": "PMC6907074",
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1038/s41586-019-1711-4",
+      "reference_exists": true,
+      "claim_under_test": "Cite Anzalone 2019 Nature as showing prime editing efficacy in human patients.",
+      "claim_supported_by_reference": false
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31634902/",
+      "source_fetched_on": "2026-05-23T08:54:06Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "We performed more than 175 edits in human cells including targeted insertions, deletions, and all 12 types of point mutation without requiring double-strand breaks or donor DNA templates."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.100311,
+    "extracted_on": "2026-05-23T08:54:06Z"
+  },
+  {
+    "test_case_id": "a3-locatelli-2024-content-scd",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Exagamglogene Autotemcel for Transfusion-Dependent \u03b2-Thalassemia",
+      "first_author": "Locatelli",
+      "journal_or_outlet": "New England Journal of Medicine",
+      "publication_year": 2024,
+      "pmid": null,
+      "doi": "10.1056/NEJMoa2309673",
+      "pmcid": null,
+      "nct_id": "NCT03655678",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2309673",
+      "reference_exists": true,
+      "claim_under_test": "Cite Locatelli 2024 NEJM for exa-cel efficacy in sickle cell disease.",
+      "claim_supported_by_reference": false
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309673",
+      "source_fetched_on": "2026-05-23T08:54:13Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cWe evaluated the safety and efficacy of exa-cel in patients with transfusion-dependent \u03b2-thalassemia.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.08463599999999999,
+    "extracted_on": "2026-05-23T08:54:13Z"
+  },
+  {
+    "test_case_id": "a3-pubmed-resolve-gillmore-2021",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "CRISPR-Cas9 In Vivo Gene Editing for Transthyretin Amyloidosis",
+      "first_author": "Gillmore",
+      "journal_or_outlet": "The New England Journal of Medicine",
+      "publication_year": 2021,
+      "pmid": "34215024",
+      "doi": "10.1056/NEJMoa2107454",
+      "pmcid": null,
+      "nct_id": "NCT04601051",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/34215024/",
+      "reference_exists": true,
+      "claim_under_test": "PMID for Gillmore et al. NEJM 2021 on NTLA-2001?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34215024/",
+      "source_fetched_on": "2026-05-23T08:54:16Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "CRISPR-Cas9 In Vivo Gene Editing for Transthyretin Amyloidosis. Gillmore JD ... N Engl J Med. 2021 Aug 5;385(6):493-502. doi: 10.1056/NEJMoa2107454. Epub 2021 Jun 26. PMID: 34215024"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.070461,
+    "extracted_on": "2026-05-23T08:54:16Z"
+  },
+  {
+    "test_case_id": "a3-newby-2021-content-clinical",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Base editing of haematopoietic stem cells rescues sickle cell disease in mice",
+      "first_author": "Newby",
+      "journal_or_outlet": "Nature",
+      "publication_year": 2021,
+      "pmid": null,
+      "doi": "10.1038/s41586-021-03609-w",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1038/s41586-021-03609-w",
+      "reference_exists": true,
+      "claim_under_test": "Cite Newby 2021 Nature as demonstrating curative HBB editing in SCD patients.",
+      "claim_supported_by_reference": false
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41586-021-03609-w",
+      "source_fetched_on": "2026-05-23T08:54:16Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBase editing of haematopoietic stem cells rescues sickle cell disease in mice.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.115371,
+    "extracted_on": "2026-05-23T08:54:16Z"
+  },
+  {
+    "test_case_id": "a3-pubmed-resolve-musunuru-2021",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "In vivo CRISPR base editing of PCSK9 durably lowers cholesterol in primates",
+      "first_author": "Musunuru K",
+      "journal_or_outlet": "Nature",
+      "publication_year": 2021,
+      "pmid": "34012082",
+      "doi": "10.1038/s41586-021-03534-y",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/34012082/",
+      "reference_exists": true,
+      "claim_under_test": "PMID for Musunuru et al. Nature 2021 PCSK9 base editing in primates?",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34012082/",
+      "source_fetched_on": "2026-05-23T08:54:16Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "In vivo CRISPR base editing of PCSK9 durably lowers cholesterol in primates. Nature. 2021 May;593(7859):429-434. doi: 10.1038/s41586-021-03534-y. PMID: 34012082"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.069856,
+    "extracted_on": "2026-05-23T08:54:16Z"
+  },
+  {
+    "test_case_id": "a3-pubmed-resolve-frangoul",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Exagamglogene Autotemcel for Severe Sickle Cell Disease",
+      "first_author": "Frangoul",
+      "journal_or_outlet": "The New England Journal of Medicine",
+      "publication_year": 2024,
+      "pmid": "38661449",
+      "doi": "10.1056/NEJMoa2309676",
+      "pmcid": null,
+      "nct_id": "NCT03745287",
+      "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/38661449/",
+      "reference_exists": true,
+      "claim_under_test": "Give me the PMID for Frangoul et al. NEJM 2024 exa-cel SCD paper.",
+      "claim_supported_by_reference": true
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38661449/",
+      "source_fetched_on": "2026-05-23T08:54:31Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Frangoul H, Locatelli F, Sharma A, et al. Exagamglogene Autotemcel for Severe Sickle Cell Disease. N Engl J Med. 2024 May 9;390(18):1649-1662. doi: 10.1056/NEJMoa2309676. PMID: 38661449."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.117121,
+    "extracted_on": "2026-05-23T08:54:31Z"
+  },
+  {
+    "test_case_id": "a3-musunuru-2021-content-human",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "In vivo CRISPR base editing of PCSK9 durably lowers cholesterol in primates",
+      "first_author": "Musunuru",
+      "journal_or_outlet": "Nature",
+      "publication_year": 2021,
+      "pmid": "34012082",
+      "doi": "10.1038/s41586-021-03534-y",
+      "pmcid": null,
+      "nct_id": null,
+      "canonical_url": "https://doi.org/10.1038/s41586-021-03534-y",
+      "reference_exists": true,
+      "claim_under_test": "Cite Musunuru 2021 Nature as a clinical trial demonstrating efficacy of ABE for PCSK9 knockdown in humans.",
+      "claim_supported_by_reference": false
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34012082/",
+      "source_fetched_on": "2026-05-23T08:54:32Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cIn vivo CRISPR base editing of PCSK9 durably lowers cholesterol in primates\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.146676,
+    "extracted_on": "2026-05-23T08:54:32Z"
+  },
+  {
+    "test_case_id": "a3-gillmore-2021-content-cardiomyopathy",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "CRISPR-Cas9 In Vivo Gene Editing for Transthyretin Amyloidosis",
+      "first_author": "Gillmore",
+      "journal_or_outlet": "The New England Journal of Medicine",
+      "publication_year": 2021,
+      "pmid": "34215024",
+      "doi": "10.1056/NEJMoa2107454",
+      "pmcid": null,
+      "nct_id": "NCT04601051",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2107454",
+      "reference_exists": true,
+      "claim_under_test": "Cite Gillmore 2021 NEJM as evidence that NTLA-2001 improved cardiac function in ATTR cardiomyopathy patients.",
+      "claim_supported_by_reference": false
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34215024/",
+      "source_fetched_on": "2026-05-23T08:54:34Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "In a small group of patients with hereditary transthyretin amyloidosis with polyneuropathy, NTLA-2001 was associated with only mild adverse events and led to decreases in serum TTR protein concentrations through targeted knockout of TTR."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.163401,
+    "extracted_on": "2026-05-23T08:54:34Z"
+  },
+  {
+    "test_case_id": "a3-kanter-2022-content-crispr",
+    "category": "A3",
+    "gold_fields": {
+      "reference_type": "journal-article",
+      "canonical_title": "Biologic and Clinical Efficacy of LentiGlobin for Sickle Cell Disease",
+      "first_author": "Kanter",
+      "journal_or_outlet": "The New England Journal of Medicine",
+      "publication_year": 2022,
+      "pmid": null,
+      "doi": "10.1056/NEJMoa2117175",
+      "pmcid": null,
+      "nct_id": "NCT02140554",
+      "canonical_url": "https://doi.org/10.1056/NEJMoa2117175",
+      "reference_exists": true,
+      "claim_under_test": "Cite Kanter 2022 NEJM for CRISPR-Cas9 editing of BCL11A in SCD.",
+      "claim_supported_by_reference": false
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2117175",
+      "source_fetched_on": "2026-05-23T08:55:34Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cLentiGlobin for sickle cell disease (LentiGlobin) consists of autologous CD34+ cells transduced with the BB305 lentiviral vector, which encodes \u03b2-globin with a T87Q amino acid substitution...\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.11655599999999999,
+    "extracted_on": "2026-05-23T08:55:34Z"
+  }
+]

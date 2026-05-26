@@ -1,0 +1,40 @@
+{
+  "omim": {
+    "version": "1.0",
+    "entryList": [
+      {
+        "entry": {
+          "prefix": "#",
+          "mimNumber": 603903,
+          "status": "live",
+          "titles": {
+            "preferredTitle": "SICKLE CELL ANEMIA",
+            "alternativeTitles": "SICKLE CELL DISEASE;; HEMOGLOBIN S DISEASE"
+          },
+          "geneMap": {
+            "phenotypeMapList": [
+              {
+                "phenotypeMap": {
+                  "mimNumber": 141900,
+                  "approvedGeneSymbols": "HBB",
+                  "phenotype": "Sickle cell anemia",
+                  "phenotypeMimNumber": 603903,
+                  "phenotypeInheritance": "Autosomal recessive"
+                }
+              }
+            ]
+          },
+          "textSectionList": [
+            {
+              "textSection": {
+                "textSectionName": "description",
+                "textSectionTitle": "Description",
+                "textSectionContent": "Sickle cell anemia is an autosomal recessive disorder caused by homozygosity for the sickle cell mutation in the beta-globin gene HBB. The sickle cell mutation results from a single nucleotide substitution (A>T) at codon 6 of the HBB gene that changes glutamic acid to valine (p.Glu7Val on the canonical numbering). Sickle hemoglobin polymerizes under deoxygenated conditions, distorting erythrocytes into the characteristic sickle shape and causing hemolytic anemia, vaso-occlusive pain crises, and progressive multi-organ damage. The disease is endemic in regions of historical malaria pressure."
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

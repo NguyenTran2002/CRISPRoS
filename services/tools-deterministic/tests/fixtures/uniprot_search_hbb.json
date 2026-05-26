@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "primaryAccession": "P68871",
+      "proteinDescription": {
+        "recommendedName": {
+          "fullName": {
+            "value": "Hemoglobin subunit beta"
+          }
+        }
+      },
+      "sequence": {
+        "length": 147
+      }
+    }
+  ]
+}

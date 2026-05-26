@@ -1,0 +1,60 @@
+---
+brief: source-briefs/clinical-pipeline/musunuru-2021-pcsk9-base-editing-nhp.md
+source_pdf: papers/clinical-pipeline/musunuru-2021-pcsk9-base-editing-nhp.pdf
+subsystem: clinical-pipeline
+verifier_model: claude-opus-4-7
+verifier_effort: high
+verification_date: 2026-05-23
+prompt_version_at_verify: v3.1
+result: CLEAN
+autofixes_applied: 0
+escalations: 0
+flag_flipped_to_verified: true
+---
+
+## Scope
+
+Verified the Musunuru 2021 PCSK9 base-editing NHP clinical-pipeline brief against the full Nature article (printed pages 429–433). Sampled 17 atomic claims across editor identity/architecture, gRNA target design, in vitro editing in human + cyno hepatocytes, mouse dose-response, pilot NHP study results (editing %, indel %, PCSK9/LDL-C reductions), tissue distribution, dose-response saturation, AST/ALT safety, long-term NHP study (n=4, 3 mg/kg) durability of editing/PCSK9/LDL-C/Lp(a) at 8 months, sub-study control attribution of transaminase rises to LNP, NHP and human off-target panels (ONE-seq + Digenome-seq), gRNA-independent RNA editing, and LNP component pharmacokinetics. NHP-study fields (editing %, LDL-C reduction, durability) and deaminase variant attribution (ABE8.8 = ABE8.8-m, not ABE8e / ABE7.10) verified in particular detail per checklist.
+
+## Findings
+
+| # | Claim (brief) | Brief cite | Source location | Verdict | Action |
+|---|---|---|---|---|---|
+| 1 | ABE8.8 = ABE8.8-m, SpCas9 nickase + evolved deoxyadenosine deaminase; activity window positions 3–9; peak at position 6 | p. 430 | p. 430 left col: "ABE8.8-m (hereafter, ABE8.8)... core Streptococcus pyogenes nickase Cas9 protein... evolved deoxyadenosine deaminase domain... activity window of ABE8.8 typically ranges from positions 3 to 9... peak editing is observed at position 6" | OK | none |
+| 2 | PCSK9-1 targets splice donor at exon 1/intron 1 boundary; target A at protospacer position 6; in-frame TAG stop ~3 aa into intron 1 | Ext. Data Fig. 1c, p. 430 | p. 430 right col: "PCSK9-1 gRNA targets the splice donor at the boundary of PCSK9 exon 1 and intron 1 (with a target adenine in position 6 of the protospacer)... the protein would terminate after the addition of only three amino acids (Extended Data Fig. 1c)" | OK | none |
+| 3 | Primary human hepatocytes: 1:1 ABE8.8 mRNA + PCSK9-1 gRNA LNP → >60% editing across doses | Fig. 1b, p. 430 | p. 430 right col: "LNPs that contained ABE8.8 mRNA and PCSK9-1 gRNA at a 1:1 ratio by weight... resulted in over 60% base editing of the splice site at a range of doses (Fig. 1b, Extended Data Fig. 1c)" | OK | none |
+| 4 | Primary cyno hepatocytes: same LNPs → high level of splice-site editing | Fig. 1c, p. 430 | p. 430 right col: "the same LNPs produced a high level of splice-site editing in primary cynomolgus monkey hepatocytes (Fig. 1c)" | OK | none |
+| 5 | C57BL/6J mice: ~70% liver editing at doses down to 0.25 mg/kg, 1 week post-treatment | Fig. 1e, p. 430 | p. 430 right col: "we observed approximately 70% liver base editing of the splice site at various doses down to 0.25 mg per kg body weight... (Fig. 1e, Extended Data Fig. 4a–f)" | OK | none |
+| 6 | Pilot NHP (n=3, 1.0 mg/kg, 2-wk necropsy): 63% liver editing, 0.5% indels, 81% blood PCSK9 reduction, 65% LDL-C reduction | Fig. 2a–c, p. 431 | p. 430 right col → p. 431: "three monkeys that underwent necropsy at 2 weeks... mean 63% base editing frequency... insertion and/or deletion (indel) frequency of 0.5%... mean 81% reduction in the level of PCSK9 in the blood, and a mean 65% reduction in levels of LDL cholesterol (Fig. 2a, b, c)" | OK | none |
+| 7 | Tissue distribution: liver predominant; lower in spleen/adrenal; minimal elsewhere | Fig. 2d, p. 431 | p. 431 left col: "liver was the predominant site of editing: we observed much lower editing in the spleen and adrenal glands, and minimal editing elsewhere (Fig. 2d)" | OK | none |
+| 8 | Dose-response (n=3/group, 0.5/1.0/1.5 mg/kg, 2-wk necropsy): all >50% editing; saturation at ≥1.0 mg/kg | Fig. 2e–g, p. 431 | p. 431 left col: "doses of 0.5 mg kg−1, 1.0 mg kg−1 and 1.5 mg kg−1, with necropsy at 2 weeks... all doses achieved over 50% mean base editing frequencies: PCSK9 editing and reductions in PCSK9 and LDL cholesterol appeared to saturate at doses of ≥1.0 mg kg−1 (Fig. 2e–g)" | OK | none |
+| 9 | Short-term AST/ALT: moderate rises, largely resolved by end of week 1, fully resolved by 2 weeks; no AEs | Ext. Data Fig. 5, p. 431 | p. 431 left col: "moderate rises in aspartate aminotransferase (AST) and alanine aminotransferase (ALT) that were largely resolved by the end of the first week, and which had entirely resolved by two weeks after LNP infusion (Extended Data Fig. 5) with no adverse health events observed" | OK | none |
+| 10 | Long-term NHP (n=4, 3.0 mg/kg, biopsy at 2 wk): 66% editing, 0.2% indels | Fig. 3a, p. 432 | p. 431 right col: "long-term study... involves four monkeys and liver biopsies taken at 2 weeks—that used a higher dose (3.0 mg kg−1)... liver biopsy samples showed a mean 66% base editing frequency and 0.2% indel frequency (Fig. 3a)" | OK (boundary — text on p. 431, Fig. 3 panel on p. 432) | none |
+| 11 | Long-term blood PCSK9: trough by 1 wk, stable ~90% reduction up to 8 months | Fig. 3b, p. 432 | p. 431 right col: "Levels of PCSK9 in the blood reached a trough by 1 week and have remained stable thereafter (up to 8 months), and have settled at a reduction of around 90% (Fig. 3b)" | OK (boundary) | none |
+| 12 | Long-term blood LDL-C: stable trough ~60% reduction up to 8 months | Fig. 3c, p. 432 | p. 431 right col: "Levels of LDL cholesterol and lipoprotein(a) in the blood have similarly achieved stable troughs that have persisted to 8 months, settling at around a 60% and around a 35% reduction, respectively (Fig. 3c, Extended Data Figs. 7, 8)" | OK (boundary) | none |
+| 13 | Long-term blood Lp(a): ~35% reduction up to 8 months | Ext. Data Fig. 7, p. 432 | p. 431 right col (same sentence as #12); Ext. Data Figs. 7, 8 cited jointly | OK (boundary; ED Fig. 7/8 attribution is approximate but inside cited bundle) | none |
+| 14 | Long-term AST/ALT: transient moderate rises, resolved by 2 wks, no AEs | Ext. Data Fig. 8, p. 432 | p. 431 right col: "transient and moderate rises in AST and ALT that had entirely resolved within two weeks after LNP infusion... no adverse health events observed to date (Extended Data Fig. 8)" | OK (boundary) | none |
+| 15 | Sub-study with PBS + non-targeting gRNA controls: AST/ALT rises attributed to LNP, not PCSK9 editing | Ext. Data Fig. 9, p. 432 | p. 431 right col: "sub-study of the long-term study that included two control groups (monkeys that received phosphate-buffered saline and monkeys that received dose of 3.0 mg kg−1 LNPs with ABE8.8 mRNA and a non-PCSK9 targeting gRNA)... we observed that the increases in levels of AST and ALT were due to LNP treatment rather than PCSK9 editing (Extended Data Fig. 9)" | OK (boundary) | none |
+| 16 | NHP off-target (ONE-seq, primary cyno hepatocytes, top 48 sites): only C5 with <1% mean editing; poor human homology. Cyno liver at 1.0 mg/kg: same C5 site <1%; none at 0.5 mg/kg; <1% at 1.5 mg/kg | Fig. 4a,b, p. 433 | p. 431 right col → p. 433: "top 48 ONE-seq-nominated sites... besides editing at the PCSK9 target site there was off-target editing (mean of <1%) that was evident at only one site (designated C5), which has poor homology to the human genome (Fig. 4b, Supplementary Table 3)... 1.0 mg kg−1 LNPs... again observed off-target editing at a low level (mean of <1%) only at the C5 site... no off-target editing with a dose of 0.5 mg kg−1 LNPs, and only a low level of editing (mean <1%) with a dose of 1.5 mg kg−1 (Fig. 4b)" | OK | none |
+| 17 | Human off-target (primary human hepatocytes, ONE-seq + Digenome-seq, top 46 + top 33; 10 common): editing only at on-target PCSK9 site | Fig. 4a,c, p. 433 | p. 432 left col: "ONE-seq with a synthetic human genomic library... and (2) Digenome-seq... top 46 ONE-seq-nominated sites and the top 33 Digenome-seq-nominated sites (10 sites were common to both lists)... discernible editing only at the PCSK9 target site (Fig. 4c, Supplementary Table 5)" | OK (boundary; brief cites Fig. 4a,c which is correct for the figure layout) | none |
+| 18 | gRNA-independent RNA editing (RNA-seq, primary human hepatocytes, ABE8.8 vs SpCas9 vs untreated): no substantial additional edits | Fig. 4d, p. 433 | p. 432 left col: "Comparing the RNA profiles of hepatocytes treated with ABE8.8 and Streptococcus pyogenes Cas9 with untreated hepatocytes, we did not observe any substantial additional RNA edits in the hepatocytes treated with ABE8.8 (Fig. 4d)" | OK (boundary) | none |
+| 19 | LNP component PK: ionizable cationic + PEG-lipid largely cleared within 2 wks; liver ABE8.8 mRNA declines over 48 h, depleted by 1 wk | Ext. Data Fig. 6, p. 431 | p. 431 right col: "ionizable cationic lipid and PEG-lipid components of the LNPs; both of these components were largely cleared from the circulation within two weeks (Extended Data Fig. 6a)... ABE8.8 mRNA levels in the liver... rapidly declined over the first 48 h and were nearly depleted by 1 week (Extended Data Fig. 6b)" | OK | none |
+| 20 | Meganuclease comparator (Wang 2021 ref. 36): 46% max editing; AAV integration; delayed immune-related AST/ALT weeks-to-months; more off-targets | (reorganization, citing Discussion p. 433) | p. 432 right col → p. 433: "the highest level of liver editing achieved with a meganuclease was 46% in the single monkey that received the highest AAV dose (3 × 10^13 genome copies per kg)... use of a meganuclease to edit the gene via a double-strand break incurred a large degree of integration of the AAV vector sequence... AAV vector with prolonged expression of a meganuclease elicited moderate rises in AST and ALT that appeared a few weeks after treatment and lasted for a few additional weeks to months... meganucleases induced off-target editing at numerous genomic sites" | OK | none |
+| 21 | Direct author quote: "further evaluation of the risks of base editing in vivo is warranted before first-in-human studies" | p. 433 | p. 432 right col bottom → p. 433 left col top: "Further evaluation of the risks of base editing in vivo is warranted before first-in-human studies" | OK (boundary — sentence straddles 432/433) | none |
+
+## Escalations
+
+None.
+
+## Sampling notes
+
+- Sampled 21 atomic content units covering all 20 numbered atomic-claim bullets plus the meganuclease-comparator reorganization paragraph and the author-quote in the regulatory-standing paragraph.
+- Deaminase variant attribution check (NHP-study A-class concern): brief consistently identifies the editor as ABE8.8 = ABE8.8-m. Source p. 430 confirms "ABE8.8-m (hereafter, ABE8.8)". No confusion with ABE7.10, ABE8e, or ABE8e-NRCH. Clean.
+- NHP-study core numerics (editing %, LDL-C %, durability months) all verified verbatim against p. 430–431 source text. Pilot 63%/0.5%/81%/65% match exactly. Long-term 66%/0.2%/~90%/~60%/~35%/8 months match exactly.
+- Page-citation pattern: a cluster of long-term-study claims (#10–#15) are cited as p. 432 in the brief but the load-bearing sentences live in the right column of p. 431. The Fig. 3 panel + its caption appear on p. 432, so the brief is anchoring on the figure-page rather than the sentence-page. This is the documented v3.1 Kimi K2.6 boundary behavior (per CLAUDE.md "±1 page error at boundaries — DO NOT TOUCH"). Not autofixed.
+- Disambiguation paragraph (VERVE-101 vs VERVE-102 ANGPTL3 vs YOLT-101) is correctly flagged in the brief itself as external knowledge ("not used in this paper"). Methodology point 7 (transformative reorganization with explicit caveat) satisfied.
+- No verb/direction errors. No numerical errors. No mechanism conflicts with source. No cross-system attribution flips. No hallucinated enrichments. No missing inline citations within atomic-claim bullets.
+
+## Verdict
+
+CLEAN. All sampled atomic claims faithful to source. Boundary-class page-citation issues only (within v3.1 ±1 page tolerance). Flipping `verified_by_human: true`.

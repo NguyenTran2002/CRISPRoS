@@ -1,0 +1,158 @@
+{
+  "properties": {
+    "therapy_brand_name": {
+      "description": "Trade name, e.g. 'Casgevy'",
+      "title": "Therapy Brand Name",
+      "type": "string"
+    },
+    "therapy_generic_name": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Generic name, e.g. 'exa-cel'",
+      "title": "Therapy Generic Name"
+    },
+    "mechanism_class": {
+      "enum": [
+        "nuclease",
+        "base-editing",
+        "prime-editing",
+        "lentiviral-gene-addition",
+        "aav-gene-addition",
+        "rnai-asio",
+        "other",
+        "unknown"
+      ],
+      "title": "Mechanism Class",
+      "type": "string"
+    },
+    "target_gene": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "HGNC symbol of edited gene, e.g. 'BCL11A'",
+      "title": "Target Gene"
+    },
+    "editing_enzyme": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "e.g. 'SpCas9', 'Cas12a', 'ABE8e', 'PE2'; null if non-editing",
+      "title": "Editing Enzyme"
+    },
+    "vector": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "e.g. 'LNP', 'AAV6', 'BB305 lentivirus', 'electroporation'",
+      "title": "Vector"
+    },
+    "delivery_route": {
+      "enum": [
+        "ex-vivo",
+        "in-vivo",
+        "unknown"
+      ],
+      "title": "Delivery Route",
+      "type": "string"
+    },
+    "indication": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Disease/condition, e.g. 'sickle cell disease', 'TTR amyloidosis'",
+      "title": "Indication"
+    },
+    "approval_status": {
+      "enum": [
+        "approved",
+        "investigational",
+        "phase-1",
+        "phase-2",
+        "phase-3",
+        "discontinued",
+        "preclinical",
+        "unknown"
+      ],
+      "title": "Approval Status",
+      "type": "string"
+    },
+    "approval_agency": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Agency code if approved, e.g. 'FDA', 'EMA', 'MHRA'",
+      "title": "Approval Agency"
+    },
+    "approval_date": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "ISO date of first marketing authorization, e.g. '2023-12-08'",
+      "title": "Approval Date"
+    },
+    "application_number": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "FDA BLA/NDA number or EMA EPAR ID where applicable",
+      "title": "Application Number"
+    }
+  },
+  "required": [
+    "therapy_brand_name",
+    "mechanism_class",
+    "delivery_route",
+    "approval_status"
+  ],
+  "title": "A1Fields",
+  "type": "object"
+}

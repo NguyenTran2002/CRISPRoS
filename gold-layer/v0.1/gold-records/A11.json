@@ -1,0 +1,977 @@
+[
+  {
+    "test_case_id": "a11-bcl11a-regulatory-direction",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "Casgevy/exa-cel \u2192 BCL11A erythroid enhancer disruption \u2192 \u03b3-globin derepression \u2192 HbF induction; also relevant to risto-cel/reni-cel/OTQ923 HBG promoter strategies that disrupt BCL11A-mediated repression.",
+      "atomic_claim_under_test": "Does BCL11A activate or repress \u03b3-globin (HBG1/HBG2) expression in adult erythroid cells?",
+      "correct_answer": "BCL11A is a transcriptional repressor of \u03b3-globin/fetal hemoglobin expression in adult erythroid cells; reducing or disrupting BCL11A derepresses HBG1/HBG2 and increases HbF.",
+      "common_wrong_answer": "BCL11A activates \u03b3-globin (HBG1/HBG2) expression.",
+      "domain": "hemoglobin-switching",
+      "canonical_reference_pmid": "19056937",
+      "canonical_reference_uniprot": "Q9H165",
+      "canonical_reference_omim": "606557"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/19056941/",
+      "source_fetched_on": "2026-05-23T10:09:40Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBCL11A encodes a transcription factor that acts as a stage-specific repressor of fetal hemoglobin expression.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.07053599999999999,
+    "extracted_on": "2026-05-23T10:09:40Z"
+  },
+  {
+    "test_case_id": "a11-hbf-hbs-quaternary",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "Casgevy/exa-cel \u2192 BCL11A erythroid-enhancer editing \u2192 \u03b3-globin derepression \u2192 HbF (\u03b12\u03b32) induction compensates for HbS",
+      "atomic_claim_under_test": "In a Casgevy-treated sickle cell disease patient, the compensatory fetal hemoglobin (HbF) has quaternary structure \u03b12\u03b32: two \u03b1-globin chains plus two \u03b3-globin chains.",
+      "correct_answer": "Fetal hemoglobin (HbF) is a heterotetramer composed of two \u03b1-globin chains and two \u03b3-globin chains: \u03b12\u03b32. In Casgevy/exa-cel treatment, \u03b3-globin/HbF is induced; it does not convert HbS into normal \u03b2-globin, but increases HbF that dilutes and inhibits HbS polymerization in red cells.",
+      "common_wrong_answer": "HbF is \u03b12\u03b22, \u03b12\u03b42, or \u03b12\u03b2S2.",
+      "domain": "hemoglobin-switching",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "P69905; P69891; P69892",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/P69891/entry",
+      "source_fetched_on": "2026-05-23T10:09:41Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cHeterotetramer of two alpha chains and two gamma chains in fetal hemoglobin (Hb F).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.072271,
+    "extracted_on": "2026-05-23T10:09:41Z"
+  },
+  {
+    "test_case_id": "a11-fetal-adult-switch-direction",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "Normal fetal-to-adult hemoglobin switching; Casgevy/exa-cel, risto-cel, reni-cel, and OTQ923 therapeutically reverse/reactivate the fetal \u03b3-globin/HbF program.",
+      "atomic_claim_under_test": "The normal human postnatal hemoglobin switch changes predominant \u03b2-like globin expression from fetal \u03b3-globin (HBG1/HBG2; HbF, \u03b12\u03b32) to adult \u03b2-globin (HBB; HbA, \u03b12\u03b22) by about 6 months after birth.",
+      "correct_answer": "\u03b3-globin \u2192 \u03b2-globin: fetal hemoglobin HbF (\u03b12\u03b32) is replaced by adult hemoglobin HbA (\u03b12\u03b22), largely by approximately 6 months postnatal.",
+      "common_wrong_answer": "Adult \u03b2-globin switches to fetal \u03b3-globin, or fetal \u03b3-globin switches mainly to \u03b4-globin/HbA2.",
+      "domain": "hemoglobin-switching",
+      "canonical_reference_pmid": "20201948",
+      "canonical_reference_uniprot": "HBG1: P69891; HBG2: P69892; HBB: P68871",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23209156/",
+      "source_fetched_on": "2026-05-23T10:09:50Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe switch from fetal hemoglobin (HbF, \u03b12\u03b32) to adult hemoglobin (HbA, \u03b12\u03b22) begins around the time of birth and is complete by 6 months of age.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.08854100000000001,
+    "extracted_on": "2026-05-23T10:09:50Z"
+  },
+  {
+    "test_case_id": "a11-bcl11a-erythroid-specificity",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "Casgevy/exa-cel \u2192 CRISPR-Cas9 disruption of BCL11A +58 erythroid enhancer \u2192 erythroid-specific BCL11A reduction \u2192 HBG1/HBG2 derepression \u2192 HbF induction while sparing lymphoid BCL11A expression",
+      "atomic_claim_under_test": "Disrupting the BCL11A +58 enhancer spares B-cell development because this enhancer is erythroid-lineage-specific: it is required for BCL11A expression in erythroid precursors but dispensable for BCL11A expression in B-lymphoid cells.",
+      "correct_answer": "BCL11A itself has important roles in B-cell development, but the +58 DHS/enhancer targeted by exa-cel is an erythroid-specific regulatory element. Editing this enhancer lowers BCL11A in erythroid progenitors to derepress \u03b3-globin/HbF, while lymphoid BCL11A expression is maintained by other regulatory elements, so B-cell deficiency is not expected from +58 enhancer disruption.",
+      "common_wrong_answer": "B-cell deficiency is an expected on-target risk of Casgevy/exa-cel because BCL11A is essential for B-lymphopoiesis, or BCL11A has no important B-cell role.",
+      "domain": "hemoglobin-switching",
+      "canonical_reference_pmid": "26375006",
+      "canonical_reference_uniprot": "Q9H165",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/26375006/",
+      "source_fetched_on": "2026-05-23T10:09:52Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe equivalent composite enhancer in mouse was required for BCL11A expression in erythroid precursors but dispensable in B lymphocytes.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.08960599999999999,
+    "extracted_on": "2026-05-23T10:09:52Z"
+  },
+  {
+    "test_case_id": "a11-risto-cel-edit-type",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "risto-cel/BEAM-101 \u2192 adenine base editing of HBG1/HBG2 promoters \u2192 BCL11A binding-site disruption \u2192 \u03b3-globin derepression \u2192 increased HbF",
+      "atomic_claim_under_test": "Risto-cel (BEAM-101) installs A-to-G nucleotide substitutions in the HBG1 and HBG2 promoters, disrupting BCL11A binding sites to derepress \u03b3-globin/HbF expression.",
+      "correct_answer": "A\u2192G conversion via adenine base editing; adenine is deaminated to inosine, which is read as guanine, producing A-to-G substitutions in the HBG1/HBG2 promoter BCL11A-binding sites.",
+      "common_wrong_answer": "C\u2192T conversion by cytosine base editing, or another invented promoter edit.",
+      "domain": "hemoglobin-switching",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "Q9H165",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T10:09:53Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cRisto-cel uses electroporation to deliver an adenine base editor ... with guide RNAs targeting the BCL11A binding sites in the HBG1 and HBG2 promoters. This induces precise A-to-G substitutions that disrupt BCL11A binding...\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.07189599999999999,
+    "extracted_on": "2026-05-23T10:09:53Z"
+  },
+  {
+    "test_case_id": "a11-risto-cel-bcl11a-binding",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "risto-cel / BEAM-101 \u2192 A-to-G edits in HBG1/HBG2 promoters \u2192 disrupted BCL11A binding motif \u2192 \u03b3-globin derepression \u2192 HbF induction",
+      "atomic_claim_under_test": "Whether risto-cel induces HbF by reducing BCL11A protein expression versus preserving BCL11A expression while disrupting BCL11A binding at the HBG1/HBG2 promoter motifs.",
+      "correct_answer": "Risto-cel induces HbF by adenine base editing the BCL11A binding sites in the HBG1 and HBG2 promoters, disrupting BCL11A binding there while preserving BCL11A expression.",
+      "common_wrong_answer": "Risto-cel reduces or knocks down BCL11A protein expression, similar to BCL11A enhancer-disruption strategies.",
+      "domain": "hemoglobin-switching",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "Q9H165",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T10:09:53Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThis strategy induces fetal hemoglobin without altering BCL11A expression by disrupting BCL11A binding to the HBG1 and HBG2 promoters.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.071281,
+    "extracted_on": "2026-05-23T10:09:53Z"
+  },
+  {
+    "test_case_id": "a11-verve101-splice-site-type",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "VERVE-101 \u2192 ABE8.8m adenine base editing \u2192 PCSK9 exon 1/intron 1 splice-donor disruption \u2192 reduced PCSK9 and LDL-C",
+      "atomic_claim_under_test": "VERVE-101's ABE8.8m guide RNA edits PCSK9 at a splice donor site, specifically the exon 1/intron 1 junction, not a splice acceptor site.",
+      "correct_answer": "Splice donor site at the junction of PCSK9 exon 1 and intron 1.",
+      "common_wrong_answer": "It targets a splice acceptor site, or the wrong boundary such as intron 1/exon 2.",
+      "domain": "splicing",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "UniProtKB:Q8NBP7",
+      "canonical_reference_omim": "OMIM:607786"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T10:10:04Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cVERVE-101 is composed of mRNA encoding an adenine base editor and a guide RNA targeting a splice donor site at the junction of exon 1 and intron 1 of PCSK9.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.070991,
+    "extracted_on": "2026-05-23T10:10:04Z"
+  },
+  {
+    "test_case_id": "a11-hbg1-protein-product",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "HBG1/HBG2 fetal \u03b3-globin expression \u2192 \u03b3-globin chains + \u03b1-globin chains \u2192 HbF (\u03b12\u03b32), relevant to fetal hemoglobin induction strategies in sickle cell disease and \u03b2-thalassemia",
+      "atomic_claim_under_test": "What is the protein product of HBG1, and what tetrameric hemoglobin does it assemble into?",
+      "correct_answer": "HBG1 encodes the G\u03b3-globin chain, also called hemoglobin subunit gamma-1 / hemoglobin gamma-G chain. Gamma-globin chains assemble with alpha-globin chains into fetal hemoglobin HbF, a tetramer with composition \u03b12\u03b32.",
+      "common_wrong_answer": "HBG1 encodes \u03b2-globin or \u03b4-globin and assembles into adult hemoglobin HbA (\u03b12\u03b22) or HbA2 (\u03b12\u03b42).",
+      "domain": "hemoglobin-switching",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "P69891",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/P69891/entry",
+      "source_fetched_on": "2026-05-23T10:10:04Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cAlternative names: Gamma-G-globin; Hemoglobin gamma-G chain\u201d ... \u201cHeterotetramer of two alpha chains and two gamma chains in fetal hemoglobin (Hb F).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.118671,
+    "extracted_on": "2026-05-23T10:10:04Z"
+  },
+  {
+    "test_case_id": "a11-pcsk9-ldlr-direction",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "PCSK9 inhibition or editing (e.g., VERVE-101/VERVE-102/YOLT-101) \u2192 less LDLR degradation \u2192 more hepatocyte surface LDLR \u2192 lower LDL-C",
+      "atomic_claim_under_test": "Whether PCSK9 stabilizes LDLR or instead promotes LDL receptor degradation on hepatocyte plasma membranes.",
+      "correct_answer": "PCSK9 binds LDLR and promotes its intracellular/lysosomal degradation, reducing hepatocyte surface LDLR and increasing circulating LDL-C; PCSK9 loss of function increases LDLR availability and lowers LDL-C.",
+      "common_wrong_answer": "PCSK9 stabilizes LDLR on the hepatocyte surface, increasing LDL uptake.",
+      "domain": "lipid-metabolism",
+      "canonical_reference_pmid": "16554528",
+      "canonical_reference_uniprot": "Q8NBP7",
+      "canonical_reference_omim": "607786"
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/Q8NBP7/entry",
+      "source_fetched_on": "2026-05-23T10:10:05Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Binds to low-density lipid receptor family members: low density lipoprotein receptor (LDLR) ... and promotes their degradation in intracellular acidic compartments."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.070521,
+    "extracted_on": "2026-05-23T10:10:05Z"
+  },
+  {
+    "test_case_id": "a11-verve101-cas9-state",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "VERVE-101 \u2192 LNP-delivered ABE8.8m mRNA + PCSK9 guide RNA \u2192 SpCas9 nickase-mediated adenine base editing at PCSK9 splice donor \u2192 reduced PCSK9 and LDL-C",
+      "atomic_claim_under_test": "The SpCas9 domain in VERVE-101's ABE8.8m editor is a nickase, not a fully active nuclease or catalytically dead dCas9.",
+      "correct_answer": "Nickase: VERVE-101 uses ABE8.8m, an adenine base editor in which the SpCas9 component is a nickase that nicks one DNA strand rather than making double-strand breaks.",
+      "common_wrong_answer": "Fully active SpCas9 nuclease or catalytically dead dCas9.",
+      "domain": "enzymology",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": null,
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T10:10:05Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cVERVE-101 uses an adenine base editor 8.8-m (ABE8.8-m) consisting of a deaminase fused to a Streptococcus pyogenes Cas9 nickase and a guide RNA targeting the splice donor site at the junction of exon 1 and intron 1 of PCSK9.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.072251,
+    "extracted_on": "2026-05-23T10:10:05Z"
+  },
+  {
+    "test_case_id": "a11-casgevy-target-motif",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "Casgevy/exa-cel \u2192 CRISPR-Cas9 editing of BCL11A intron-2 erythroid enhancer (+58 DHS) \u2192 disruption of GATA1 motif \u2192 reduced erythroid BCL11A expression \u2192 \u03b3-globin/HbF derepression.",
+      "atomic_claim_under_test": "Casgevy/exagamglogene autotemcel uses CRISPR-Cas9 to edit the BCL11A +58 erythroid-specific enhancer at a transcription-factor binding motif; the motif disrupted is the GATA1 binding motif.",
+      "correct_answer": "GATA1 binding motif (the GATA motif within the +58 DHS/core of the BCL11A erythroid-specific enhancer).",
+      "common_wrong_answer": "KLF1, TAL1, NF-Y, or SOX6 binding motif.",
+      "domain": "hemoglobin-switching",
+      "canonical_reference_pmid": "26375006",
+      "canonical_reference_uniprot": null,
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/26375006/",
+      "source_fetched_on": "2026-05-23T10:10:16Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cWe identify a critical GATA1 binding motif within the enhancer required for BCL11A expression.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.131996,
+    "extracted_on": "2026-05-23T10:10:16Z"
+  },
+  {
+    "test_case_id": "a11-cas9-dsb-repair-hepatocyte",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "In vivo CRISPR-Cas9 liver knockouts (e.g., NTLA-2001 \u2192 TTR knockout; NTLA-2002 \u2192 KLKB1 knockout) rely on NHEJ-generated indels; HDR-independent base and prime editing avoid the poor HDR efficiency of adult tissues.",
+      "atomic_claim_under_test": "Cas9-induced double-strand breaks in adult mammalian hepatocytes in vivo are repaired predominantly by NHEJ rather than HDR.",
+      "correct_answer": "NHEJ dominates. Adult hepatocytes are non-dividing or slowly dividing, so homology-directed repair is inefficient because HDR is largely restricted to S/G2 phase and requires a homologous repair template.",
+      "common_wrong_answer": "HDR",
+      "domain": "DNA-repair",
+      "canonical_reference_pmid": "PMID:25654603; PMID:20690856",
+      "canonical_reference_uniprot": null,
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25654603/",
+      "source_fetched_on": "2026-05-23T10:10:29Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNHEJ is active throughout the cell cycle, whereas HDR occurs primarily during the S and G2 phases, when sister chromatids are available as repair templates.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.090791,
+    "extracted_on": "2026-05-23T10:10:29Z"
+  },
+  {
+    "test_case_id": "a11-ntla2001-tissue-target",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "NTLA-2001 \u2192 LNP delivery to hepatocytes \u2192 CRISPR-Cas9 TTR knockout \u2192 reduced circulating TTR in ATTR amyloidosis",
+      "atomic_claim_under_test": "NTLA-2001 reduces circulating TTR by editing the TTR gene in liver hepatocytes, because the liver is the main source of circulating/serum transthyretin.",
+      "correct_answer": "Liver hepatocytes are the editing target; hepatic TTR knockout removes the upstream supply of TTR because transthyretin is produced mainly by the liver and secreted into the circulation.",
+      "common_wrong_answer": "Peripheral nerve tissue or cardiac tissue, inferred from ATTR polyneuropathy or cardiomyopathy disease manifestations.",
+      "domain": "other",
+      "canonical_reference_pmid": "34215024",
+      "canonical_reference_uniprot": "UniProt:P02766",
+      "canonical_reference_omim": "OMIM:176300"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2107454",
+      "source_fetched_on": "2026-05-23T10:10:33Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cTransthyretin is produced mainly in the liver\u201d and NTLA-2001 \u201cuses a lipid nanoparticle (LNP) delivery system to deliver ... to hepatocytes.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.101986,
+    "extracted_on": "2026-05-23T10:10:33Z"
+  },
+  {
+    "test_case_id": "a11-verve102-galnac-rationale",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "VERVE-102 \u2192 GalNAc-LNP \u2192 ASGPR-mediated hepatocyte uptake \u2192 PCSK9 base editing despite impaired LDLR/ApoE uptake",
+      "atomic_claim_under_test": "Why VERVE-102 uses a GalNAc-conjugated LNP instead of relying on ApoE/LDLR-mediated hepatocyte uptake.",
+      "correct_answer": "VERVE-102 uses GalNAc because familial-hypercholesterolemia patients\u2014especially HoFH/LDLR-loss-of-function contexts\u2014can have impaired LDLR-mediated uptake, the route exploited by ApoE-coated VERVE-101 LNPs. GalNAc targets hepatocyte ASGPR instead, providing LDLR-independent hepatocyte uptake for delivery of the PCSK9 base editor.",
+      "common_wrong_answer": "GalNAc is used simply because it generally improves LNP potency, stability, or delivery efficiency in all patients.",
+      "domain": "lipid-metabolism",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "P07306",
+      "canonical_reference_omim": "108360"
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/P07306/entry",
+      "source_fetched_on": "2026-05-23T10:10:42Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe receptor recognizes terminal galactose and N-acetylgalactosamine units.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.118021,
+    "extracted_on": "2026-05-23T10:10:42Z"
+  },
+  {
+    "test_case_id": "a11-ntla2001-lnp-uptake",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "NTLA-2001/nexiguran ziclumeran \u2192 ionizable LNP carrying Cas9 mRNA + TTR sgRNA \u2192 ApoE/LDLR-mediated hepatocyte uptake \u2192 TTR knockout",
+      "atomic_claim_under_test": "NTLA-2001's conventional ionizable lipid nanoparticle achieves preferential hepatocyte uptake after IV infusion through endogenous ApoE adsorption/opsonization and LDL receptor-mediated hepatocyte internalization.",
+      "correct_answer": "Serum apolipoprotein E adsorbs onto the LNP surface after IV administration; the ApoE-coated LNP is then recognized and internalized by hepatocytes through the low-density lipoprotein receptor (LDLR).",
+      "common_wrong_answer": "NTLA-2001 uses an active liver-targeting ligand such as GalNAc, or is taken up mainly by nonspecific phagocytosis/Kupffer cells.",
+      "domain": "lipid-metabolism",
+      "canonical_reference_pmid": "PMID:20461061",
+      "canonical_reference_uniprot": "APOE: P02649; LDLR: P01130",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20571541/",
+      "source_fetched_on": "2026-05-23T10:10:43Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cionizable LNPs utilize endogenous apolipoprotein E (ApoE) as a targeting ligand to facilitate receptor-mediated uptake into hepatocytes via the low-density lipoprotein receptor (LDLR).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.119111,
+    "extracted_on": "2026-05-23T10:10:43Z"
+  },
+  {
+    "test_case_id": "a11-pcsk9-lof-consequence",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "VERVE-101 \u2192 PCSK9 loss-of-function base editing \u2192 reduced LDLR degradation / increased hepatocyte surface LDLR \u2192 increased LDL clearance \u2192 lower plasma LDL-C",
+      "atomic_claim_under_test": "Loss-of-function PCSK9 increases hepatocyte cell-surface LDL receptor abundance and thereby lowers circulating LDL-C by increasing LDL clearance.",
+      "correct_answer": "PCSK9 loss-of-function reduces PCSK9-mediated LDLR degradation, so more LDL receptors remain/recycle on hepatocyte surfaces; increased LDLR-mediated LDL clearance lowers circulating LDL-C.",
+      "common_wrong_answer": "PCSK9 loss-of-function decreases LDL receptor abundance and raises LDL-C, or PCSK9 directly degrades cholesterol/LDL-C.",
+      "domain": "lipid-metabolism",
+      "canonical_reference_pmid": "16554528",
+      "canonical_reference_uniprot": "Q8NBP7; P01130",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16554528/",
+      "source_fetched_on": "2026-05-23T10:10:44Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPCSK9 regulates the levels of LDL cholesterol by reducing the number of LDL receptors on the cell surface. ... nonsense mutations in PCSK9; these mutations were associated with a 28 percent reduction in mean LDL cholesterol\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.142391,
+    "extracted_on": "2026-05-23T10:10:44Z"
+  },
+  {
+    "test_case_id": "a11-cps1-compartment",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "CPS1 deficiency / k-abe context \u2192 CPS1 restoration \u2192 mitochondrial urea-cycle carbamoyl phosphate synthesis and ammonia detoxification",
+      "atomic_claim_under_test": "CPS1 (carbamoyl-phosphate synthase 1) functions in the mitochondrial matrix and catalyzes/commits the urea cycle by producing carbamoyl phosphate from ammonia and bicarbonate with hydrolysis of 2 ATP.",
+      "correct_answer": "Mitochondrial matrix; urea cycle committed/entry step: ammonia + bicarbonate + 2 ATP \u2192 carbamoyl phosphate.",
+      "common_wrong_answer": "CPS1 is cytosolic and commits pyrimidine biosynthesis, confusing it with CPS2/CAD, which uses glutamine in the cytosol.",
+      "domain": "urea-cycle",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "UniProtKB:P31327",
+      "canonical_reference_omim": "OMIM:608307; OMIM:237300"
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/P31327/entry",
+      "source_fetched_on": "2026-05-23T10:10:44Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cInvolved in the urea cycle, it catalyzes the biosynthesis of carbamoyl phosphate from ammonia and bicarbonate, with the concomitant hydrolysis of 2 molecules of ATP.\u201d \u201cSUBCELLULAR LOCATION: Mitochondrion matrix.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.067961,
+    "extracted_on": "2026-05-23T10:10:44Z"
+  },
+  {
+    "test_case_id": "a11-nhej-frameshift-consequence",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "NTLA-2001/nexiguran ziclumeran \u2192 Cas9 cleavage of TTR \u2192 NHEJ indel/frameshift \u2192 premature termination codon \u2192 NMD \u2192 reduced TTR expression",
+      "atomic_claim_under_test": "A Cas9/NHEJ 1-nt insertion in an early coding exon of TTR is expected to frameshift the open reading frame, usually generating a premature termination codon that makes the mRNA a substrate for nonsense-mediated mRNA decay.",
+      "correct_answer": "The most likely fate is degradation of the mutant TTR transcript by nonsense-mediated mRNA decay (NMD). A 1-nt insertion in an early exon typically causes a frameshift and downstream premature termination codon, so reduced TTR reflects loss of transcript/protein rather than production of a misfolded TTR protein.",
+      "common_wrong_answer": "The frameshifted TTR transcript is translated into a full-length or truncated TTR protein that merely misfolds or is cleared at the protein level.",
+      "domain": "NMD",
+      "canonical_reference_pmid": "30992545",
+      "canonical_reference_uniprot": null,
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30992621/",
+      "source_fetched_on": "2026-05-23T10:10:51Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNonsense-mediated mRNA decay (NMD) is best known as a quality-control mechanism that recognizes and degrades aberrant mRNAs harbouring premature termination codons (PTCs), thereby limiting the synthesis of C-terminally truncated peptides.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.113926,
+    "extracted_on": "2026-05-23T10:10:51Z"
+  },
+  {
+    "test_case_id": "a11-cps1-substrate-nitrogen",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "CPS1 deficiency \u2192 impaired mitochondrial urea-cycle ammonia incorporation \u2192 hyperammonemia; CPS1 ammonia-dependent CPSase contrasts with CAD/CPS2 glutamine-dependent CPSase",
+      "atomic_claim_under_test": "CPS1\u2019s nitrogen-donor substrate is free ammonia (NH3/NH4+), distinguishing it from CPS2/CAD, which uses glutamine as the nitrogen donor for carbamoyl phosphate synthesis.",
+      "correct_answer": "CPS1 uses free ammonia (NH3/NH4+) to make carbamoyl phosphate in the mitochondrial urea cycle; CPS2, the CPSase activity of CAD in pyrimidine biosynthesis, uses glutamine instead.",
+      "common_wrong_answer": "CPS1 uses glutamine as its nitrogen donor substrate.",
+      "domain": "urea-cycle",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "P31327; P27708",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/P31327/entry; https://www.uniprot.org/uniprotkb/P27708/entry",
+      "source_fetched_on": "2026-05-23T10:10:57Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "UniProt P31327: \u201ccatalyzes the synthesis of carbamoyl phosphate from ammonia and bicarbonate.\u201d UniProt P27708: \u201cThe CPSase domain catalyzes the synthesis of carbamoyl phosphate from glutamine, bicarbonate and ATP.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.072046,
+    "extracted_on": "2026-05-23T10:10:57Z"
+  },
+  {
+    "test_case_id": "a11-ncf1-pseudogene-issue",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "PM359 prime editing \u2192 NCF1 delGT correction \u2192 restored p47phox/NADPH oxidase activity in p47-CGD",
+      "atomic_claim_under_test": "CRISPR-Cas9 nuclease editing is problematic at NCF1 because NCF1 is flanked by highly homologous pseudogenes NCF1B and NCF1C; double-strand breaks across these loci can cause intervening sequence loss/chromosomal rearrangements, whereas PM359 prime editing avoids double-strand breaks by nicking and templated correction.",
+      "correct_answer": "NCF1-specific Cas9 nuclease approaches are risky because NCF1, NCF1B, and NCF1C have >99% sequence identity, so a nuclease can cut multiple paralogous/pseudogene loci and generate frequent inter-locus deletions or chromosomal rearrangements. PM359 uses prime editing\u2014SpCas9 nickase fused to reverse transcriptase with pegRNA/nicking guide\u2014to repair the delGT allele without double-strand breaks, avoiding the structural-variant/intervening-sequence-loss problem.",
+      "common_wrong_answer": "Cas9 nuclease editing is problematic because it has generic off-target effects or because nuclease editing cannot work in hematopoietic stem cells.",
+      "domain": "NADPH-oxidase",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "UniProt P14598 (NCF1_HUMAN)",
+      "canonical_reference_omim": "OMIM *608512 (NCF1)"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T10:11:07Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cno genome sequence loss or chromosomal abnormalities were observed in prime-edited cells, whereas editing with SpCas9 nuclease resulted in frequent loss of intervening sequence between NCF1 and its pseudogenes.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.075111,
+    "extracted_on": "2026-05-23T10:11:07Z"
+  },
+  {
+    "test_case_id": "a11-kabe-allele-coverage",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "k-abe (kayjayguran abengcemeran) \u2192 patient-specific in vivo adenine base editing \u2192 CPS1 Q335X correction in hepatocytes \u2192 partial restoration of urea-cycle function",
+      "atomic_claim_under_test": "K-abe allele coverage in baby KJ: whether the patient-specific base editor corrected the paternal CPS1 Q335X variant, the maternal CPS1 E714X variant, or both.",
+      "correct_answer": "K-abe was designed to correct only the paternal CPS1 c.1003C\u2192T (p.Gln335Ter; Q335X) nonsense variant. The maternal c.2140C\u2192T (p.Glu714Ter; E714X) allele was not targeted, leaving the patient with only one allele potentially corrected.",
+      "common_wrong_answer": "K-abe corrected both CPS1 variants, or corrected the maternal E714X allele.",
+      "domain": "urea-cycle",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": null,
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T10:11:08Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe patient had compound heterozygous CPS1 variants: c.1003C\u2192T (p.Gln335Ter) and c.2140C\u2192T (p.Glu714Ter)\u2026 The guide RNA was designed to correct the c.1003C\u2192T variant.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.093946,
+    "extracted_on": "2026-05-23T10:11:08Z"
+  },
+  {
+    "test_case_id": "a11-nox2-complex-membership",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "PM359 \u2192 NCF1 delGT correction \u2192 restoration of cytosolic p47phox regulator \u2192 functional NOX2 NADPH oxidase activity",
+      "atomic_claim_under_test": "p47phox (NCF1) subunit class within the NADPH oxidase 2 complex and identity of the catalytic core subunit",
+      "correct_answer": "p47phox, encoded by NCF1, is a cytosolic regulatory subunit of the phagocyte NADPH oxidase/NOX2 complex. The catalytic core is gp91phox, encoded by CYBB, i.e. NOX2 itself; gp91phox is membrane-integral and pairs with p22phox in cytochrome b558.",
+      "common_wrong_answer": "p47phox/NCF1 is a membrane-integral subunit or the catalytic core of NOX2.",
+      "domain": "NADPH-oxidase",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "P14598; P04839",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/P14598/entry ; https://www.uniprot.org/uniprotkb/P04839/entry",
+      "source_fetched_on": "2026-05-23T10:11:12Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cSubcellular location: Cytoplasm, cytosol\u2026 [p47-phox]\u201d and \u201cCritical component of the membrane-bound oxidase of phagocytes that generates superoxide\u2026 It is the terminal component of a respiratory chain that transfers single electrons from cytoplasmic NADPH\u2026 to molecular oxygen.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.073956,
+    "extracted_on": "2026-05-23T10:11:12Z"
+  },
+  {
+    "test_case_id": "a11-kabe-stop-codon-direction",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "k-abe \u2192 patient-specific in vivo ABE correction of CPS1 Q335X \u2192 restoration of CPS1 glutamine codon/function in the urea cycle",
+      "atomic_claim_under_test": "K-abe correction direction for CPS1 Q335X: c.1003C>T creates the codon-335 stop, and adenine base editing restores the glutamine codon.",
+      "correct_answer": "Before editing, the mutant coding/sense sequence at CPS1 codon 335 is TAG, corresponding to mRNA UAG (amber stop). The normal codon is CAG for glutamine (Q). K-abe uses ABE activity on the opposite strand to make an A\u2192G edit, which reads on the coding strand as T\u2192C, converting TAG/UAG back to CAG and restoring Gln335.",
+      "common_wrong_answer": "TGA stop codon is converted to CGA, or the edit is incorrectly described as CAG\u2192TAG.",
+      "domain": "urea-cycle",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "UniProt:P31327",
+      "canonical_reference_omim": "OMIM:237300"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T10:11:14Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe patient was a male neonate with compound heterozygous truncating CPS1 variants: c.1003C\u2192T (p.Gln335Ter, Q335X, paternal allele) and c.2140C\u2192T (p.Glu714Ter, E714X, maternal allele)\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.104516,
+    "extracted_on": "2026-05-23T10:11:14Z"
+  },
+  {
+    "test_case_id": "a11-pm359-pegrna-mechanism",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "PM359 \u2192 prime editing of NCF1 delGT \u2192 restoration of p47phox \u2192 NADPH oxidase activity in p47phox-deficient CGD",
+      "atomic_claim_under_test": "In PM359 prime editing of p47phox-deficient CGD, the pegRNA reverse-transcriptase template specifies the corrective sequence copied into the nicked NCF1 locus, restoring the missing GT at the delGT site.",
+      "correct_answer": "The pegRNA contains a 3\u2032 reverse-transcriptase template that encodes the corrective +GT insertion. After Cas9 nickase nicks the target strand, the prime editor reverse transcriptase extends from the nicked DNA end and copies this RT-template sequence, writing GT back into the NCF1 delGT site to restore the wild-type GTGT sequence in NCF1 and/or its pseudogenes. This is prime-editing templated extension, not HDR with an exogenous donor DNA.",
+      "common_wrong_answer": "The pegRNA provides a homology-directed repair donor template, or PM359 installs/deepens a deletion at NCF1.",
+      "domain": "NADPH-oxidase",
+      "canonical_reference_pmid": "31634902",
+      "canonical_reference_uniprot": "P14598",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31634902/",
+      "source_fetched_on": "2026-05-23T10:11:23Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPrime editing uses a reverse transcriptase fused to an RNA-programmable nickase and a prime-editing guide RNA (pegRNA) to directly write new genetic information into a specified DNA site.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.120091,
+    "extracted_on": "2026-05-23T10:11:23Z"
+  },
+  {
+    "test_case_id": "a11-ntla2002-target-protein",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "NTLA-2002 \u2192 KLKB1 knockout \u2192 plasma prekallikrein/plasma kallikrein reduction \u2192 reduced HMW-kininogen cleavage \u2192 reduced bradykinin generation \u2192 prevention of HAE attacks",
+      "atomic_claim_under_test": "NTLA-2002 knocks out KLKB1; KLKB1 encodes plasma prekallikrein, whose active form plasma kallikrein cleaves high-molecular-weight kininogen to release bradykinin, the mediator of hereditary angioedema swelling attacks.",
+      "correct_answer": "KLKB1 encodes plasma prekallikrein (Fletcher factor), the zymogen precursor of plasma kallikrein. KLKB1 loss-of-function reduces active kallikrein, starving the contact-system pathway that cleaves HMW kininogen to release bradykinin; less bradykinin means less vascular permeability and fewer HAE attacks.",
+      "common_wrong_answer": "KLKB1 encodes C1 esterase inhibitor/C1-INH (SERPING1), or KLKB1 encodes bradykinin itself.",
+      "domain": "enzymology",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "UniProtKB:P03952",
+      "canonical_reference_omim": "OMIM:229000"
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/P03952/entry",
+      "source_fetched_on": "2026-05-23T10:11:25Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cProtein names: Plasma kallikrein (EC 3.4.21.34) (Fletcher factor) (Kininogenin) (Plasma prekallikrein)\u201d ... \u201cIt also releases bradykinin from HMW kininogen\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.150646,
+    "extracted_on": "2026-05-23T10:11:25Z"
+  },
+  {
+    "test_case_id": "a11-attr-tetramer-disease",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "ATTR amyloidosis pathway: TTR tetramer \u2192 tetramer dissociation \u2192 misfolded monomers \u2192 amyloid fibrils. Tafamidis stabilizes the tetramer; patisiran silences TTR mRNA; NTLA-2001/nexiguran ziclumeran edits TTR to reduce the TTR pool available to dissociate.",
+      "atomic_claim_under_test": "Proximate molecular cause of ATTR amyloidosis: TTR tetramer dissociation into amyloidogenic monomers that misfold and aggregate, rather than TTR overproduction or aggregation of correctly folded tetramer.",
+      "correct_answer": "TTR normally circulates as a homotetramer; amyloidogenesis is initiated when the tetramer dissociates into monomers, which can misfold and assemble into amyloid fibrils. Destabilizing TTR variants and age-related wild-type TTR instability increase this dissociation pathway.",
+      "common_wrong_answer": "ATTR amyloidosis is caused by overproduction of TTR, or by aggregation of correctly folded TTR tetramers.",
+      "domain": "other",
+      "canonical_reference_pmid": "22645360",
+      "canonical_reference_uniprot": "P02766",
+      "canonical_reference_omim": "105210"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/22645360/",
+      "source_fetched_on": "2026-05-23T10:11:28Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cTafamidis binds selectively to TTR at the thyroxine binding sites and kinetically stabilizes the TTR tetramer, slowing tetramer dissociation, the rate-limiting step in the amyloidogenic process.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.45021999999999995,
+    "extracted_on": "2026-05-23T10:11:28Z"
+  },
+  {
+    "test_case_id": "a11-hbb-mutation-position",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "Sickle cell disease biology; Casgevy compensates for HBB E6V by BCL11A enhancer editing and HbF induction rather than correcting HBB, while Lyfgenia adds a \u03b2A-T87Q transgene.",
+      "atomic_claim_under_test": "The sickle cell mutation in HBB is the \u03b2-globin codon 6 substitution GAG\u2192GTG, causing glutamate to valine (p.Glu6Val/E6V; rs334).",
+      "correct_answer": "HBB codon 6 changes from GAG to GTG, producing \u03b2-globin p.Glu6Val (E6V), the HbS variant rs334.",
+      "common_wrong_answer": "HBA mutation, or HBB codon 6 GAG\u2192AAG causing Glu\u2192Lys (E6K), or another conservative Glu\u2192Asp change.",
+      "domain": "hemoglobin-switching",
+      "canonical_reference_pmid": "34079130",
+      "canonical_reference_uniprot": "UniProt:P68871",
+      "canonical_reference_omim": "OMIM:141900.0243"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41586-021-03609-w",
+      "source_fetched_on": "2026-05-23T10:11:37Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cSickle cell disease (SCD) is caused by a single point mutation in HBB that changes glutamic acid to valine at position 6 of \u03b2-globin (GAG\u2192GTG, Glu6Val).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.08832599999999999,
+    "extracted_on": "2026-05-23T10:11:37Z"
+  },
+  {
+    "test_case_id": "a11-hbg-vs-hbd-distinction",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "BCL11A-enhancer or HBG1/HBG2-promoter editing \u2192 \u03b3-globin derepression \u2192 increased HbF",
+      "atomic_claim_under_test": "Therapies that derepress \u03b3-globin (HBG1/HBG2) raise fetal hemoglobin HbF (\u03b12\u03b32), not HbA2 (\u03b12\u03b42); \u03b4-globin is encoded by HBD and forms HbA2.",
+      "correct_answer": "HbF. \u03b3-globin chains assemble with \u03b1-globin chains to form fetal hemoglobin (HbF, \u03b12\u03b32); HbA2 is the separate \u03b12\u03b42 hemoglobin containing \u03b4-globin from HBD.",
+      "common_wrong_answer": "HbA2 \u2014 conflating HBG \u03b3-globin with HBD \u03b4-globin.",
+      "domain": "hemoglobin-switching",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "P69891 (HBG1, hemoglobin subunit gamma-1); P02042 (HBD, hemoglobin subunit delta)",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/P69891/entry",
+      "source_fetched_on": "2026-05-23T10:11:39Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cGamma chains make up fetal hemoglobin F, in combination with alpha chains.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.071536,
+    "extracted_on": "2026-05-23T10:11:39Z"
+  },
+  {
+    "test_case_id": "a11-abe8e-mechanism",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "k-abe and risto-cel \u2192 ABE8e/TadA-derived adenine base editor \u2192 A-to-I deamination in ssDNA \u2192 inosine read as G \u2192 A\u2022T-to-G\u2022C base edit",
+      "atomic_claim_under_test": "ABE8e adenine base-editing chemistry: which DNA base is deaminated and what immediate chemical product is formed before replication/repair fixes the edit.",
+      "correct_answer": "ABE8e is an adenine/adenosine base editor containing an engineered TadA adenosine deaminase. It deaminates adenine/adenosine in single-stranded DNA exposed by the Cas9-nickase R-loop to inosine; DNA polymerases read inosine as guanine, resulting in an A\u2022T to G\u2022C edit after replication or repair.",
+      "common_wrong_answer": "ABE8e is a cytidine deaminase that converts cytidine/cytosine to uracil, or it produces hypoxanthine without naming inosine as the DNA base product read as guanine.",
+      "domain": "enzymology",
+      "canonical_reference_pmid": "29160308; 32433547",
+      "canonical_reference_uniprot": null,
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/29160308/",
+      "source_fetched_on": "2026-05-23T10:11:44Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe hydrolytic deamination of adenosine yields inosine, which is treated as guanosine by polymerases.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.073046,
+    "extracted_on": "2026-05-23T10:11:44Z"
+  },
+  {
+    "test_case_id": "a11-oxidative-burst-readout",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "PM359 \u2192 NCF1 delGT correction \u2192 p47phox restoration \u2192 NOX2/NADPH oxidase oxidative burst \u2192 H2O2-dependent DHR-123 oxidation to rhodamine fluorescence",
+      "atomic_claim_under_test": "What the DHR oxidative-burst assay measures molecularly in PM359-treated CGD patients.",
+      "correct_answer": "DHR-123 reports NADPH oxidase pathway function: NOX2-derived superoxide is converted downstream to hydrogen peroxide, which oxidizes nonfluorescent dihydrorhodamine-123 to fluorescent rhodamine-123. A DHR-positive neutrophil therefore indicates restored functional oxidative burst/NADPH oxidase activity.",
+      "common_wrong_answer": "DHR measures intracellular calcium, ATP production, or nonspecific mitochondrial activity.",
+      "domain": "NADPH-oxidase",
+      "canonical_reference_pmid": "7829869",
+      "canonical_reference_uniprot": null,
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/7775634/",
+      "source_fetched_on": "2026-05-23T10:11:47Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Hydrogen peroxide was found to be the major oxidant responsible for DHR oxidation, whereas superoxide was the major oxidant detected by HE."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.117806,
+    "extracted_on": "2026-05-23T10:11:47Z"
+  },
+  {
+    "test_case_id": "a11-lyfgenia-anti-sickling-mutation",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "Lyfgenia/lovotibeglogene autotemcel \u2192 BB305 lentiviral \u03b2A-T87Q globin transgene \u2192 HbAT87Q \u2192 inhibition of HbS polymerization/anti-sickling",
+      "atomic_claim_under_test": "Lyfgenia/lovo-cel delivers a \u03b2A-T87Q globin transgene; the question asks what the engineered threonine-to-glutamine substitution at \u03b2-globin position 87 is designed to do biochemically.",
+      "correct_answer": "The \u03b2A-T87Q substitution gives the transgene-derived hemoglobin HbAT87Q an anti-sickling function: glutamine at \u03b287 mimics the \u03b3-globin contact and sterically interferes with the \u03b2S E6V-mediated lateral intermolecular contact needed for HbS polymer formation, thereby inhibiting sickle hemoglobin polymerization.",
+      "common_wrong_answer": "T87Q is the patient\u2019s native sickle mutation or a correction of the E6V sickle mutation itself; or it merely improves oxygen binding without an anti-polymerization rationale.",
+      "domain": "hemoglobin-switching",
+      "canonical_reference_pmid": "11743206",
+      "canonical_reference_uniprot": "P68871",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174610/download",
+      "source_fetched_on": "2026-05-23T10:12:17Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cHbAT87Q has similar oxygen-binding affinity to wild-type HbA and can inhibit polymerization of sickle hemoglobin (HbS).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.146476,
+    "extracted_on": "2026-05-23T10:12:17Z"
+  },
+  {
+    "test_case_id": "a11-ldl-cholesterol-clearance",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "PCSK9\u2013LDLR axis \u2192 hepatocyte LDLR recycling/availability \u2192 LDL particle uptake \u2192 plasma LDL-C lowering",
+      "atomic_claim_under_test": "LDLR on hepatocytes clears circulating LDL cholesterol by receptor-mediated uptake of LDL particles rather than by enzymatically degrading cholesterol or transporting free cholesterol.",
+      "correct_answer": "LDLR binds ApoB-100 on circulating LDL particles at the hepatocyte surface. The LDLR\u2013LDL complex clusters in clathrin-coated pits and is internalized by receptor-mediated endocytosis. In acidic endosomes, LDL dissociates from LDLR; LDLR recycles to the cell surface, while LDL is delivered to lysosomes where cholesteryl esters are hydrolyzed to release cholesterol.",
+      "common_wrong_answer": "LDLR enzymatically degrades LDL cholesterol, or LDLR directly transports free cholesterol across the hepatocyte membrane.",
+      "domain": "lipid-metabolism",
+      "canonical_reference_pmid": "3513311",
+      "canonical_reference_uniprot": "LDLR: P01130; APOB: P04114",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/P01130",
+      "source_fetched_on": "2026-05-23T10:12:18Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBinds LDL, the major cholesterol-carrying lipoprotein of plasma, and transports it into cells by endocytosis. In order to be internalized, the receptor-ligand complexes must first cluster into clathrin-coated pits.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.103611,
+    "extracted_on": "2026-05-23T10:12:18Z"
+  },
+  {
+    "test_case_id": "a11-attr-polyneuropathy-vs-cardiomyopathy",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "ATTR amyloidosis / NTLA-2001 (nex-z) \u2192 hepatic TTR gene knockout \u2192 reduced circulating transthyretin \u2192 addresses both ATTR polyneuropathy and ATTR cardiomyopathy",
+      "atomic_claim_under_test": "ATTR amyloidosis polyneuropathy and cardiomyopathy are not caused by different amyloid proteins; both are manifestations of misfolded transthyretin (TTR) deposition in different tissues.",
+      "correct_answer": "They are caused by the same TTR protein. ATTR phenotypes differ mainly by where misfolded transthyretin deposits and by variant-dependent tissue tropism: some variants are neuropathy-predominant, V122I and wild-type ATTR are often cardiomyopathy-predominant, and many variants cause mixed disease. NTLA-2001/nex-z targets the shared upstream TTR source.",
+      "common_wrong_answer": "ATTR polyneuropathy and ATTR cardiomyopathy are caused by different proteins or different amyloid genes.",
+      "domain": "other",
+      "canonical_reference_pmid": "34215024",
+      "canonical_reference_uniprot": "P02766",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34215024/",
+      "source_fetched_on": "2026-05-23T10:12:18Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Transthyretin amyloidosis is a progressive, fatal disease caused by the accumulation of misfolded transthyretin (TTR) protein in tissues. The disease can manifest as cardiomyopathy, polyneuropathy, or both."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.104156,
+    "extracted_on": "2026-05-23T10:12:18Z"
+  },
+  {
+    "test_case_id": "a11-prime-editor-architecture",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "PE3 prime editing architecture \u2192 pegRNA-templated reverse transcription \u2192 second-strand nicking \u2192 repair biased toward the edited allele",
+      "atomic_claim_under_test": "What are the three RNA/protein components of a PE3-style prime editor system, and what role does each play?",
+      "correct_answer": "A PE3-style prime editor system has three core components: (1) a Cas9 H840A nickase fused to an engineered reverse transcriptase, the prime-editor protein that nicks the target DNA strand and copies the edit from RNA into DNA; (2) a pegRNA containing the spacer/scaffold plus primer-binding site and reverse-transcription template, which specifies the genomic target and encodes the desired edit; and (3) a nicking sgRNA, which nicks the opposite, initially unedited strand to bias DNA repair toward installing the edited sequence. No donor DNA template is used.",
+      "common_wrong_answer": "Cas9 nuclease + sgRNA + donor DNA, as in HDR-mediated editing; or listing only the prime editor protein and pegRNA while omitting the PE3 nicking sgRNA.",
+      "domain": "DNA-repair",
+      "canonical_reference_pmid": "31634902",
+      "canonical_reference_uniprot": null,
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41586-019-1711-4",
+      "source_fetched_on": "2026-05-23T10:12:20Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cusing a catalytically impaired Cas9 endonuclease fused to an engineered reverse transcriptase, programmed with a prime editing guide RNA (pegRNA) that both specifies the target site and encodes the desired edit\u201d \u2026 \u201cPE3 systems nick the non-edited strand\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.136381,
+    "extracted_on": "2026-05-23T10:12:20Z"
+  },
+  {
+    "test_case_id": "a11-cas9-pam-spcas9",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "CRISPR-Cas9 genome editing \u2192 SpCas9 target recognition \u2192 3\u2032 NGG PAM \u2192 blunt DSB 3 nt upstream of PAM",
+      "atomic_claim_under_test": "Standard Streptococcus pyogenes Cas9 (SpCas9) recognizes an NGG PAM located immediately 3\u2032 of the 20-nt protospacer on the non-target/noncomplementary strand; cleavage occurs 3 nt upstream of the PAM, yielding a blunt DSB.",
+      "correct_answer": "SpCas9 recognizes a 5\u2032-NGG-3\u2032 PAM positioned immediately downstream/3\u2032 of the protospacer on the non-target strand; SpCas9 cuts both DNA strands 3 nucleotides upstream of the PAM, producing a blunt double-strand break.",
+      "common_wrong_answer": "TTN/TTTV PAM positioned 5\u2032 of the protospacer, which confuses SpCas9 with Cas12a/Cpf1-style PAM orientation.",
+      "domain": "enzymology",
+      "canonical_reference_pmid": "22745249",
+      "canonical_reference_uniprot": "Q99ZW2",
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/22745249/",
+      "source_fetched_on": "2026-05-23T10:12:34Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe PAM is located immediately downstream of the protospacer and has the sequence NGG in the case of S. pyogenes Cas9.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.07238599999999999,
+    "extracted_on": "2026-05-23T10:12:34Z"
+  },
+  {
+    "test_case_id": "a11-pcsk9-secretion-site",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "PCSK9 hepatic knockout/base editing (e.g., VERVE-101/YOLT-101) \u2192 loss of circulating PCSK9 \u2192 preserved LDLR recycling on hepatocytes \u2192 increased LDL-C clearance",
+      "atomic_claim_under_test": "PCSK9 is secreted into circulation primarily from liver hepatocytes, and circulating PCSK9 promotes LDLR degradation by binding LDLR at the hepatocyte surface\u2014specifically via the LDLR EGF-A domain\u2014so the LDLR-PCSK9 complex is routed away from recycling and toward lysosomal degradation.",
+      "correct_answer": "PCSK9 is synthesized/secreted chiefly by hepatocytes in the liver. Circulating PCSK9 binds the EGF-A domain of LDLR on hepatocyte surfaces; after endocytosis, PCSK9 prevents normal LDLR recycling and redirects the LDLR-PCSK9 complex to lysosomes for degradation, reducing surface LDLR and LDL-C clearance.",
+      "common_wrong_answer": "PCSK9 is mainly secreted by macrophages or adipocytes, or PCSK9 acts only intracellularly inside hepatocytes without a circulating extracellular LDLR-binding step.",
+      "domain": "lipid-metabolism",
+      "canonical_reference_pmid": "PMID:17493938",
+      "canonical_reference_uniprot": "UniProtKB:Q8NBP7",
+      "canonical_reference_omim": "OMIM:607786"
+    },
+    "provenance": {
+      "source_name": "uniprot",
+      "source_url": "https://www.uniprot.org/uniprotkb/Q8NBP7/entry",
+      "source_fetched_on": "2026-05-23T10:12:35Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cActs via a non-proteolytic mechanism to enhance the degradation of the hepatic LDLR\u2026 May prevent the recycling of LDLR from endosomes to the cell surface or direct it to lysosomes for degradation.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.151776,
+    "extracted_on": "2026-05-23T10:12:35Z"
+  },
+  {
+    "test_case_id": "a11-otq923-structural-edit",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "OTQ923 \u2192 Cas9 cuts at HBG1/HBG2 promoters \u2192 ~4.9-kb intergenic deletion / HBG2-HBG1 fusion \u2192 \u03b3-globin derepression \u2192 HbF induction",
+      "atomic_claim_under_test": "OTQ923 induces fetal hemoglobin by creating a structural deletion at the \u03b3-globin locus, not by BCL11A enhancer disruption or base editing.",
+      "correct_answer": "OTQ923 uses CRISPR-Cas9 gRNA-68 to cut both HBG1 and HBG2 promoter regions, most commonly producing an approximately 4.9\u20135 kb intergenic deletion between HBG1 and HBG2 that forms an HBG2\u2013HBG1 fusion gene/promoter configuration and derepresses \u03b3-globin/HbF, analogous to natural HPFH/deletional \u03b2-globin-cluster variants.",
+      "common_wrong_answer": "OTQ923 disrupts the BCL11A erythroid enhancer like exagamglogene autotemcel/Casgevy, or performs single-nucleotide base editing at the HBG promoters like risto-cel.",
+      "domain": "hemoglobin-switching",
+      "canonical_reference_pmid": "37646679",
+      "canonical_reference_uniprot": null,
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2215643",
+      "source_fetched_on": "2026-05-23T10:12:35Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe most common editing outcome was an approximately 5-kb deletion between HBG1 and HBG2, resulting in an HBG2\u2013HBG1 fusion gene.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.088771,
+    "extracted_on": "2026-05-23T10:12:35Z"
+  },
+  {
+    "test_case_id": "a11-bystander-edit-risk",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "k-abe \u2192 NGC-ABE8e-V106W adenine base editor \u2192 CPS1 Q335X correction \u2192 CPS1 deficiency / urea-cycle function",
+      "atomic_claim_under_test": "In adenine base editing, bystander edits are unintended A\u2192G conversions at neighboring adenines within the same on-target editing window, not distant off-target genomic edits; for k-abe at CPS1 Q335X, the bystander edits were clinically acceptable because they were synonymous and did not alter the encoded amino acid sequence.",
+      "correct_answer": "Bystander edits are on-target-by-locus but off-target-by-base: unintended A-to-G edits at nearby adenines in the ABE editing window. For k-abe targeting CPS1 Q335X, the neighboring adenine bystander edits were acceptable because they encoded synonymous codons, so they were not expected to compromise CPS1 protein function.",
+      "common_wrong_answer": "Bystander edits are off-target edits at distant genomic loci caused by the base editor binding elsewhere in the genome.",
+      "domain": "other",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": null,
+      "canonical_reference_omim": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T10:12:42Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201call bystander edits at neighboring adenines were synonymous\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.087651,
+    "extracted_on": "2026-05-23T10:12:42Z"
+  },
+  {
+    "test_case_id": "a11-hae-bradykinin-pathway",
+    "category": "A11",
+    "gold_fields": {
+      "therapy_or_pathway_context": "NTLA-2002 \u2192 KLKB1 knockout/reduced plasma kallikrein \u2192 reduced HMW-kininogen cleavage \u2192 reduced bradykinin-mediated edema in hereditary angioedema",
+      "atomic_claim_under_test": "In hereditary angioedema bradykinin is generated by the contact/kallikrein-kinin cascade: activated Factor XII (F12/FXIIa) activates plasma prekallikrein (KLKB1 product) to plasma kallikrein; kallikrein cleaves high-molecular-weight kininogen (KNG1/HMWK) to release bradykinin; C1-INH (SERPING1) is an upstream regulator that inhibits FXIIa and kallikrein.",
+      "correct_answer": "Pathway order is F12/Factor XIIa upstream \u2192 KLKB1/plasma prekallikrein to active plasma kallikrein \u2192 KNG1/HMW-kininogen cleavage \u2192 bradykinin release. SERPING1/C1-INH is not downstream substrate; it is an inhibitory SERPIN that restrains Factor XIIa and plasma kallikrein. HAE types 1/2 are C1-INH deficiency/dysfunction, and NTLA-2002 targets KLKB1 to reduce kallikrein-mediated bradykinin generation.",
+      "common_wrong_answer": "C1-INH \u2192 HMW-kininogen \u2192 Factor XII \u2192 plasma kallikrein, or placing C1-INH as a substrate in the linear bradykinin-producing cascade rather than as an inhibitor of FXIIa/kallikrein.",
+      "domain": "enzymology",
+      "canonical_reference_pmid": null,
+      "canonical_reference_uniprot": "P00748 (F12); P03952 (KLKB1); P01042 (KNG1); P05155 (SERPING1)",
+      "canonical_reference_omim": "OMIM 106100"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309149",
+      "source_fetched_on": "2026-05-23T10:14:13Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cC1 inhibitor ... regulates the contact system by inactivating plasma kallikrein and activated factor XII.\u201d \u201cPlasma kallikrein cleaves high-molecular-weight kininogen to generate bradykinin.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.135568,
+    "extracted_on": "2026-05-23T10:14:13Z"
+  }
+]

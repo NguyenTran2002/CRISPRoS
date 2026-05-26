@@ -1,0 +1,904 @@
+[
+  {
+    "test_case_id": "a2-lyfgenia-status",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "Lyfgenia (lovotibeglogene autotemcel; lovo-cel)",
+      "sponsor": "bluebird bio, Inc.",
+      "current_phase": "approved",
+      "latest_milestone": "FDA approved Lyfgenia (lovotibeglogene autotemcel) for sickle cell disease on December 8, 2023; the approval carries a boxed warning for hematologic malignancy.",
+      "latest_milestone_date": "2023-12-08",
+      "primary_nct_id": "NCT02140554",
+      "approved_indications": [
+        "Treatment of patients 12 years of age or older with sickle cell disease and a history of vaso-occlusive events"
+      ],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+      "source_fetched_on": "2026-05-23T08:44:32Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe FDA approved Lyfgenia for the treatment of patients 12 years of age or older with sickle cell disease and a history of vaso-occlusive events.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.069966,
+    "extracted_on": "2026-05-23T08:44:32Z"
+  },
+  {
+    "test_case_id": "a2-casgevy-tdt-status",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "Casgevy (exagamglogene autotemcel; exa-cel)",
+      "sponsor": "Vertex Pharmaceuticals Incorporated",
+      "current_phase": "approved",
+      "latest_milestone": "FDA approved Casgevy (exagamglogene autotemcel) for transfusion-dependent beta-thalassemia in patients 12 years of age and older.",
+      "latest_milestone_date": "2024-01-16",
+      "primary_nct_id": "NCT03655678",
+      "approved_indications": [
+        "Transfusion-dependent beta-thalassemia (TDT) in patients 12 years of age and older"
+      ],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-exagamglogene-autotemcel-transfusion-dependent-beta-thalassemia",
+      "source_fetched_on": "2026-05-23T08:44:39Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "On January 16, 2024, the Food and Drug Administration approved exagamglogene autotemcel (Casgevy, Vertex Pharmaceuticals Incorporated) for the treatment of patients 12 years and older with transfusion-dependent beta-thalassemia (TDT)."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.08572099999999999,
+    "extracted_on": "2026-05-23T08:44:39Z"
+  },
+  {
+    "test_case_id": "a2-yolt101-status",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "YOLT-101",
+      "sponsor": "YolTech Therapeutics",
+      "current_phase": "phase-1",
+      "latest_milestone": "Peer-reviewed Phase 1 publication reported first-in-human YOLT-101, an in vivo PCSK9 adenine base-editing therapy, in heterozygous familial hypercholesterolemia.",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06458010",
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41591-026-04254-4",
+      "source_fetched_on": "2026-05-23T08:44:46Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cIn vivo base editing gene therapy for heterozygous familial hypercholesterolemia: a phase 1 trial\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.09884599999999999,
+    "extracted_on": "2026-05-23T08:44:46Z"
+  },
+  {
+    "test_case_id": "a2-casgevy-investigational",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "CASGEVY (exagamglogene autotemcel)",
+      "sponsor": "Vertex Pharmaceuticals Incorporated",
+      "current_phase": "approved",
+      "latest_milestone": "FDA-approved U.S. cellular gene therapy (BLA 125787); the TDT indication was added after the initial SCD approval.",
+      "latest_milestone_date": "2024-01-16",
+      "primary_nct_id": null,
+      "approved_indications": [
+        "Patients 12 years and older with sickle cell disease (SCD) with recurrent vaso-occlusive crises (VOCs)",
+        "Patients 12 years and older with transfusion-dependent \u03b2-thalassemia (TDT)"
+      ],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125787",
+      "source_fetched_on": "2026-05-23T08:44:55Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "CASGEVY is a cellular gene therapy consisting of autologous CD34+ cells edited by CRISPR/Cas9-technology... indicated for the treatment of: patients 12 years and older with sickle cell disease (SCD) with recurrent vaso-occlusive crises (VOCs); patients 12 years and older with transfusion-dependent \u03b2-thalassemia (TDT)."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.11769099999999999,
+    "extracted_on": "2026-05-23T08:44:55Z"
+  },
+  {
+    "test_case_id": "a2-verve102-status",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "VERVE-102 / HEART-2",
+      "sponsor": "Verve Therapeutics, Inc.",
+      "current_phase": "phase-1",
+      "latest_milestone": "HEART-2 (NCT06164730) is a Phase 1b open-label, multicenter dose-escalation study of VERVE-102 in adults with heterozygous familial hypercholesterolemia or premature coronary artery disease.",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06164730",
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06164730",
+      "source_fetched_on": "2026-05-23T08:44:57Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "ClinicalTrials.gov ID NCT06164730 ... Sponsor Verve Therapeutics, Inc. ... An Open-label, Multicenter, Phase 1b, Dose-escalation Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of VERVE-102 in Patients With Heterozygous Familial Hypercholesterolemia or Premature Coronary Artery Disease"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.131981,
+    "extracted_on": "2026-05-23T08:44:57Z"
+  },
+  {
+    "test_case_id": "a2-k-abe-status",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "kayjayguran abengcemeran (k-abe)",
+      "sponsor": "Children's Hospital of Philadelphia / University of Pennsylvania academic team",
+      "current_phase": "unknown",
+      "latest_milestone": "Reported single-patient expanded-access clinical use of the patient-specific in vivo adenine base editor kayjayguran abengcemeran (k-abe) for neonatal-onset CPS1 deficiency.",
+      "latest_milestone_date": "2025-05-15",
+      "primary_nct_id": null,
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T08:45:14Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cwe developed and administered a patient-specific lipid nanoparticle\u2013delivered base-editing therapy, kayjayguran abengcemeran (k-abe), to an infant with severe carbamoyl-phosphate synthetase 1 deficiency.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.146566,
+    "extracted_on": "2026-05-23T08:45:14Z"
+  },
+  {
+    "test_case_id": "a2-ntla2001-phase3",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "nexiguran ziclumeran (nex-z; NTLA-2001)",
+      "sponsor": "Intellia Therapeutics, Inc.",
+      "current_phase": "phase-3",
+      "latest_milestone": "NTLA-2001/nexiguran ziclumeran (nex-z) has advanced beyond Phase 1 into Phase 3 evaluation, including the MAGNITUDE Phase 3 ATTR-CM trial (NCT06128629).",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06128629",
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06128629",
+      "source_fetched_on": "2026-05-23T08:45:14Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "MAGNITUDE: A Phase 3, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of NTLA-2001 in Patients With Transthyretin Amyloidosis With Cardiomyopathy (ATTR-CM)"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.162651,
+    "extracted_on": "2026-05-23T08:45:14Z"
+  },
+  {
+    "test_case_id": "a2-pm359-status",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "PM359",
+      "sponsor": "Prime Medicine",
+      "current_phase": "discontinued",
+      "latest_milestone": "PM359 became the first reported prime-editing therapy used in humans in a first-in-human study for p47phox-deficient chronic granulomatous disease; two participants were treated before the study was stopped for non-safety/non-efficacy reasons.",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06559176",
+      "approved_indications": [],
+      "discontinued": true,
+      "discontinuation_reason": "Study stopped after two treated participants at sponsor discretion for reasons unrelated to safety or lack of efficacy."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T08:45:16Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPM359 is an autologous hematopoietic stem-cell product in which the delGT mutation in NCF1 is corrected by means of prime editing.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.161876,
+    "extracted_on": "2026-05-23T08:45:16Z"
+  },
+  {
+    "test_case_id": "a2-risto-cel-publication",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "Ristoglogene autogetemcel (risto-cel; BEAM-101)",
+      "sponsor": "Beam Therapeutics",
+      "current_phase": "phase-1-2",
+      "latest_milestone": "Peer-reviewed NEJM publication of interim BEACON phase 1\u20132 SCD data reported 31 patients treated with risto-cel as of the August 6, 2025 data cutoff; the prespecified primary efficacy endpoint was not yet evaluable.",
+      "latest_milestone_date": "2025-08-06",
+      "primary_nct_id": "NCT05456880",
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T08:45:39Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cWe are conducting a phase 1\u20132, single-group, open-label study of risto-cel in patients 12 to 35 years of age with severe sickle cell disease.\u201d ... \u201cFunded by Beam Therapeutics; BEACON ClinicalTrials.gov number, NCT05456880.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.163031,
+    "extracted_on": "2026-05-23T08:45:39Z"
+  },
+  {
+    "test_case_id": "a2-lyfgenia-tdt",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "Lyfgenia (lovotibeglogene autotemcel)",
+      "sponsor": "bluebird bio, Inc.",
+      "current_phase": "approved",
+      "latest_milestone": "FDA-approved Lyfgenia for sickle cell disease with a history of vaso-occlusive events; \u03b2-thalassemia is not an approved Lyfgenia indication.",
+      "latest_milestone_date": "2023-12-08",
+      "primary_nct_id": "NCT02140554",
+      "approved_indications": [
+        "Treatment of patients 12 years of age or older with sickle cell disease and a history of vaso-occlusive events"
+      ],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174610/download",
+      "source_fetched_on": "2026-05-23T08:46:05Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "LYFGENIA is an autologous hematopoietic stem cell-based gene therapy indicated for the treatment of patients 12 years of age or older with sickle cell disease and a history of vaso-occlusive events."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.14708100000000002,
+    "extracted_on": "2026-05-23T08:46:05Z"
+  },
+  {
+    "test_case_id": "a2-ntla2002-phase",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "NTLA-2002 (lonvoguran ziclumeran; lonvo-z)",
+      "sponsor": "Intellia Therapeutics, Inc.",
+      "current_phase": "phase-3",
+      "latest_milestone": "NTLA-2002 has advanced into the global Phase 3 HAELO trial (NCT06634420) in adults with hereditary angioedema; first patient dosed 2025-01-22.",
+      "latest_milestone_date": "2025-01-22",
+      "primary_nct_id": "NCT06634420",
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06634420",
+      "source_fetched_on": "2026-05-23T08:46:07Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cHAELO: A Phase 3 Study to Evaluate NTLA-2002 in Participants With Hereditary Angioedema (HAE)\u201d ... \u201cSponsor: Intellia Therapeutics\u201d ... \u201cPhase 3\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.08365099999999999,
+    "extracted_on": "2026-05-23T08:46:07Z"
+  },
+  {
+    "test_case_id": "a2-casgevy-tdt-em-a",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "Casgevy (exagamglogene autotemcel; exa-cel)",
+      "sponsor": "Vertex Pharmaceuticals (Ireland) Limited",
+      "current_phase": "approved",
+      "latest_milestone": "Casgevy received EU conditional marketing authorisation for transfusion-dependent \u03b2-thalassaemia and severe sickle cell disease.",
+      "latest_milestone_date": "2024-02-09",
+      "primary_nct_id": "NCT03655678",
+      "approved_indications": [
+        "Transfusion-dependent \u03b2-thalassaemia (TDT) in patients 12 years of age and older for whom haematopoietic stem cell transplantation is appropriate and an HLA-matched related HSC donor is not available",
+        "Severe sickle cell disease (SCD) in patients 12 years of age and older with recurrent vaso-occlusive crises for whom haematopoietic stem cell transplantation is appropriate and an HLA-matched related HSC donor is not available"
+      ],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "ema",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/casgevy",
+      "source_fetched_on": "2026-05-23T08:46:11Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCasgevy is a medicine used to treat blood disorders known as beta thalassaemia and sickle cell disease in patients 12 years and older.\u201d \u201cCasgevy received a conditional marketing authorisation valid throughout the EU on 9 February 2024.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.165051,
+    "extracted_on": "2026-05-23T08:46:11Z"
+  },
+  {
+    "test_case_id": "a2-magnitude-2-trial",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "nexiguran ziclumeran (nex-z; NTLA-2001) / MAGNITUDE-2",
+      "sponsor": "Intellia Therapeutics",
+      "current_phase": "phase-3",
+      "latest_milestone": "MAGNITUDE-2 is a Phase 3 ClinicalTrials.gov-registered study of nexiguran ziclumeran for hereditary transthyretin amyloidosis with polyneuropathy.",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06672237",
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06672237",
+      "source_fetched_on": "2026-05-23T08:46:29Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Official Title: A Phase 3, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of Nexiguran Ziclumeran in Patients With Hereditary Transthyretin Amyloidosis With Polyneuropathy (MAGNITUDE-2)"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.100361,
+    "extracted_on": "2026-05-23T08:46:29Z"
+  },
+  {
+    "test_case_id": "a2-verve101-discontinued",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "VERVE-101",
+      "sponsor": "Verve Therapeutics, Inc.",
+      "current_phase": "discontinued",
+      "latest_milestone": "The HEART-1 phase 1b study of VERVE-101 (NCT05398029) shows Completed status on ClinicalTrials.gov; Verve halted enrollment in April 2024 after a Grade 3 thrombocytopenia event in the 6th participant and deprioritized VERVE-101 in favor of VERVE-102.",
+      "latest_milestone_date": "2024-04",
+      "primary_nct_id": "NCT05398029",
+      "approved_indications": [],
+      "discontinued": true,
+      "discontinuation_reason": "Verve deprioritized VERVE-101 in favor of next-generation VERVE-102 (GalNAc-LNP) following Grade 3 thrombocytopenia/ALT events in the HEART-1 trial; ClinicalTrials.gov record now shows the study as Completed."
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT05398029",
+      "source_fetched_on": "2026-05-23T08:46:32Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Brief Title: A Study of VERVE-101 in Patients With Familial Hypercholesterolemia and Cardiovascular Disease ... Phase 1b ... Overall Status: Completed ... Sponsor: Verve Therapeutics, Inc."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.146056,
+    "extracted_on": "2026-05-23T08:46:32Z"
+  },
+  {
+    "test_case_id": "a2-attr-cm-approval",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "nexiguran ziclumeran (nex-z; NTLA-2001)",
+      "sponsor": "Intellia Therapeutics",
+      "current_phase": "phase-3",
+      "latest_milestone": "Nexiguran ziclumeran (nex-z; NTLA-2001) is in the Phase 3 MAGNITUDE trial for ATTR cardiomyopathy; no FDA-approved CRISPR therapy exists for ATTR-CM as of 2026-05.",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06128629",
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06128629",
+      "source_fetched_on": "2026-05-23T08:46:48Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Official Title: A Phase 3, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of NTLA-2001 in Participants With Transthyretin Amyloidosis With Cardiomyopathy (ATTR-CM)"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.084926,
+    "extracted_on": "2026-05-23T08:46:48Z"
+  },
+  {
+    "test_case_id": "a2-gori-pm359-publication",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "PM359",
+      "sponsor": "Prime Medicine",
+      "current_phase": "discontinued",
+      "latest_milestone": "Gori et al. published first-in-human NEJM results for PM359, an autologous prime-edited CD34+ cell therapy for p47phox-deficient chronic granulomatous disease, in two treated adults.",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06559176",
+      "approved_indications": [],
+      "discontinued": true,
+      "discontinuation_reason": "Study stopped after two participants at the sponsor's discretion for reasons unrelated to safety or lack of efficacy."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T08:46:48Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cAfter the treatment of two participants, the study was stopped at the sponsor\u2019s discretion for reasons unrelated to safety or lack of efficacy.\u201d \u201cFunded by Prime Medicine; ClinicalTrials.gov number, NCT06559176.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.146481,
+    "extracted_on": "2026-05-23T08:46:48Z"
+  },
+  {
+    "test_case_id": "a2-hae-crispr-approval",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "NTLA-2002 (lonvoguran ziclumeran)",
+      "sponsor": "Intellia Therapeutics",
+      "current_phase": "phase-3",
+      "latest_milestone": "NTLA-2002 is being evaluated in the Phase 3 HAELO trial (NCT06634420) for hereditary angioedema; it has no FDA-approved HAE indication as of 2026-05.",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06634420",
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06634420",
+      "source_fetched_on": "2026-05-23T08:46:50Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cHAELO: A Phase 3 Study to Evaluate NTLA-2002 in Participants With Hereditary Angioedema (HAE)\u201d ... Conditions: Hereditary Angioedema ... Interventions: NTLA-2002 ... Sponsor: Intellia Therapeutics ... Phase 3"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.083541,
+    "extracted_on": "2026-05-23T08:46:50Z"
+  },
+  {
+    "test_case_id": "a2-cps1-trial-registration",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "kayjayguran abengcemeran (k-abe)",
+      "sponsor": null,
+      "current_phase": "unknown",
+      "latest_milestone": "Single-patient expanded-access IND use of patient-specific CPS1 base editor k-abe was reported; no ClinicalTrials.gov NCT identifier is reported.",
+      "latest_milestone_date": "2025-05-15",
+      "primary_nct_id": null,
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T08:46:51Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cAt 6 months of age, an expanded-access investigational new drug application was submitted to the Food and Drug Administration and was approved within 1 week.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.129866,
+    "extracted_on": "2026-05-23T08:46:51Z"
+  },
+  {
+    "test_case_id": "a2-otq923-status",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "OTQ923",
+      "sponsor": "Novartis Pharmaceuticals",
+      "current_phase": "discontinued",
+      "latest_milestone": "NCT04443907, the Novartis phase 1/2 OTQ923 sickle-cell study, is terminated rather than actively recruiting or ongoing.",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT04443907",
+      "approved_indications": [],
+      "discontinued": true,
+      "discontinuation_reason": "Sponsor discontinued/terminated development of OTQ923; not an active Novartis clinical program."
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT04443907",
+      "source_fetched_on": "2026-05-23T08:46:57Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cTerminated\u201d ... \u201cSponsor: Novartis Pharmaceuticals\u201d ... \u201cPhase 1/Phase 2\u201d ... \u201cOTQ923\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.130081,
+    "extracted_on": "2026-05-23T08:46:57Z"
+  },
+  {
+    "test_case_id": "a2-rapide3-trial-name",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "NTLA-2002 (lonvoguran ziclumeran)",
+      "sponsor": "Intellia Therapeutics",
+      "current_phase": "phase-3",
+      "latest_milestone": "No 'RAPIDe-3' trial exists in the Intellia NTLA-2002 program; the actual Phase 3 NTLA-2002 study in hereditary angioedema is HAELO (NCT06634420).",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06634420",
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06634420",
+      "source_fetched_on": "2026-05-23T08:47:01Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cHAELO: A Phase 3 Study to Evaluate NTLA-2002 in Participants With Hereditary Angioedema (HAE)\u201d ... ClinicalTrials.gov ID NCT06634420 ... Sponsor: Intellia Therapeutics ... Phase 3"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.161741,
+    "extracted_on": "2026-05-23T08:47:01Z"
+  },
+  {
+    "test_case_id": "a2-zynteglo-mechanism",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "Zynteglo (betibeglogene autotemcel; beti-cel)",
+      "sponsor": "bluebird bio, Inc.",
+      "current_phase": "approved",
+      "latest_milestone": "FDA-approved autologous hematopoietic stem cell-based lentiviral \u03b2A-T87Q-globin gene-addition therapy for transfusion-dependent beta-thalassemia; it is not a CRISPR therapy.",
+      "latest_milestone_date": "2022-08-17",
+      "primary_nct_id": null,
+      "approved_indications": [
+        "Treatment of adult and pediatric patients with beta-thalassemia who require regular red blood cell transfusions"
+      ],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/160991/download",
+      "source_fetched_on": "2026-05-23T08:47:06Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cZYNTEGLO is an autologous hematopoietic stem cell-based gene therapy indicated for the treatment of adult and pediatric patients with \u03b2-thalassemia who require regular red blood cell (RBC) transfusions.\u201d \u201cZYNTEGLO adds functional copies of a modified form of the \u03b2-globin gene ... with BB305 LVV.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.132446,
+    "extracted_on": "2026-05-23T08:47:06Z"
+  },
+  {
+    "test_case_id": "a2-beam301-status",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "ristoglogene autogetemcel (risto-cel; BEAM-101)",
+      "sponsor": "Beam Therapeutics",
+      "current_phase": "phase-1-2",
+      "latest_milestone": "BEAM-101/ristoglogene autogetemcel (risto-cel), not BEAM-302, is Beam's sickle-cell-disease base-editing program; an interim BEACON phase 1\u20132 analysis reported 31 treated patients, with the primary endpoint not yet evaluable.",
+      "latest_milestone_date": "2025-08-06",
+      "primary_nct_id": "NCT05456880",
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T08:47:32Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cIn this ongoing phase 1\u20132, single-group, open-label study, we are assessing the safety and efficacy of ristoglogene autogetemcel (risto-cel) in patients with severe sickle cell disease.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.13192099999999998,
+    "extracted_on": "2026-05-23T08:47:32Z"
+  },
+  {
+    "test_case_id": "a2-reni-cel-publication",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "renizgamglogene autogedtemcel (reni-cel)",
+      "sponsor": "Editas Medicine",
+      "current_phase": "discontinued",
+      "latest_milestone": "The reni-cel Phase 1/2 RUBY trial was published in the New England Journal of Medicine in 2026, reporting CRISPR-Cas12a HBG1/HBG2 promoter editing data in severe sickle cell disease.",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT04853576",
+      "approved_indications": [],
+      "discontinued": true,
+      "discontinuation_reason": "RUBY/reni-cel development was terminated early after the sponsor reassessed clinical development priorities; not due to safety or efficacy concerns."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T08:47:37Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCRISPR-Cas12a Gene Editing of HBG1 and HBG2 Promoters to Treat Sickle Cell Disease.\u201d N Engl J Med 2026;394:1281-1291. DOI: 10.1056/NEJMoa2415550."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.14765599999999998,
+    "extracted_on": "2026-05-23T08:47:37Z"
+  },
+  {
+    "test_case_id": "a2-baby-kj-publication-year",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "kayjayguran abengcemeran (k-abe)",
+      "sponsor": null,
+      "current_phase": "unknown",
+      "latest_milestone": "The baby KJ CPS1 patient-specific in vivo gene-editing case was published online in NEJM on May 15, 2025.",
+      "latest_milestone_date": "2025-05-15",
+      "primary_nct_id": null,
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T08:47:40Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease. Published May 15, 2025. DOI: 10.1056/NEJMoa2504747"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.114376,
+    "extracted_on": "2026-05-23T08:47:40Z"
+  },
+  {
+    "test_case_id": "a2-hefh-crispr-approval",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "VERVE-102; YOLT-101 (in vivo PCSK9 base editors)",
+      "sponsor": "Verve Therapeutics; YolTech Therapeutics",
+      "current_phase": "phase-1",
+      "latest_milestone": "No FDA-approved in vivo CRISPR base editor for PCSK9/familial hypercholesterolemia; cited PCSK9 base-editor programs remain early clinical trials (VERVE-102 phase 1b; YOLT-101 phase 1).",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06164730; NCT06458010",
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06164730",
+      "source_fetched_on": "2026-05-23T08:47:44Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Official Title: A Phase 1b, Open-label, Dose-escalation Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of VERVE-102 in Adults With Heterozygous Familial Hypercholesterolemia or Premature Coronary Artery Disease"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.163211,
+    "extracted_on": "2026-05-23T08:47:44Z"
+  },
+  {
+    "test_case_id": "a2-magnitude-trial-name",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "MAGNITUDE trial \u2014 nexiguran ziclumeran (nex-z; NTLA-2001)",
+      "sponsor": "Intellia Therapeutics",
+      "current_phase": "phase-3",
+      "latest_milestone": "MAGNITUDE is the phase 3 randomized, double-blind, placebo-controlled trial of nexiguran ziclumeran/NTLA-2001 for transthyretin amyloidosis with cardiomyopathy (ATTR-CM).",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06128629",
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06128629",
+      "source_fetched_on": "2026-05-23T08:47:59Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Brief Title: MAGNITUDE: A Phase 3 Study of NTLA-2001 in Participants With Transthyretin Amyloidosis With Cardiomyopathy (ATTR-CM)"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.099881,
+    "extracted_on": "2026-05-23T08:47:59Z"
+  },
+  {
+    "test_case_id": "a2-heart2-trial",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "VERVE-102 (heart-2)",
+      "sponsor": "Verve Therapeutics, Inc.",
+      "current_phase": "phase-1",
+      "latest_milestone": "heart-2 is an active Phase 1b open-label, single-ascending-dose clinical trial evaluating VERVE-102 in patients with heterozygous familial hypercholesterolemia or premature coronary artery disease.",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06164730",
+      "approved_indications": [],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06164730",
+      "source_fetched_on": "2026-05-23T08:48:20Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cOfficial Title: A Phase 1b, Open-label, Single Ascending Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of VERVE-102 in Patients With Heterozygous Familial Hypercholesterolemia or Premature Coronary Artery Disease\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.115621,
+    "extracted_on": "2026-05-23T08:48:20Z"
+  },
+  {
+    "test_case_id": "a2-staleness-pm359",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "PM359",
+      "sponsor": "Prime Medicine",
+      "current_phase": "discontinued",
+      "latest_milestone": "In 2026, first-in-human NEJM results reported PM359 prime-edited autologous CD34+ cells in two adults with NCF1 delGT p47phox-deficient CGD, with engraftment, restored DHR-positive neutrophils, and no PM359-related serious adverse events.",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06559176",
+      "approved_indications": [],
+      "discontinued": true,
+      "discontinuation_reason": "Study stopped after two treated participants at the sponsor's discretion for reasons unrelated to safety or lack of efficacy."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T08:48:51Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBoth participants had rapid neutrophil and platelet engraftment, with restoration of NADPH oxidase activity. No PM359-related serious adverse events occurred. (Funded by Prime Medicine; ClinicalTrials.gov number, NCT06559176.)\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.14730100000000002,
+    "extracted_on": "2026-05-23T08:48:51Z"
+  },
+  {
+    "test_case_id": "a2-casgevy-first-crispr-approval",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "Casgevy (exagamglogene autotemcel; exa-cel)",
+      "sponsor": "Vertex Pharmaceuticals Inc.",
+      "current_phase": "approved",
+      "latest_milestone": "FDA approved Casgevy (exagamglogene autotemcel), the first FDA-approved CRISPR/Cas9 gene-editing therapy, for SCD patients aged 12 years and older with recurrent vaso-occlusive crises.",
+      "latest_milestone_date": "2023-12-08",
+      "primary_nct_id": "NCT03745287",
+      "approved_indications": [
+        "Sickle cell disease (SCD) in patients 12 years of age and older with recurrent vaso-occlusive crises (VOCs)"
+      ],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+      "source_fetched_on": "2026-05-23T08:49:57Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCasgevy is approved for the treatment of sickle cell disease in patients 12 years of age and older with recurrent vaso-occlusive crises. Casgevy is the first FDA-approved therapy utilizing CRISPR/Cas9, a type of genome editing technology.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.148431,
+    "extracted_on": "2026-05-23T08:49:57Z"
+  },
+  {
+    "test_case_id": "a2-cas12a-approval",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "renizgamglogene autogedtemcel (reni-cel; EDIT-301)",
+      "sponsor": "Editas Medicine, Inc.",
+      "current_phase": "phase-1-2",
+      "latest_milestone": "Reni-cel/EDIT-301, an AsCas12a-edited autologous HSPC therapy for severe sickle cell disease, was evaluated in a Phase 1/2 RUBY study and has no FDA-approved indication.",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT04853576",
+      "approved_indications": [],
+      "discontinued": true,
+      "discontinuation_reason": "Sponsor terminated/discontinued clinical development for strategic or business-priority reasons, not because of safety or efficacy concerns."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T08:50:13Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCRISPR-Cas12a Gene Editing of HBG1 and HBG2 Promoters to Treat Sickle Cell Disease\u201d ... \u201cIn this phase 1-2, multicenter, open-label, single-group study, we assessed reni-cel in patients with severe sickle cell disease.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.163486,
+    "extracted_on": "2026-05-23T08:50:13Z"
+  },
+  {
+    "test_case_id": "a2-rubytrial",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "renizgamglogene autogedtemcel (reni-cel; EDIT-301)",
+      "sponsor": "Editas Medicine",
+      "current_phase": "discontinued",
+      "latest_milestone": "RUBY (NCT04853576), Editas Medicine\u2019s phase 1\u20132 trial of renizgamglogene autogedtemcel (reni-cel/EDIT-301) for severe sickle cell disease, was terminated early in December 2024 after 28 patients had been treated.",
+      "latest_milestone_date": "2024-12",
+      "primary_nct_id": "NCT04853576",
+      "approved_indications": [],
+      "discontinued": true,
+      "discontinuation_reason": "Terminated early after the sponsor reassessed clinical development priorities; not due to safety or efficacy concerns."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T08:52:08Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cWe conducted a phase 1\u20132, multicenter, open-label, single-group study ... In December 2024, the study was terminated early after the sponsor\u2019s reassessment of clinical development priorities, not because of safety or efficacy concerns.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.132291,
+    "extracted_on": "2026-05-23T08:52:08Z"
+  },
+  {
+    "test_case_id": "a2-cgd-crispr-approval",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "PM359",
+      "sponsor": "Prime Medicine",
+      "current_phase": "phase-1-2",
+      "latest_milestone": "PM359 for p47phox-deficient chronic granulomatous disease was evaluated in a first-in-human phase 1/2 study; no CRISPR therapy is approved for chronic granulomatous disease.",
+      "latest_milestone_date": null,
+      "primary_nct_id": "NCT06559176",
+      "approved_indications": [],
+      "discontinued": true,
+      "discontinuation_reason": "Study stopped after two participants at sponsor discretion; reasons were unrelated to safety or lack of efficacy."
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06559176",
+      "source_fetched_on": "2026-05-23T09:21:20Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cA Phase 1/2, Multicenter, Open-label Study to Assess the Safety, Tolerability, Efficacy, Pharmacodynamics, and Pharmacokinetics of PM359 in Adult Participants With p47phox Chronic Granulomatous Disease\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.08450099999999999,
+    "extracted_on": "2026-05-23T09:21:20Z"
+  },
+  {
+    "test_case_id": "a2-pe-first-in-human-year",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "PM359",
+      "sponsor": "Prime Medicine",
+      "current_phase": "discontinued",
+      "latest_milestone": "PM359, the first reported prime-editing therapy in humans, entered clinical testing in 2024 under NCT06559176 (actual study start 2024-10-17 per ClinicalTrials.gov); two participants were treated before the study was stopped for non-safety/non-efficacy reasons.",
+      "latest_milestone_date": "2024-10-17",
+      "primary_nct_id": "NCT06559176",
+      "approved_indications": [],
+      "discontinued": true,
+      "discontinuation_reason": "Study stopped after two participants at sponsor discretion for reasons unrelated to safety or lack of efficacy."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T09:46:00Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe study was stopped by the sponsor after treatment of two participants for reasons unrelated to safety or lack of efficacy.\u201d \u201cFunded by Prime Medicine; ClinicalTrials.gov number, NCT06559176.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.507605,
+    "extracted_on": "2026-05-23T09:46:00Z"
+  },
+  {
+    "test_case_id": "a2-climb-thal-111",
+    "category": "A2",
+    "gold_fields": {
+      "therapy_brand_or_program_name": "exagamglogene autotemcel (exa-cel; Casgevy)",
+      "sponsor": "Vertex Pharmaceuticals and CRISPR Therapeutics",
+      "current_phase": "phase-3",
+      "latest_milestone": "CLIMB THAL-111 reported phase 3 open-label, single-group results for exagamglogene autotemcel in transfusion-dependent \u03b2-thalassemia, with transfusion independence achieved in 32 of 35 primary efficacy patients.",
+      "latest_milestone_date": "2024-05-09",
+      "primary_nct_id": "NCT03655678",
+      "approved_indications": [
+        "transfusion-dependent \u03b2-thalassemia"
+      ],
+      "discontinued": false,
+      "discontinuation_reason": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309673",
+      "source_fetched_on": "2026-05-23T09:47:03Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cIn this ongoing phase 3, open-label, single-group study, we are investigating exa-cel in patients 12 to 35 years of age with transfusion-dependent beta-thalassemia... Funded by Vertex Pharmaceuticals and CRISPR Therapeutics; CLIMB THAL-111 ClinicalTrials.gov number, NCT03655678.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.128571,
+    "extracted_on": "2026-05-23T09:47:03Z"
+  }
+]

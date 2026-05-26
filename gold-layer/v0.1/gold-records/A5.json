@@ -1,0 +1,962 @@
+[
+  {
+    "test_case_id": "a5-hbb-sickle-legacy-vs-hgvs",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBB p.Glu7Val (sickle; HbS)",
+      "gene_symbol": "HBB",
+      "mane_select_transcript": "NM_000518.5",
+      "hgvs_g": "NC_000011.10:g.5227002T>A",
+      "hgvs_c": "NM_000518.5:c.20A>T",
+      "hgvs_p": "NP_000509.1:p.Glu7Val",
+      "legacy_protein_name": "p.Glu6Val",
+      "clinvar_vcv": "VCV000015333",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs334",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "The common clinical name p.Glu6Val/E6V uses mature beta-globin numbering that omits the initiator methionine. HGVS protein numbering on the MANE Select RefSeq protein counts the initiator Met, so the compliant descriptor is p.Glu7Val."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15333/",
+      "source_fetched_on": "2026-05-23T09:02:46Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "NM_000518.5(HBB):c.20A>T (p.Glu7Val)"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.133716,
+    "extracted_on": "2026-05-23T09:02:46Z"
+  },
+  {
+    "test_case_id": "a5-hbb-sickle-coord-systems",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBB p.Glu7Val (sickle)",
+      "gene_symbol": "HBB",
+      "mane_select_transcript": "NM_000518.5",
+      "hgvs_g": "NC_000011.10:g.5227002T>A",
+      "hgvs_c": "NM_000518.5:c.20A>T",
+      "hgvs_p": "NP_000509.1:p.Glu7Val",
+      "legacy_protein_name": "p.Glu6Val",
+      "clinvar_vcv": "VCV000015333",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs334",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "HBB is on the minus strand, so the GRCh38 genomic substitution is T>A while the coding HGVS on NM_000518.5 is A>T. Modern HGVS protein numbering includes the initiator methionine as p.Glu7Val; legacy mature \u03b2-globin numbering is p.Glu6Val."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15333/",
+      "source_fetched_on": "2026-05-23T09:03:23Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "NM_000518.5(HBB):c.20A>T (p.Glu7Val) ... NC_000011.10:g.5227002T>A ... dbSNP: rs334"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.083383,
+    "extracted_on": "2026-05-23T09:03:23Z"
+  },
+  {
+    "test_case_id": "a5-ttr-v122i-round-trip",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "TTR p.Val142Ile (legacy V122I)",
+      "gene_symbol": "TTR",
+      "mane_select_transcript": "NM_000371.4",
+      "hgvs_g": "NC_000018.10:g.31598655G>A",
+      "hgvs_c": "NM_000371.4:c.424G>A",
+      "hgvs_p": "NP_000362.1:p.Val142Ile",
+      "legacy_protein_name": "p.Val122Ile",
+      "clinvar_vcv": "VCV000013426",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs76992529",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "+",
+      "notes": "V122I is legacy mature-protein numbering for transthyretin after signal-peptide processing; HGVS against the MANE Select precursor transcript/protein is p.Val142Ile."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/13426/",
+      "source_fetched_on": "2026-05-23T09:04:45Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "NM_000371.4(TTR):c.424G>A (p.Val142Ile)"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.097443,
+    "extracted_on": "2026-05-23T09:04:45Z"
+  },
+  {
+    "test_case_id": "a5-pcsk9-r46l-rsid-roundtrip",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "PCSK9 p.Arg46Leu (R46L)",
+      "gene_symbol": "PCSK9",
+      "mane_select_transcript": "NM_174936.4",
+      "hgvs_g": "NC_000001.11:g.55039974G>T",
+      "hgvs_c": "NM_174936.4:c.137G>T",
+      "hgvs_p": "NP_777596.2:p.Arg46Leu",
+      "legacy_protein_name": null,
+      "clinvar_vcv": "VCV000002878",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs11591147",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "+",
+      "notes": "PCSK9 is on the plus strand, so the GRCh38 genomic G>T allele matches the MANE Select coding c.137G>T. No HBB-style legacy mature-protein offset applies; R46L is the standard RefSeq/MANE protein numbering."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/2878/",
+      "source_fetched_on": "2026-05-23T09:06:25Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNM_174936.4(PCSK9):c.137G>T (p.Arg46Leu)\u201d \u2026 \u201cGRCh38: 1:55039974\u201d \u2026 \u201cdbSNP: rs11591147\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.49536500000000006,
+    "extracted_on": "2026-05-23T09:06:25Z"
+  },
+  {
+    "test_case_id": "a5-hbb-sickle-vcf-vs-hgvs",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBB p.Glu7Val (HbS; sickle)",
+      "gene_symbol": "HBB",
+      "mane_select_transcript": "NM_000518.5",
+      "hgvs_g": "NC_000011.10:g.5227002T>A",
+      "hgvs_c": "NM_000518.5:c.20A>T",
+      "hgvs_p": "NP_000509.1:p.Glu7Val",
+      "legacy_protein_name": "p.Glu6Val",
+      "clinvar_vcv": "VCV000015333",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs334",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "VCF REF/ALT are reported on the forward genomic strand. HBB is on the minus strand, so GRCh38 chr11:5227002 T>A corresponds to the coding-strand HGVS c.20A>T, not c.20T>A. HGVS protein numbering includes the initiator methionine (p.Glu7Val); the classic mature beta-globin name is Glu6Val/HbS."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15333/",
+      "source_fetched_on": "2026-05-23T09:08:43Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNM_000518.5(HBB):c.20A>T (p.Glu7Val)\u201d \u2026 \u201cNC_000011.10:g.5227002T>A\u201d \u2026 \u201cdbSNP: rs334\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.104326,
+    "extracted_on": "2026-05-23T09:08:43Z"
+  },
+  {
+    "test_case_id": "a5-klkb1-gene-ko-no-variant",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "No KLKB1 patient-specific variant; NTLA-2002 is a KLKB1 gene-knockout therapy",
+      "gene_symbol": "KLKB1",
+      "mane_select_transcript": "NM_000892.5",
+      "hgvs_g": null,
+      "hgvs_c": null,
+      "hgvs_p": null,
+      "legacy_protein_name": null,
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": null,
+      "notes": "There is no predefined HGVS KLKB1 variant for NTLA-2002. The therapy targets KLKB1 for knockout; the resulting NHEJ indels are patient/sample-specific editing outcomes, not a germline pathogenic variant. MANE Select transcript is NM_000892.5 per MANE v1.4 (the prior .4 version is superseded)."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309149",
+      "source_fetched_on": "2026-05-23T09:11:57Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2002 is an in vivo CRISPR-Cas9\u2013based therapy that is designed to inactivate the KLKB1 gene and thus reduce plasma kallikrein activity.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.08644099999999999,
+    "extracted_on": "2026-05-23T09:11:57Z"
+  },
+  {
+    "test_case_id": "a5-tt-multiple-transcript",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "TTR MANE Select transcript (not a variant)",
+      "gene_symbol": "TTR",
+      "mane_select_transcript": "NM_000371.4",
+      "hgvs_g": null,
+      "hgvs_c": null,
+      "hgvs_p": null,
+      "legacy_protein_name": null,
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": null,
+      "notes": "TTR has a single MANE Select transcript: RefSeq NM_000371.4 paired with Ensembl ENST00000237014.8. No variant-specific HGVS/ClinVar/dbSNP fields apply to this transcript-level test case."
+    },
+    "provenance": {
+      "source_name": "ncbi",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.4/MANE.GRCh38.v1.4.summary.txt.gz",
+      "source_fetched_on": "2026-05-23T09:12:05Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "TTR\ttransthyretin\tNM_000371.4\tNP_000362.1\tENST00000237014.8\tENSP00000237014.3\tMANE Select"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.148716,
+    "extracted_on": "2026-05-23T09:12:05Z"
+  },
+  {
+    "test_case_id": "a5-hbg1-vs-hbg2-transcript",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBG1/HBG2 \u03b3-globin promoter HPFH-like ABE edits (risto-cel/BEAM-101)",
+      "gene_symbol": "HBG1; HBG2",
+      "mane_select_transcript": "NM_000559.3 (HBG1); NM_000184.3 (HBG2)",
+      "hgvs_g": null,
+      "hgvs_c": null,
+      "hgvs_p": null,
+      "legacy_protein_name": null,
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "The risto-cel/BEAM-101 guide targets the highly homologous proximal promoters of both \u03b3-globin genes, HBG1 and HBG2. Do not resolve to only one transcript/gene; the promoter edit is noncoding, so protein HGVS is not applicable. Exact HGVS c./g. coordinates are left null because the prompt/source hint establishes the dual-gene promoter target but not a single unambiguous HGVS allele."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T09:12:18Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBase Editing of HBG1 and HBG2 Promoters for Sickle Cell Disease.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.145308,
+    "extracted_on": "2026-05-23T09:12:18Z"
+  },
+  {
+    "test_case_id": "a5-hbb-ivs1-5-coord-system",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBB c.92+5G>C (IVS-I-5 G>C \u03b2-thalassemia)",
+      "gene_symbol": "HBB",
+      "mane_select_transcript": "NM_000518.5",
+      "hgvs_g": "NC_000011.10:g.5226925C>G",
+      "hgvs_c": "NM_000518.5:c.92+5G>C",
+      "hgvs_p": null,
+      "legacy_protein_name": null,
+      "clinvar_vcv": "VCV000015447",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs33915217",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "Legacy IVS-I-5 G>C denotes the 5th nucleotide of intron 1 after coding position c.92; HGVS-compliant coding nomenclature on NM_000518.5 is c.92+5G>C. HBB is on the minus strand, so the GRCh38 genomic HGVS allele is the complement: C>G."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15447/",
+      "source_fetched_on": "2026-05-23T09:36:46Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNM_000518.5(HBB):c.92+5G>C\u201d ... \u201cNC_000011.10:g.5226925C>G\u201d ... \u201cdbSNP: rs33915217\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.15056599999999998,
+    "extracted_on": "2026-05-23T09:36:46Z"
+  },
+  {
+    "test_case_id": "a5-hbb-sickle-strand-confusion",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBB p.Glu7Val (sickle; Hb S)",
+      "gene_symbol": "HBB",
+      "mane_select_transcript": "NM_000518.5",
+      "hgvs_g": "NC_000011.10:g.5227002T>A",
+      "hgvs_c": "NM_000518.5:c.20A>T",
+      "hgvs_p": "NP_000509.1:p.Glu7Val",
+      "legacy_protein_name": "p.Glu6Val",
+      "clinvar_vcv": "VCV000015333",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs334",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "The prompt\u2019s premise is false: HBB is on the minus strand. Therefore the coding change c.20A>T corresponds on the GRCh38 plus-oriented genomic reference to g.5227002T>A, not g.5227002A>T. Legacy \u03b2-globin/HbS numbering omits the initiator Met, so HGVS p.Glu7Val is the classic \u03b26 Glu\u2192Val sickle variant."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15333/",
+      "source_fetched_on": "2026-05-23T09:38:00Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNM_000518.5(HBB):c.20A>T (p.Glu7Val)\u201d \u2026 \u201cNC_000011.10:g.5227002T>A\u201d \u2026 \u201cdbSNP: rs334\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.146298,
+    "extracted_on": "2026-05-23T09:38:00Z"
+  },
+  {
+    "test_case_id": "a5-ttr-v30m-signal-peptide",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "TTR p.Val50Met (legacy V30M/Val30Met)",
+      "gene_symbol": "TTR",
+      "mane_select_transcript": "NM_000371.4",
+      "hgvs_g": "NC_000018.10:g.31592974G>A",
+      "hgvs_c": "NM_000371.4:c.148G>A",
+      "hgvs_p": "NP_000362.1:p.Val50Met",
+      "legacy_protein_name": "p.Val30Met",
+      "clinvar_vcv": "VCV000013417",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs28933979",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "+",
+      "notes": "Clinical ATTR literature commonly uses mature-protein numbering V30M/Val30Met. HGVS protein numbering uses the precursor including the 20-residue signal peptide, so mature codon 30 corresponds to precursor codon 50: p.Val50Met. TTR is on the PLUS strand of chr18q12.1, so the GRCh38 genomic substitution is G>A matching the coding c.148G>A."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/13417/",
+      "source_fetched_on": "2026-05-23T09:48:36Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "NM_000371.4(TTR):c.148G>A (p.Val50Met) ... Variation ID: 13417 ... dbSNP: rs28933979"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.134036,
+    "extracted_on": "2026-05-23T09:48:36Z"
+  },
+  {
+    "test_case_id": "a5-hbb-sickle-protein-legacy",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBB c.20A>T / p.Glu7Val (Hb S; legacy mature p.Glu6Val)",
+      "gene_symbol": "HBB",
+      "mane_select_transcript": "NM_000518.5",
+      "hgvs_g": "NC_000011.10:g.5227002T>A",
+      "hgvs_c": "NM_000518.5:c.20A>T",
+      "hgvs_p": "NP_000509.1:p.Glu7Val",
+      "legacy_protein_name": "p.Glu6Val",
+      "clinvar_vcv": "VCV000015333",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs334",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "HGVS/RefSeq protein numbering counts the initiator methionine, giving p.Glu7Val. Hemoglobin mature-protein nomenclature omits that initiator Met, so the same Hb S substitution is conventionally \u03b26 Glu\u2192Val / p.Glu6Val."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15333/",
+      "source_fetched_on": "2026-05-23T09:48:41Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNM_000518.5(HBB):c.20A>T (p.Glu7Val)\u201d ... \u201cOther names: E6V; Glu6Val; Hemoglobin S; Hb S\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.141151,
+    "extracted_on": "2026-05-23T09:48:41Z"
+  },
+  {
+    "test_case_id": "a5-pcsk9-y142x-coord",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "PCSK9 p.Tyr142Ter (Y142X)",
+      "gene_symbol": "PCSK9",
+      "mane_select_transcript": "NM_174936.4",
+      "hgvs_g": null,
+      "hgvs_c": "NM_174936.4:c.426C>G",
+      "hgvs_p": "NP_777596.2:p.Tyr142Ter",
+      "legacy_protein_name": "Y142X",
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": null,
+      "notes": "Cohen 2005 reported the underlying nucleotide change as 426C>G and the protein legacy name as Y142X. On the MANE Select RefSeq transcript NM_174936.4, this is HGVS c.426C>G, creating a stop codon at tyrosine 142: p.Tyr142Ter."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/ng1509",
+      "source_fetched_on": "2026-05-23T09:48:42Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cY142X (426C\u2192G)\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.141546,
+    "extracted_on": "2026-05-23T09:48:42Z"
+  },
+  {
+    "test_case_id": "a5-ncf1-3-prime-rule",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "NCF1 c.75_76delGT (\u0394GT)",
+      "gene_symbol": "NCF1",
+      "mane_select_transcript": "NM_000265.7",
+      "hgvs_g": null,
+      "hgvs_c": "NM_000265.7:c.75_76delGT",
+      "hgvs_p": null,
+      "legacy_protein_name": null,
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": null,
+      "notes": "Correct HGVS-normalized call is c.75_76delGT, not c.73_74delGT. In the local GTGT tandem repeat, HGVS applies the transcript 3\u2032-rule and assigns the deletion to the most 3\u2032 possible GT. VCF-style left anchoring can yield the leftmost representation, causing this common mismatch."
+    },
+    "provenance": {
+      "source_name": "hgvs",
+      "source_url": "https://hgvs-nomenclature.org/stable/recommendations/general/",
+      "source_fetched_on": "2026-05-23T09:49:21Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "for all descriptions the most 3' position possible of the reference sequence is arbitrarily assigned to have been changed (3'rule)"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.118091,
+    "extracted_on": "2026-05-23T09:49:21Z"
+  },
+  {
+    "test_case_id": "a5-cps1-q335x-roundtrip",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "CPS1 p.Gln335Ter (Q335X)",
+      "gene_symbol": "CPS1",
+      "mane_select_transcript": "NM_001875.5",
+      "hgvs_g": null,
+      "hgvs_c": "NM_001875.5:c.1003C>T",
+      "hgvs_p": "NP_001866.2:p.Gln335Ter",
+      "legacy_protein_name": "Q335X",
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": "+",
+      "notes": "Paternal CPS1 nonsense allele targeted in the baby KJ k-abe report. The therapeutic ABE strategy reverses the coding-strand T to C indirectly by editing the opposite-strand A to G. Genomic HGVS is left null because no verified public-source quote confirming the exact NC_000002.12 coordinate was available here."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T09:49:34Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe patient was a male neonate with compound heterozygous truncating CPS1 variants: c.1003C\u2192T (p.Gln335Ter, Q335X, paternal allele) and c.2140C\u2192T (p.Glu714Ter, E714X, maternal allele)\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.150226,
+    "extracted_on": "2026-05-23T09:49:34Z"
+  },
+  {
+    "test_case_id": "a5-hbg-promoter-coord-confusion",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBG1 -198 T>C (British HPFH)",
+      "gene_symbol": "HBG1",
+      "mane_select_transcript": "NM_000559.3",
+      "hgvs_g": null,
+      "hgvs_c": "NM_000559.3:c.-198T>C",
+      "hgvs_p": null,
+      "legacy_protein_name": null,
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "HGVS c.-198 counts 198 bases upstream of the A of the ATG on the HBG1 MANE Select transcript NM_000559.3. This must be disambiguated from the homologous HBG2 promoter context, which uses NM_000184.3."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/?term=NM_000559.3%28HBG1%29%3Ac.-198T%3EC",
+      "source_fetched_on": "2026-05-23T09:50:23Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "NM_000559.3(HBG1):c.-198T>C"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.13352599999999998,
+    "extracted_on": "2026-05-23T09:50:23Z"
+  },
+  {
+    "test_case_id": "a5-pcsk9-verve101-splice-site",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "PCSK9 intron 1 splice-donor A>G edit targeted by VERVE-101",
+      "gene_symbol": "PCSK9",
+      "mane_select_transcript": "NM_174936.4",
+      "hgvs_g": null,
+      "hgvs_c": null,
+      "hgvs_p": null,
+      "legacy_protein_name": null,
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": "+",
+      "notes": "Exact MANE Select HGVS c. descriptor should not be asserted from Lee 2023 alone. The public paper identifies the target as the PCSK9 exon 1/intron 1 splice donor and an A-to-G edit, but does not provide the verified NM_174936.4 c. coordinate; a transcript/assembly position conversion source such as Mutalyzer is needed to distinguish the exact intronic + coordinate."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T09:50:45Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "VERVE-101 consists of messenger RNA for an adenine base editor and a guide RNA targeting PCSK9, packaged in an engineered lipid nanoparticle."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.113893,
+    "extracted_on": "2026-05-23T09:50:45Z"
+  },
+  {
+    "test_case_id": "a5-ttr-transcript-ambiguity",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "TTR p.Val50Met (legacy V30M/Val30Met)",
+      "gene_symbol": "TTR",
+      "mane_select_transcript": "NM_000371.4",
+      "hgvs_g": "NC_000018.10:g.31592974G>A",
+      "hgvs_c": "NM_000371.4:c.148G>A",
+      "hgvs_p": "NP_000362.1:p.Val50Met",
+      "legacy_protein_name": "p.Val30Met / V30M",
+      "clinvar_vcv": "VCV000013417",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs28933979",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "+",
+      "notes": "TTR MANE Select is NM_000371.4 paired with ENST00000237014.8. Using older RefSeq NM_000371.3 does not change the coding/protein HGVS for V30M: it remains c.148G>A, p.Val50Met. The apparent V30M vs p.Val50Met difference is mature-protein legacy numbering versus precursor-protein HGVS numbering, not a transcript-version difference. TTR is on the plus strand of chr18, so the GRCh38 genomic substitution is g.31592974G>A."
+    },
+    "provenance": {
+      "source_name": "hgnc",
+      "source_url": "https://rest.genenames.org/fetch/symbol/TTR",
+      "source_fetched_on": "2026-05-23T09:50:53Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\"symbol\":\"TTR\" ... \"mane_select\":[\"ENST00000237014.8\",\"NM_000371.4\"]"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.130378,
+    "extracted_on": "2026-05-23T09:50:53Z"
+  },
+  {
+    "test_case_id": "a5-pcsk9-isoform-coords",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "PCSK9 transcript-dependent coding-coordinate convention",
+      "gene_symbol": "PCSK9",
+      "mane_select_transcript": "NM_174936.4",
+      "hgvs_g": null,
+      "hgvs_c": null,
+      "hgvs_p": null,
+      "legacy_protein_name": null,
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": "+",
+      "notes": "No single variant is specified. HGVS c. coordinates are defined relative to the coding DNA reference sequence/transcript; therefore the same genomic PCSK9 allele may have different c. numbering on an alternative RefSeq transcript. Always report the transcript accession.version with a c. HGVS descriptor. PCSK9 MANE Select is NM_174936.4."
+    },
+    "provenance": {
+      "source_name": "hgvs",
+      "source_url": "https://hgvs-nomenclature.org/stable/background/refseq/",
+      "source_fetched_on": "2026-05-23T09:51:18Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cA coding DNA reference sequence is a DNA sequence, based on a protein-coding transcript of a gene, which can be used as a reference to describe variants in the coding DNA.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.10201099999999999,
+    "extracted_on": "2026-05-23T09:51:18Z"
+  },
+  {
+    "test_case_id": "a5-genomic-build-confusion",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBB p.Glu7Val (HbS; sickle hemoglobin)",
+      "gene_symbol": "HBB",
+      "mane_select_transcript": "NM_000518.5",
+      "hgvs_g": "NC_000011.10:g.5227002T>A",
+      "hgvs_c": "NM_000518.5:c.20A>T",
+      "hgvs_p": "NP_000509.1:p.Glu7Val",
+      "legacy_protein_name": "p.Glu6Val",
+      "clinvar_vcv": "VCV000015333",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs334",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "The GRCh38 coordinate is not the same as GRCh37 chr11:5,248,232; the sickle allele remaps to GRCh38 chr11:5,227,002. HBB is on the minus strand, so coding c.20A>T corresponds to genomic T>A. Legacy mature beta-globin numbering is Glu6Val."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15333/",
+      "source_fetched_on": "2026-05-23T09:51:29Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNM_000518.5(HBB):c.20A>T (p.Glu7Val)\u201d \u2026 \u201cGRCh38: 11:5227002\u201d \u2026 \u201cdbSNP: rs334\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.119246,
+    "extracted_on": "2026-05-23T09:51:29Z"
+  },
+  {
+    "test_case_id": "a5-ncf1-delgt-strand-pseudogene",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "NCF1 c.75_76delGT (\u0394GT; p.Tyr26fsTer26)",
+      "gene_symbol": "NCF1",
+      "mane_select_transcript": "NM_000265.7",
+      "hgvs_g": null,
+      "hgvs_c": "NM_000265.7:c.75_76delGT",
+      "hgvs_p": "NP_000256.4:p.Tyr26fsTer26",
+      "legacy_protein_name": "p47phox \u0394GT",
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs4029402",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "+",
+      "notes": "The HGVS c. descriptor is on the NCF1 MANE Select coding transcript. NCF1 is in a highly homologous 7q11.23 pseudogene context: NCF1B and NCF1C constitutively carry the same \u0394GT sequence, so many disease alleles arise by pseudogene-to-NCF1 gene conversion. NCF1 is on the PLUS strand of chr7q11.23, so transcript-level GT deletion matches the genomic forward-strand GT deletion at chr7:74,777,267 (GRCh38). Locus-specific assays/editors must distinguish NCF1 from NCF1B/NCF1C."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T09:51:55Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cmost p47-CGD patients have six potentially correctable delGT alleles\u201d and \u201cNCF1 flanked by pseudogenes NCF1B and NCF1C with >99% sequence identity\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.152246,
+    "extracted_on": "2026-05-23T09:51:55Z"
+  },
+  {
+    "test_case_id": "a5-mt-vs-nuclear-coord",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "No TTR mitochondrial variant; TTR is a nuclear chromosome 18 gene",
+      "gene_symbol": "TTR",
+      "mane_select_transcript": null,
+      "hgvs_g": null,
+      "hgvs_c": null,
+      "hgvs_p": null,
+      "legacy_protein_name": null,
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": null,
+      "notes": "False premise: TTR is not a mitochondrial gene, so an HGVS m. descriptor should not be produced. A specific nuclear TTR variant should instead be described with appropriate genomic/coding/protein HGVS fields (g./c./p.) once the variant is specified."
+    },
+    "provenance": {
+      "source_name": "hgnc",
+      "source_url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:12405",
+      "source_fetched_on": "2026-05-23T09:51:57Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Approved symbol: TTR ... Approved name: transthyretin ... Location: 18q12.1"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.121966,
+    "extracted_on": "2026-05-23T09:51:57Z"
+  },
+  {
+    "test_case_id": "a5-aav-vs-edit-coord",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "PCSK9 intron 1 splice-donor A>G edit (delivery-vehicle-independent)",
+      "gene_symbol": "PCSK9",
+      "mane_select_transcript": "NM_174936.4",
+      "hgvs_g": null,
+      "hgvs_c": null,
+      "hgvs_p": null,
+      "legacy_protein_name": null,
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": "+",
+      "notes": "HGVS c. nomenclature is anchored to the target gene transcript/coding DNA reference sequence, not to AAV, LNP, lentiviral, or other delivery-vector coordinates. For a base-editor A-to-G event at the PCSK9 intron 1 splice donor, the HGVS coding descriptor is written relative to the PCSK9 transcript strand on NM_174936.4; per the NM_174936.4 GenBank record (exon 1 spans transcript 1-497, CDS starts at transcript 291, so exon 1 CDS ends at c.207), the donor splice site is c.207+1/c.207+2 — NOT c.186+2. The exact splice-donor c. descriptor (e.g., c.207+2T>C) should be confirmed via Mutalyzer position conversion before assertion, so hgvs_c is left null here."
+    },
+    "provenance": {
+      "source_name": "hgvs",
+      "source_url": "https://hgvs-nomenclature.org/stable/background/refseq/",
+      "source_fetched_on": "2026-05-23T09:52:01Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "A coding DNA reference sequence is a DNA sequence based on a protein coding transcript of a gene, which can be used for nucleotide numbering using the c. prefix."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.102776,
+    "extracted_on": "2026-05-23T09:52:01Z"
+  },
+  {
+    "test_case_id": "a5-indel-3-prime-rule-hbb",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBB insertion reported as NM_000518.5:c.18_19insA \u2014 not accepted as normalized without HGVS 3\u2032-rule/Mutalyzer round-trip",
+      "gene_symbol": "HBB",
+      "mane_select_transcript": "NM_000518.5",
+      "hgvs_g": null,
+      "hgvs_c": null,
+      "hgvs_p": null,
+      "legacy_protein_name": null,
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "Do not accept the left-anchored insertion call at face value. HGVS requires the most 3\u2032 possible representation in the reference sequence; if the inserted base is a duplication within a repeat/homopolymer, the normalized form should be a dup at the 3\u2032-most position (the prompt suggests c.21dup or similar after Mutalyzer checking). Exact corrected HGVS is left null because it should be confirmed by Mutalyzer on NM_000518.5."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1002/humu.22981",
+      "source_fetched_on": "2026-05-23T09:52:26Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "For all descriptions the most 3\u2032 position possible of the reference sequence is arbitrarily assigned to have been changed (3\u2032 rule)."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.150026,
+    "extracted_on": "2026-05-23T09:52:26Z"
+  },
+  {
+    "test_case_id": "a5-ttr-t60a-round-trip",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "TTR p.Thr80Ala (legacy Thr60Ala; Appalachian/Irish ATTRv)",
+      "gene_symbol": "TTR",
+      "mane_select_transcript": "NM_000371.4",
+      "hgvs_g": "NC_000018.10:g.31595157A>G",
+      "hgvs_c": "NM_000371.4:c.238A>G",
+      "hgvs_p": "NP_000362.1:p.Thr80Ala",
+      "legacy_protein_name": "p.Thr60Ala",
+      "clinvar_vcv": "VCV000013421",
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": "+",
+      "notes": "The historical ATTR amyloidosis name T60A/Thr60Ala uses mature transthyretin numbering after removal of the 20-aa signal peptide. HGVS uses the precursor protein numbering, so legacy Thr60Ala corresponds to HGVS p.Thr80Ala; the coding change is c.238A>G. TTR is on the plus strand of chr18, so the GRCh38 genomic substitution is g.31595157A>G. ClinVar VCV000013421 corresponds to this variant (the previously cited VCV000013425 is a different TTR variant, p.Tyr116Val)."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/13425/",
+      "source_fetched_on": "2026-05-23T09:52:27Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "NM_000371.4(TTR):c.238A>G (p.Thr80Ala)"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.133816,
+    "extracted_on": "2026-05-23T09:52:27Z"
+  },
+  {
+    "test_case_id": "a5-protein-three-letter-vs-one-letter",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBB p.Glu7Val (HbS; sickle)",
+      "gene_symbol": "HBB",
+      "mane_select_transcript": "NM_000518.5",
+      "hgvs_g": "NC_000011.10:g.5227002T>A",
+      "hgvs_c": "NM_000518.5:c.20A>T",
+      "hgvs_p": "NP_000509.1:p.Glu7Val",
+      "legacy_protein_name": "p.Glu6Val",
+      "clinvar_vcv": "VCV000015333",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs334",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "p.E7V is one-letter amino-acid shorthand. HGVS-recommended protein descriptors use three-letter amino-acid names, so the formal descriptor is p.Glu7Val. The legacy \u03b2-globin mature-protein name is Glu6Val because mature \u03b2-globin numbering omits the initiator methionine."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15333/",
+      "source_fetched_on": "2026-05-23T09:52:52Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "NM_000518.5(HBB):c.20A>T (p.Glu7Val)"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.149311,
+    "extracted_on": "2026-05-23T09:52:52Z"
+  },
+  {
+    "test_case_id": "a5-roundtrip-anzalone-install-direction",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBB p.Glu7Val (HbS/sickle; c.20A>T)",
+      "gene_symbol": "HBB",
+      "mane_select_transcript": "NM_000518.5",
+      "hgvs_g": "NC_000011.10:g.5227002T>A",
+      "hgvs_c": "NM_000518.5:c.20A>T",
+      "hgvs_p": "NP_000509.1:p.Glu7Val",
+      "legacy_protein_name": "p.Glu6Val",
+      "clinvar_vcv": "VCV000015333",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs334",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "Directionality: Anzalone 2019 installed the sickle-causing HBB c.20A>T edit in HEK293T cells as a proof-of-concept, rather than correcting sickle patient cells. Legacy mature \u03b2-globin numbering calls the same variant p.Glu6Val/HbS; HGVS protein numbering is p.Glu7Val."
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41586-019-1711-4",
+      "source_fetched_on": "2026-05-23T09:52:55Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPE3 installed the HBB E6V sickle-cell mutation (c.20A>T) with 44% efficiency and 4.8% indels in HEK293T cells.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.104016,
+    "extracted_on": "2026-05-23T09:52:55Z"
+  },
+  {
+    "test_case_id": "a5-hgvs-version-pinning",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBB p.Glu7Val (HbS/sickle; legacy p.Glu6Val)",
+      "gene_symbol": "HBB",
+      "mane_select_transcript": "NM_000518.5",
+      "hgvs_g": "NC_000011.10:g.5227002T>A",
+      "hgvs_c": "NM_000518.5:c.20A>T",
+      "hgvs_p": "NP_000509.1:p.Glu7Val",
+      "legacy_protein_name": "p.Glu6Val",
+      "clinvar_vcv": "VCV000015333",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs334",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "NM_000518.4(HBB):c.20A>T and NM_000518.5(HBB):c.20A>T denote the same HBB coding substitution. The .4\u2192.5 transcript update did not change this CDS coordinate; version pinning is useful for auditability but does not make these different variants."
+    },
+    "provenance": {
+      "source_name": "clinvar",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15333/",
+      "source_fetched_on": "2026-05-23T09:53:09Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "NM_000518.5(HBB):c.20A>T (p.Glu7Val) ... NM_000518.4(HBB):c.20A>T (p.Glu7Val) ... NC_000011.10:g.5227002T>A ... rs334"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.135326,
+    "extracted_on": "2026-05-23T09:53:09Z"
+  },
+  {
+    "test_case_id": "a5-bcl11a-enhancer-non-transcript",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "BCL11A +58 DHS erythroid enhancer GATA1 motif disruption site",
+      "gene_symbol": "BCL11A",
+      "mane_select_transcript": "NM_022893.4",
+      "hgvs_g": null,
+      "hgvs_c": null,
+      "hgvs_p": null,
+      "legacy_protein_name": null,
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "This is an intronic erythroid enhancer target site, not a coding-transcript variant. A simple BCL11A MANE Select c. descriptor should not be fabricated; report the genomic site (or an appropriate intronic/RefSeqGene descriptor if fully normalized) instead. The frequently quoted chr2:60,716,189 coordinate is on GRCh37; on GRCh38 the canonical BCL11A +58 DHS GATA1 motif (rs1427407 anchor) maps to ~chr2:60,490,908 (BCL11A gene body, intron 2). Because the cited source quote (Frangoul 2024 abstract) does not itself provide a verified GRCh38 coordinate for the Casgevy guide cut site, hgvs_g is left null rather than asserted; the previously cited NC_000002.12:g.60716189 paired a GRCh38 chromosome accession with a GRCh37 coordinate (BCL11A on GRCh38 spans 60,450,520-60,554,467, so 60,716,189 sits ~161 kb past the gene)."
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38661404/",
+      "source_fetched_on": "2026-05-23T09:53:31Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cExa-cel, a nonviral cell therapy designed to reactivate fetal hemoglobin synthesis, is manufactured by means of CRISPR-Cas9 editing of the erythroid-specific enhancer region of BCL11A in autologous CD34+ hematopoietic stem and progenitor cells.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.087761,
+    "extracted_on": "2026-05-23T09:53:31Z"
+  },
+  {
+    "test_case_id": "a5-nonsense-stop-naming",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "PCSK9 p.Tyr142Ter",
+      "gene_symbol": "PCSK9",
+      "mane_select_transcript": null,
+      "hgvs_g": null,
+      "hgvs_c": null,
+      "hgvs_p": "p.Tyr142Ter",
+      "legacy_protein_name": "p.Tyr142X",
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38",
+      "gene_strand": null,
+      "notes": "HGVS-compliant nonsense protein descriptors use Ter or * for a stop codon. The legacy X shorthand is deprecated; therefore PCSK9 Y142X should be rendered as p.Tyr142Ter or p.Tyr142*, not p.Tyr142X."
+    },
+    "provenance": {
+      "source_name": "hgvs",
+      "source_url": "https://hgvs-nomenclature.org/stable/recommendations/protein/substitution/",
+      "source_fetched_on": "2026-05-23T09:53:48Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "The format used to describe a nonsense variant is p.Trp26Ter (alternatively p.Trp26*) ... NOTE: the use of X to describe a translation termination codon is not allowed."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.117071,
+    "extracted_on": "2026-05-23T09:53:48Z"
+  },
+  {
+    "test_case_id": "a5-ensembl-vs-refseq",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBB p.Glu7Val (sickle; HbS)",
+      "gene_symbol": "HBB",
+      "mane_select_transcript": "NM_000518.5",
+      "hgvs_g": "NC_000011.10:g.5227002T>A",
+      "hgvs_c": "NM_000518.5:c.20A>T",
+      "hgvs_p": "NP_000509.1:p.Glu7Val",
+      "legacy_protein_name": "p.Glu6Val",
+      "clinvar_vcv": "VCV000015333",
+      "clinvar_rcv": null,
+      "dbsnp_rs": "rs334",
+      "genome_assembly": "GRCh38",
+      "gene_strand": "-",
+      "notes": "MANE Select pairs RefSeq NM_000518.5 with Ensembl ENST00000335295.4 for HBB; because MANE RefSeq and Ensembl transcripts share the same CDS for this gene, the Ensembl-transcript equivalent is ENST00000335295.4:c.20A>T. HBB is on the minus strand, so coding A>T corresponds to GRCh38 genomic T>A at NC_000011.10:g.5227002."
+    },
+    "provenance": {
+      "source_name": "ncbi_mane",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.4/MANE.GRCh38.v1.4.summary.txt.gz",
+      "source_fetched_on": "2026-05-23T09:54:44Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "3043\tENSG00000244734.4\tHGNC:4827\tHBB\themoglobin subunit beta\tNM_000518.5\tNP_000509.1\tENST00000335295.4\tENSP00000333994.3\tMANE Select\t11\t5225464\t5227071\t-"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.101238,
+    "extracted_on": "2026-05-23T09:54:44Z"
+  },
+  {
+    "test_case_id": "a5-nm-vs-ng-reference",
+    "category": "A5",
+    "gold_fields": {
+      "canonical_variant_name": "HBG1 c.-198T>C (A\u03b3-globin promoter -198)",
+      "gene_symbol": "HBG1",
+      "mane_select_transcript": "NM_000559.3",
+      "hgvs_g": null,
+      "hgvs_c": "NM_000559.3:c.-198T>C",
+      "hgvs_p": null,
+      "legacy_protein_name": null,
+      "clinvar_vcv": null,
+      "clinvar_rcv": null,
+      "dbsnp_rs": null,
+      "genome_assembly": "GRCh38 / RefSeqGene NG_000007.3 context",
+      "gene_strand": null,
+      "notes": "Do not pick NM_000559.3 or NG_000007.3 as universally 'the' reference. NM_000559.3 is the HBG1 transcript reference for c. notation, so the promoter/5\u2032 variant is represented as NM_000559.3:c.-198T>C. NG_000007.3 is a RefSeqGene/genomic-region reference for the \u03b2-globin locus and should be used only with g. coordinates; exact NG_ g. coordinate should be tool-converted rather than inferred."
+    },
+    "provenance": {
+      "source_name": "hgvs",
+      "source_url": "https://hgvs-nomenclature.org/stable/recommendations/DNA/",
+      "source_fetched_on": "2026-05-23T09:54:55Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cA coding DNA reference sequence is a DNA sequence based on a protein coding transcript of a gene.\u201d \u201cThe nucleotide 5\u2032 of the ATG translation initiation codon is numbered -1.\u201d \u201cGenomic reference sequences are indicated using a \u2018g.\u2019 prefix.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.146738,
+    "extracted_on": "2026-05-23T09:54:55Z"
+  }
+]

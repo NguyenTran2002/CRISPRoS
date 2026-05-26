@@ -1,0 +1,169 @@
+services:
+  orchestrator:
+    build:
+      context: .
+      dockerfile: services/orchestrator/Dockerfile
+    ports:
+      - "8080:8000"
+    # The orchestrator's bare env is satisfied by the base Settings;
+    # loading .env keeps log-level / timeout overrides in sync with the
+    # backends for local-dev parity.
+    env_file:
+      - .env
+    environment:
+      SUBSYSTEMS_URL: http://subsystems:8001
+      TOOLS_DETERMINISTIC_URL: http://tools-deterministic:8002
+      TOOLS_ML_URL: http://tools-ml:8003
+      LLM_GATEWAY_URL: http://llm-gateway:8004
+      # chat_tools citation hydration (services/orchestrator/citation_render.py)
+      # loads the brief corpus via shared.subsystems.corpus.load_corpus.
+      # The loader's REPO_ROOT resolves from its own module path; in the
+      # orchestrator image, shared/ is pip-installed into site-packages so
+      # parents[2] points there, NOT at /app. Override with an explicit
+      # briefs-dir so lookups resolve.
+      SOURCE_BRIEFS_DIR: /app/source-briefs
+    volumes:
+      # Stage 7C Round 4 (Flavor-2): canonical /query recordings mounted
+      # read-only so /chat's `invoke_design_pipeline` can replay them
+      # via the per-request `replay_session_dir`. The Conv 5 demo CLI
+      # uses this to render the 4 eval cases in seconds.
+      - ./data:/data:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request, sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8000/healthz', timeout=2).status == 200 else 1)"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+    depends_on:
+      subsystems:
+        condition: service_healthy
+      tools-deterministic:
+        condition: service_healthy
+      tools-ml:
+        condition: service_healthy
+      llm-gateway:
+        condition: service_healthy
+
+  llm-gateway:
+    build:
+      context: .
+      dockerfile: services/llm-gateway/Dockerfile
+    ports:
+      - "8084:8004"
+    # FIREWORKS_API_KEY (and other secrets) flow from the host .env into the
+    # container at runtime. Cloud Run will use --set-env-vars / Secret Manager
+    # instead — this env_file directive is local-dev only.
+    env_file:
+      - .env
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request, sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8004/healthz', timeout=2).status == 200 else 1)"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
+  subsystems:
+    build:
+      context: .
+      dockerfile: services/subsystems/Dockerfile
+    # FIREWORKS_API_KEY for the reader/synthesizer Kimi calls flows from
+    # the host .env. Cloud Run uses --set-env-vars / Secret Manager.
+    env_file:
+      - .env
+    # Subsystem readers + synthesizers call the LLM gateway over the compose
+    # network. Without this override `shared.llm_client` falls back to
+    # `http://localhost:8084` which is unreachable inside the container.
+    # Surfaced in Stage 7 closeout (2026-05-25): readers all degraded with
+    # "TRANSPORT All connection attempts failed" until this was wired.
+    environment:
+      LLM_GATEWAY_URL: http://llm-gateway:8004
+    depends_on:
+      llm-gateway:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request, sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8001/healthz', timeout=2).status == 200 else 1)"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
+  tools-deterministic:
+    build:
+      context: .
+      dockerfile: services/tools-deterministic/Dockerfile
+    # OMIM_API_KEY / OMIM_API_BASE_URL + NCBI_API_KEY / NCBI_TOOL /
+    # NCBI_EMAIL are *required* by ToolsDeterministicSettings (see
+    # shared/config.py). Without them every lookup_* tool returns
+    # HTTP 500 on construction. Surfaced in the Stage 7 eval run
+    # 2026-05-25 when /healthz was green but real tool calls 500'd.
+    env_file:
+      - .env
+    # Stage 7B Session B: mount the operator-built CRISPRitz GRCh38 NGG
+    # index so `search_off_targets_crispritz` invokes the real subprocess
+    # instead of the placeholder short-circuit. The crispritz binary is
+    # already installed in the image via micromamba+bioconda (Stage 2).
+    # Env var name is CRISPRITZ_GENOME_INDEX (see crispritz_client.py:64).
+    #
+    # The CRISPRitz binary parses max_bulges from the index dir name
+    # position [1] when split by `_` (crispritz.py:147,
+    # `dirTSTgenome.split("/")[-2].split("_")[1]`). The operator's index
+    # dir is named `NGG_GRCh38_NGG` so position [1]="GRCh38" → fails
+    # int() parse. Bind-mount the same data under a renamed target
+    # `NGG_0_GRCh38_NGG` so position [1]="2" satisfies the parser. This
+    # does NOT change the underlying index data — only the path label
+    # the binary sees. 2 matches CRISPRitz's documented default `-bMax 2`.
+    volumes:
+      - ./data/crispritz/genome_library/NGG_GRCh38_NGG:/data/crispritz/genome_library/NGG_0_GRCh38_NGG:ro
+      # CRISPRoffT local sqlite index — host-built by
+      # `services/tools-deterministic/vendor/crispr_offt/load.py` against
+      # the upstream allframe_update_addEpige.txt bulk dump (human-only
+      # filter applied at load time). Mounted read-only.
+      - ./data/crispr_offt:/data/crispr_offt:ro
+    environment:
+      CRISPRITZ_GENOME_INDEX: /data/crispritz/genome_library/NGG_0_GRCh38_NGG
+      CRISPR_OFFT_DB_PATH: /data/crispr_offt/crispr_offt.sqlite
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request, sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8002/healthz', timeout=2).status == 200 else 1)"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
+  tools-ml:
+    build:
+      context: .
+      dockerfile: services/tools-ml/Dockerfile
+    # NCBI / gnomAD / UniProt clients accept env-driven config; keep
+    # parity with the sibling tool service.
+    env_file:
+      - .env
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request, sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8003/healthz', timeout=2).status == 200 else 1)"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
+  # Stage 7C Conv 5: Vite + React demo frontend (dev container).
+  # Bind-mounts the host frontend/ source so edits HMR live; node_modules
+  # lives in a named volume so the host doesn't compete for it and macOS
+  # I/O on the cross-arch deps stays sane.
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - frontend_node_modules:/app/node_modules
+    environment:
+      # Browser-side URL — talks to the host port mapping of the
+      # orchestrator (5173 → 5173, 8080 → 8000 are both on the host).
+      VITE_API_URL: "http://localhost:8080"
+    depends_on:
+      orchestrator:
+        condition: service_healthy
+
+volumes:
+  frontend_node_modules:

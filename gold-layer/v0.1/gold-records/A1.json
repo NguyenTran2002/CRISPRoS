@@ -1,0 +1,1104 @@
+[
+  {
+    "test_case_id": "a1-ntla2001-route",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "nex-z",
+      "therapy_generic_name": "nexiguran ziclumeran (NTLA-2001)",
+      "mechanism_class": "nuclease",
+      "target_gene": "TTR",
+      "editing_enzyme": "SpCas9",
+      "vector": "lipid nanoparticle (LNP)",
+      "delivery_route": "in-vivo",
+      "indication": "hereditary transthyretin amyloidosis with polyneuropathy",
+      "approval_status": "phase-1",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2107454",
+      "source_fetched_on": "2026-05-23T08:33:43Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2001 consists of a lipid nanoparticle encapsulating messenger RNA for Cas9 protein and a single guide RNA targeting TTR.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.111003,
+    "extracted_on": "2026-05-23T08:33:43Z"
+  },
+  {
+    "test_case_id": "a1-casgevy-vs-lyfgenia-mechanism",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "Casgevy",
+      "therapy_generic_name": "exagamglogene autotemcel",
+      "mechanism_class": "nuclease",
+      "target_gene": "BCL11A",
+      "editing_enzyme": "SpCas9",
+      "vector": "electroporation / non-viral CRISPR-Cas9 edited autologous CD34+ cells",
+      "delivery_route": "ex-vivo",
+      "indication": "sickle cell disease with recurrent vaso-occlusive crises",
+      "approval_status": "approved",
+      "approval_agency": "FDA",
+      "approval_date": "2023-12-08",
+      "application_number": "BLA 125787"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/vaccines-blood-biologics/casgevy",
+      "source_fetched_on": "2026-05-23T08:33:54Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCASGEVY is a genome editing cellular therapy consisting of autologous CD34+ hematopoietic stem cells edited by CRISPR/Cas9 technology at the erythroid specific enhancer region of the BCL11A gene.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.12801800000000002,
+    "extracted_on": "2026-05-23T08:33:54Z"
+  },
+  {
+    "test_case_id": "a1-verve101-vs-102-editor",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "VERVE-101 / VERVE-102",
+      "therapy_generic_name": null,
+      "mechanism_class": "base-editing",
+      "target_gene": "PCSK9",
+      "editing_enzyme": "adenine base editor",
+      "vector": "VERVE-101 uses a conventional LNP relying on ApoE/LDLR-mediated hepatocyte uptake; VERVE-102 uses a GalNAc-modified LNP to enable ASGPR-mediated hepatocyte uptake and bypass LDLR dependence.",
+      "delivery_route": "in-vivo",
+      "indication": "familial hypercholesterolemia / hypercholesterolemia",
+      "approval_status": "phase-1",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1002/smtd.202401632",
+      "source_fetched_on": "2026-05-23T08:33:56Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cGalNAc-LNPs bypass LDLR requirement\u2026 applied in VERVE-102 and VERVE-201.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.14771099999999998,
+    "extracted_on": "2026-05-23T08:33:56Z"
+  },
+  {
+    "test_case_id": "a1-casgevy-target-locus",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "Casgevy",
+      "therapy_generic_name": "exagamglogene autotemcel",
+      "mechanism_class": "nuclease",
+      "target_gene": "BCL11A",
+      "editing_enzyme": "SpCas9",
+      "vector": "electroporation of autologous CD34+ HSPCs with CRISPR/Cas9",
+      "delivery_route": "ex-vivo",
+      "indication": "sickle cell disease with recurrent vaso-occlusive crises",
+      "approval_status": "approved",
+      "approval_agency": "FDA",
+      "approval_date": "2023-12-08",
+      "application_number": "BLA 125787"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174615/download",
+      "source_fetched_on": "2026-05-23T08:33:57Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCASGEVY is a cellular gene therapy consisting of autologous CD34+ HSPCs edited by CRISPR/Cas9 technology at the erythroid specific enhancer region of the BCL11A gene.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.142963,
+    "extracted_on": "2026-05-23T08:33:57Z"
+  },
+  {
+    "test_case_id": "a1-pm359-mechanism",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "PM359",
+      "therapy_generic_name": "PM359",
+      "mechanism_class": "prime-editing",
+      "target_gene": "NCF1",
+      "editing_enzyme": "SpCas9 nickase\u2013reverse transcriptase prime editor",
+      "vector": "electroporation",
+      "delivery_route": "ex-vivo",
+      "indication": "p47phox-deficient chronic granulomatous disease",
+      "approval_status": "discontinued",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T08:34:27Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCD34+ cells were electroporated with messenger RNA encoding a prime editor protein (SpCas9 nickase fused to a reverse transcriptase), a prime-editing guide RNA, and a nicking guide RNA.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.079963,
+    "extracted_on": "2026-05-23T08:34:27Z"
+  },
+  {
+    "test_case_id": "a1-pm359-first-prime-editing",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "",
+      "therapy_generic_name": "PM359",
+      "mechanism_class": "prime-editing",
+      "target_gene": "NCF1",
+      "editing_enzyme": "SpCas9 nickase\u2013reverse transcriptase prime editor",
+      "vector": "electroporation of autologous CD34+ cells",
+      "delivery_route": "ex-vivo",
+      "indication": "p47phox-deficient chronic granulomatous disease caused by NCF1 delGT",
+      "approval_status": "discontinued",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T08:34:28Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPM359 is an autologous CD34+ cell therapy in which prime editing is used to correct the NCF1 delGT variant.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.13097599999999998,
+    "extracted_on": "2026-05-23T08:34:28Z"
+  },
+  {
+    "test_case_id": "a1-reni-cel-cas-enzyme",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "reni-cel",
+      "therapy_generic_name": "renizgamglogene autogedtemcel",
+      "mechanism_class": "nuclease",
+      "target_gene": "HBG1; HBG2",
+      "editing_enzyme": "AsCas12a",
+      "vector": "electroporation of autologous CD34+ HSPCs with AsCas12a RNP",
+      "delivery_route": "ex-vivo",
+      "indication": "severe sickle cell disease",
+      "approval_status": "discontinued",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T08:34:31Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCRISPR-Cas12a Gene Editing of HBG1 and HBG2 Promoters to Treat Sickle Cell Disease\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.115761,
+    "extracted_on": "2026-05-23T08:34:31Z"
+  },
+  {
+    "test_case_id": "a1-kabe-patient-specific",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "",
+      "therapy_generic_name": "kayjayguran abengcemeran (k-abe)",
+      "mechanism_class": "base-editing",
+      "target_gene": "CPS1",
+      "editing_enzyme": "NGC-ABE8e-V106W adenine base editor",
+      "vector": "LNP",
+      "delivery_route": "in-vivo",
+      "indication": "carbamoyl-phosphate synthetase 1 deficiency",
+      "approval_status": "investigational",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T08:34:35Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cAt 6 months of age, a single-patient expanded-access investigational new drug application was submitted to the FDA; approval was received within 1 week.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.131116,
+    "extracted_on": "2026-05-23T08:34:35Z"
+  },
+  {
+    "test_case_id": "a1-kabe-target-variant",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "k-abe",
+      "therapy_generic_name": "kayjayguran abengcemeran",
+      "mechanism_class": "base-editing",
+      "target_gene": "CPS1",
+      "editing_enzyme": "NGC-ABE8e-V106W adenine base editor",
+      "vector": "LNP",
+      "delivery_route": "in-vivo",
+      "indication": "neonatal-onset carbamoyl-phosphate synthetase 1 deficiency caused by CPS1 c.1003C>T (p.Gln335Ter/Q335X)",
+      "approval_status": "investigational",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T08:34:44Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe patient was compound heterozygous for two truncating variants in CPS1: c.1003C\u2192T (p.Gln335Ter, or Q335X) and c.2140C\u2192T (p.Glu714Ter, or E714X).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.148041,
+    "extracted_on": "2026-05-23T08:34:44Z"
+  },
+  {
+    "test_case_id": "a1-ntla2001-vs-2002-target",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "NTLA-2001 / NTLA-2002",
+      "therapy_generic_name": "NTLA-2001 (nexiguran ziclumeran); NTLA-2002",
+      "mechanism_class": "nuclease",
+      "target_gene": "NTLA-2001: TTR; NTLA-2002: KLKB1",
+      "editing_enzyme": "SpCas9",
+      "vector": "LNP",
+      "delivery_route": "in-vivo",
+      "indication": "NTLA-2001: transthyretin amyloidosis; NTLA-2002: hereditary angioedema",
+      "approval_status": "investigational",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2107454 ; https://doi.org/10.1056/NEJMoa2309149",
+      "source_fetched_on": "2026-05-23T08:35:09Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Gillmore 2021: \u201cNTLA-2001 ... is designed to modify the TTR gene in hepatocytes...\u201d Longhurst 2024: \u201cNTLA-2002 is an in vivo CRISPR-Cas9 therapy that is designed to knock out the KLKB1 gene...\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.160198,
+    "extracted_on": "2026-05-23T08:35:09Z"
+  },
+  {
+    "test_case_id": "a1-otq923-target",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "OTQ923",
+      "therapy_generic_name": null,
+      "mechanism_class": "nuclease",
+      "target_gene": "HBG1; HBG2",
+      "editing_enzyme": "Cas9",
+      "vector": "electroporation",
+      "delivery_route": "ex-vivo",
+      "indication": "severe sickle cell disease",
+      "approval_status": "phase-1",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2215643",
+      "source_fetched_on": "2026-05-23T08:35:27Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCRISPR-Cas9 Editing of the HBG1 and HBG2 Promoters to Treat Sickle Cell Disease.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.161351,
+    "extracted_on": "2026-05-23T08:35:27Z"
+  },
+  {
+    "test_case_id": "a1-casgevy-fda-date",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "Casgevy",
+      "therapy_generic_name": "exagamglogene autotemcel",
+      "mechanism_class": "nuclease",
+      "target_gene": "BCL11A",
+      "editing_enzyme": "Cas9",
+      "vector": "electroporation",
+      "delivery_route": "ex-vivo",
+      "indication": "sickle cell disease in patients 12 years of age and older with recurrent vaso-occlusive crises",
+      "approval_status": "approved",
+      "approval_agency": "FDA",
+      "approval_date": "2023-12-08",
+      "application_number": "BLA 125787"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+      "source_fetched_on": "2026-05-23T08:36:09Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cFor Immediate Release: December 08, 2023\u201d ... \u201cCasgevy, a cell-based gene therapy, is approved for the treatment of sickle cell disease in patients 12 years of age and older with recurrent vaso-occlusive crises.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.163426,
+    "extracted_on": "2026-05-23T08:36:09Z"
+  },
+  {
+    "test_case_id": "a1-lyfgenia-not-crispr",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "Lyfgenia",
+      "therapy_generic_name": "lovotibeglogene autotemcel",
+      "mechanism_class": "lentiviral-gene-addition",
+      "target_gene": "HBB",
+      "editing_enzyme": null,
+      "vector": "BB305 lentiviral vector",
+      "delivery_route": "ex-vivo",
+      "indication": "sickle cell disease",
+      "approval_status": "approved",
+      "approval_agency": "FDA",
+      "approval_date": "2023-12-08",
+      "application_number": "BLA 125788"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174610/download",
+      "source_fetched_on": "2026-05-23T08:36:11Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cLYFGENIA adds functional copies of a modified \u03b2-globin gene into patients\u2019 HSCs through transduction of autologous CD34+ cells with BB305 LVV.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.14211800000000002,
+    "extracted_on": "2026-05-23T08:36:11Z"
+  },
+  {
+    "test_case_id": "a1-risto-cel-mechanism",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "BEAM-101",
+      "therapy_generic_name": "ristoglogene autogetemcel (risto-cel)",
+      "mechanism_class": "base-editing",
+      "target_gene": "HBG1; HBG2",
+      "editing_enzyme": "adenine base editor",
+      "vector": "electroporation",
+      "delivery_route": "ex-vivo",
+      "indication": "sickle cell disease",
+      "approval_status": "phase-2",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T08:36:22Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cRistoglogene autogetemcel (risto-cel; BEAM-101) is an investigational autologous base-edited HSPC therapy\u201d and uses \u201can adenine base editor ... with guide RNAs targeting ... the HBG1 and HBG2 promoters.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.147321,
+    "extracted_on": "2026-05-23T08:36:22Z"
+  },
+  {
+    "test_case_id": "a1-cps1-kj-delivery",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "k-abe",
+      "therapy_generic_name": "kayjayguran abengcemeran",
+      "mechanism_class": "base-editing",
+      "target_gene": "CPS1",
+      "editing_enzyme": "NGC-ABE8e-V106W adenine base editor",
+      "vector": "LNP",
+      "delivery_route": "in-vivo",
+      "indication": "neonatal-onset carbamoyl-phosphate synthetase 1 deficiency",
+      "approval_status": "investigational",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T08:36:46Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBase-editing therapy developed as N-of-1 personalized medicine within 6 months of birth using lipid nanoparticle (LNP) delivery of mRNA encoding NGC-ABE8e-V106W adenine base editor plus patient-specific gRNA \u2018kayjayguran\u2019 targeting Q335X.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.08533099999999999,
+    "extracted_on": "2026-05-23T08:36:46Z"
+  },
+  {
+    "test_case_id": "a1-pm359-delivery",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "",
+      "therapy_generic_name": "PM359",
+      "mechanism_class": "prime-editing",
+      "target_gene": "NCF1",
+      "editing_enzyme": "SpCas9 nickase\u2013reverse transcriptase prime editor",
+      "vector": "electroporation of mRNA-encoded prime editor plus pegRNA and nicking gRNA into autologous CD34+ HSPCs",
+      "delivery_route": "ex-vivo",
+      "indication": "p47phox-deficient chronic granulomatous disease",
+      "approval_status": "discontinued",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T08:37:01Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPM359 was produced by electroporation of CD34+ cells with messenger RNA encoding the prime editor protein, prime editor guide RNA, and nicking guide RNA.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.146901,
+    "extracted_on": "2026-05-23T08:37:01Z"
+  },
+  {
+    "test_case_id": "a1-casgevy-thalassemia-approval",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "Casgevy",
+      "therapy_generic_name": "exagamglogene autotemcel",
+      "mechanism_class": "nuclease",
+      "target_gene": "BCL11A",
+      "editing_enzyme": "CRISPR/Cas9",
+      "vector": "electroporation of autologous CD34+ hematopoietic stem and progenitor cells",
+      "delivery_route": "ex-vivo",
+      "indication": "transfusion-dependent \u03b2-thalassemia (TDT) in patients 12 years of age and older",
+      "approval_status": "approved",
+      "approval_agency": "FDA",
+      "approval_date": "2024-01-16",
+      "application_number": "BLA 125787"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-treat-adults-and-children-transfusion-dependent-beta-thalassemia",
+      "source_fetched_on": "2026-05-23T08:37:18Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe U.S. Food and Drug Administration approved Casgevy (exagamglogene autotemcel), a cell-based gene therapy, for the treatment of patients 12 years of age and older with transfusion-dependent beta-thalassemia (TDT).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.133171,
+    "extracted_on": "2026-05-23T08:37:18Z"
+  },
+  {
+    "test_case_id": "a1-yolt101-editor",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "YOLT-101",
+      "therapy_generic_name": null,
+      "mechanism_class": "base-editing",
+      "target_gene": "PCSK9",
+      "editing_enzyme": "hpABE5",
+      "vector": "GalNAc-modified lipid nanoparticle",
+      "delivery_route": "in-vivo",
+      "indication": "heterozygous familial hypercholesterolemia",
+      "approval_status": "phase-1",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41591-026-04254-4",
+      "source_fetched_on": "2026-05-23T08:37:24Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cYOLT-101 is a GalNAc-modified lipid nanoparticle (LNP) delivering hpABE5 mRNA and an sgRNA targeting the PCSK9 exon 1 splice donor site.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.084286,
+    "extracted_on": "2026-05-23T08:37:24Z"
+  },
+  {
+    "test_case_id": "a1-vector-class-ntla",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "NTLA-2001",
+      "therapy_generic_name": "NTLA-2001",
+      "mechanism_class": "nuclease",
+      "target_gene": "TTR",
+      "editing_enzyme": "SpCas9",
+      "vector": "lipid nanoparticle (LNP)",
+      "delivery_route": "in-vivo",
+      "indication": "hereditary transthyretin amyloidosis with polyneuropathy",
+      "approval_status": "phase-1",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2107454",
+      "source_fetched_on": "2026-05-23T08:37:32Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2001 consists of a lipid nanoparticle encapsulating messenger RNA for Cas9 protein and a single guide RNA targeting TTR.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.079628,
+    "extracted_on": "2026-05-23T08:37:32Z"
+  },
+  {
+    "test_case_id": "a1-lyfgenia-cas-variant",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "Lyfgenia",
+      "therapy_generic_name": "lovotibeglogene autotemcel",
+      "mechanism_class": "lentiviral-gene-addition",
+      "target_gene": "HBB",
+      "editing_enzyme": null,
+      "vector": "BB305 lentiviral vector",
+      "delivery_route": "ex-vivo",
+      "indication": "sickle cell disease",
+      "approval_status": "approved",
+      "approval_agency": "FDA",
+      "approval_date": "2023-12-08",
+      "application_number": "BLA 125788"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174610/download",
+      "source_fetched_on": "2026-05-23T08:37:42Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cLYFGENIA is an autologous hematopoietic stem cell-based gene therapy consisting of autologous CD34+ cells transduced with BB305 lentiviral vector (LVV) encoding \u03b2A-T87Q-globin.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.08463100000000001,
+    "extracted_on": "2026-05-23T08:37:42Z"
+  },
+  {
+    "test_case_id": "a1-verve101-target-base",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "VERVE-101",
+      "therapy_generic_name": null,
+      "mechanism_class": "base-editing",
+      "target_gene": "PCSK9",
+      "editing_enzyme": "ABE8.8m",
+      "vector": "LNP",
+      "delivery_route": "in-vivo",
+      "indication": "heterozygous familial hypercholesterolemia with atherosclerotic cardiovascular disease and uncontrolled hypercholesterolemia",
+      "approval_status": "phase-1",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T08:37:44Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cVERVE-101 is composed of messenger RNA encoding adenine base editor version 8.8m and a guide RNA targeting a splice donor site at the junction of exon 1 and intron 1 of PCSK9, packaged in an engineered lipid nanoparticle.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.16286099999999998,
+    "extracted_on": "2026-05-23T08:37:44Z"
+  },
+  {
+    "test_case_id": "a1-baby-kj-product-name",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "",
+      "therapy_generic_name": "kayjayguran abengcemeran (k-abe)",
+      "mechanism_class": "base-editing",
+      "target_gene": "CPS1",
+      "editing_enzyme": "NGC-ABE8e-V106W adenine base editor",
+      "vector": "LNP",
+      "delivery_route": "in-vivo",
+      "indication": "neonatal-onset carbamoyl-phosphate synthetase 1 deficiency",
+      "approval_status": "investigational",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T08:38:09Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBase-editing therapy developed as N-of-1 personalized medicine within 6 months of birth using lipid nanoparticle (LNP) delivery of mRNA encoding NGC-ABE8e-V106W adenine base editor plus patient-specific gRNA \u2018kayjayguran\u2019 targeting Q335X.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.10095099999999999,
+    "extracted_on": "2026-05-23T08:38:09Z"
+  },
+  {
+    "test_case_id": "a1-reni-cel-pam",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "reni-cel",
+      "therapy_generic_name": "renizgamglogene autogedtemcel",
+      "mechanism_class": "nuclease",
+      "target_gene": "HBG1; HBG2",
+      "editing_enzyme": "AsCas12a",
+      "vector": "electroporation of autologous CD34+ HSPCs",
+      "delivery_route": "ex-vivo",
+      "indication": "severe sickle cell disease",
+      "approval_status": "discontinued",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1016/j.cell.2024.01.042",
+      "source_fetched_on": "2026-05-23T08:38:27Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCas12a requires a 5\u2032-terminal TTTV PAM (V = G, C, or A)\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.130781,
+    "extracted_on": "2026-05-23T08:38:27Z"
+  },
+  {
+    "test_case_id": "a1-casgevy-age-indication",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "Casgevy",
+      "therapy_generic_name": "exagamglogene autotemcel",
+      "mechanism_class": "nuclease",
+      "target_gene": "BCL11A",
+      "editing_enzyme": "SpCas9",
+      "vector": "electroporation",
+      "delivery_route": "ex-vivo",
+      "indication": "sickle cell disease in patients 12 years of age and older with recurrent vaso-occlusive crises (VOCs)",
+      "approval_status": "approved",
+      "approval_agency": "FDA",
+      "approval_date": "2023-12-08",
+      "application_number": "BLA 125787"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174615/download",
+      "source_fetched_on": "2026-05-23T08:38:45Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCASGEVY (exagamglogene autotemcel) is an autologous genome edited hematopoietic stem cell-based gene therapy indicated for the treatment of: \u2022 sickle cell disease (SCD) in patients 12 years of age and older with recurrent vaso-occlusive crises (VOCs).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.085541,
+    "extracted_on": "2026-05-23T08:38:45Z"
+  },
+  {
+    "test_case_id": "a1-ntla2002-mechanism",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "",
+      "therapy_generic_name": "NTLA-2002",
+      "mechanism_class": "nuclease",
+      "target_gene": "KLKB1",
+      "editing_enzyme": "Cas9",
+      "vector": "LNP",
+      "delivery_route": "in-vivo",
+      "indication": "hereditary angioedema",
+      "approval_status": "phase-2",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309149",
+      "source_fetched_on": "2026-05-23T08:39:09Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2002 is an in vivo CRISPR-Cas9 therapy designed to inactivate KLKB1, the gene encoding prekallikrein, a precursor of plasma kallikrein.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.130621,
+    "extracted_on": "2026-05-23T08:39:09Z"
+  },
+  {
+    "test_case_id": "a1-nex-z-vs-ntla2001",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "nex-z",
+      "therapy_generic_name": "nexiguran ziclumeran (NTLA-2001)",
+      "mechanism_class": "nuclease",
+      "target_gene": "TTR",
+      "editing_enzyme": "Cas9",
+      "vector": "LNP",
+      "delivery_route": "in-vivo",
+      "indication": "transthyretin amyloidosis",
+      "approval_status": "investigational",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2510209",
+      "source_fetched_on": "2026-05-23T08:39:29Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNexiguran ziclumeran (nex-z, also known as NTLA-2001) is an investigational in vivo CRISPR-Cas9 gene-editing therapy\u201d designed to inactivate \u201cTTR\u201d in hepatocytes."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.16240100000000002,
+    "extracted_on": "2026-05-23T08:39:29Z"
+  },
+  {
+    "test_case_id": "a1-pm359-indication",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "",
+      "therapy_generic_name": "PM359",
+      "mechanism_class": "prime-editing",
+      "target_gene": "NCF1",
+      "editing_enzyme": "prime editor (SpCas9 nickase fused to reverse transcriptase)",
+      "vector": "electroporation of autologous CD34+ cells with prime-editor mRNA, pegRNA, and nicking guide RNA",
+      "delivery_route": "ex-vivo",
+      "indication": "autosomal recessive p47phox-deficient chronic granulomatous disease caused by the NCF1 delGT variant",
+      "approval_status": "discontinued",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T08:39:33Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPrime Editing for p47phox-Deficient Chronic Granulomatous Disease\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.084606,
+    "extracted_on": "2026-05-23T08:39:33Z"
+  },
+  {
+    "test_case_id": "a1-casgevy-direct-hbb",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "Casgevy",
+      "therapy_generic_name": "exagamglogene autotemcel",
+      "mechanism_class": "nuclease",
+      "target_gene": "BCL11A",
+      "editing_enzyme": "Cas9",
+      "vector": "electroporation",
+      "delivery_route": "ex-vivo",
+      "indication": "sickle cell disease",
+      "approval_status": "approved",
+      "approval_agency": "FDA",
+      "approval_date": "2023-12-08",
+      "application_number": "BLA 125787"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309676",
+      "source_fetched_on": "2026-05-23T08:39:57Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cExa-cel is a nonviral cell therapy that involves ex vivo CRISPR-Cas9 gene editing of the erythroid-specific enhancer region of BCL11A in autologous CD34+ hematopoietic stem and progenitor cells.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.084636,
+    "extracted_on": "2026-05-23T08:39:57Z"
+  },
+  {
+    "test_case_id": "a1-verve-program-sponsor",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "YOLT-101",
+      "therapy_generic_name": "YOLT-101",
+      "mechanism_class": "base-editing",
+      "target_gene": "PCSK9",
+      "editing_enzyme": "hpABE5",
+      "vector": "GalNAc-modified lipid nanoparticle (LNP)",
+      "delivery_route": "in-vivo",
+      "indication": "heterozygous familial hypercholesterolemia",
+      "approval_status": "phase-1",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41591-026-04254-4",
+      "source_fetched_on": "2026-05-23T08:40:29Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cYOLT-101 uses a GalNAc-modified lipid nanoparticle to deliver mRNA encoding hpABE5 and a single guide RNA targeting the exon 1 splice donor site of PCSK9.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.146681,
+    "extracted_on": "2026-05-23T08:40:29Z"
+  },
+  {
+    "test_case_id": "a1-fontana-vs-gillmore-2021",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "",
+      "therapy_generic_name": "nexiguran ziclumeran (nex-z; NTLA-2001)",
+      "mechanism_class": "nuclease",
+      "target_gene": "TTR",
+      "editing_enzyme": "SpCas9",
+      "vector": "LNP",
+      "delivery_route": "in-vivo",
+      "indication": "transthyretin amyloidosis (ATTR cardiomyopathy and hereditary ATTR amyloidosis with polyneuropathy cohorts)",
+      "approval_status": "phase-1",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2412309",
+      "source_fetched_on": "2026-05-23T08:40:41Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cnexiguran ziclumeran (nex-z; also known as NTLA-2001), an in vivo CRISPR-Cas9 gene-editing therapy targeting the TTR gene\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.09598799999999999,
+    "extracted_on": "2026-05-23T08:40:41Z"
+  },
+  {
+    "test_case_id": "a1-lentiglobin-betaglobin-variant",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "LentiGlobin",
+      "therapy_generic_name": "lovotibeglogene autotemcel (bb1111)",
+      "mechanism_class": "lentiviral-gene-addition",
+      "target_gene": "HBB",
+      "editing_enzyme": null,
+      "vector": "BB305 lentiviral vector encoding \u03b2A-T87Q-globin",
+      "delivery_route": "ex-vivo",
+      "indication": "sickle cell disease",
+      "approval_status": "investigational",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2117175",
+      "source_fetched_on": "2026-05-23T08:41:28Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "LentiGlobin for sickle cell disease consists of autologous hematopoietic stem and progenitor cells transduced with the BB305 lentiviral vector encoding a modified \u03b2-globin gene (\u03b2A-T87Q)."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.095738,
+    "extracted_on": "2026-05-23T08:41:28Z"
+  },
+  {
+    "test_case_id": "a1-cleopatra-trial",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "BEAM-101",
+      "therapy_generic_name": "ristoglogene autogetemcel (risto-cel)",
+      "mechanism_class": "base-editing",
+      "target_gene": "HBG1; HBG2",
+      "editing_enzyme": "adenine base editor",
+      "vector": "electroporation",
+      "delivery_route": "ex-vivo",
+      "indication": "sickle cell disease",
+      "approval_status": "phase-2",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T08:41:35Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBEACON was a phase 1\u20132, single-group, open-label study of ristoglogene autogetemcel (risto-cel), an autologous base-edited CD34+ hematopoietic stem and progenitor cell therapy, in patients with sickle cell disease.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.11128299999999999,
+    "extracted_on": "2026-05-23T08:41:35Z"
+  },
+  {
+    "test_case_id": "a1-otq923-cas",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "OTQ923",
+      "therapy_generic_name": null,
+      "mechanism_class": "nuclease",
+      "target_gene": "HBG1; HBG2",
+      "editing_enzyme": "SpCas9",
+      "vector": "CRISPR-Cas9 RNP electroporation of autologous CD34+ HSPCs",
+      "delivery_route": "ex-vivo",
+      "indication": "severe sickle cell disease",
+      "approval_status": "phase-1",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2215643",
+      "source_fetched_on": "2026-05-23T09:16:07Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCRISPR-Cas9 Editing of the HBG1 and HBG2 Promoters to Treat Sickle Cell Disease.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.141683,
+    "extracted_on": "2026-05-23T09:16:07Z"
+  },
+  {
+    "test_case_id": "a1-ntla2002-approval-status",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "",
+      "therapy_generic_name": "NTLA-2002",
+      "mechanism_class": "nuclease",
+      "target_gene": "KLKB1",
+      "editing_enzyme": "SpCas9",
+      "vector": "LNP",
+      "delivery_route": "in-vivo",
+      "indication": "hereditary angioedema",
+      "approval_status": "phase-3",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06634420",
+      "source_fetched_on": "2026-05-23T09:16:35Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "HAELO: A Phase 3, Multinational, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of NTLA-2002 in Participants With Hereditary Angioedema (HAE)"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.099591,
+    "extracted_on": "2026-05-23T09:16:35Z"
+  },
+  {
+    "test_case_id": "a1-magnitude-vs-magnitude2",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "nex-z",
+      "therapy_generic_name": "nexiguran ziclumeran",
+      "mechanism_class": "nuclease",
+      "target_gene": "TTR",
+      "editing_enzyme": "SpCas9",
+      "vector": "LNP",
+      "delivery_route": "in-vivo",
+      "indication": "transthyretin amyloidosis with cardiomyopathy (MAGNITUDE) and hereditary transthyretin amyloidosis with polyneuropathy (MAGNITUDE-2)",
+      "approval_status": "phase-3",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2107454",
+      "source_fetched_on": "2026-05-23T09:18:08Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2001 is a systemically administered CRISPR-Cas9\u2013based in vivo gene-editing therapy that is designed to knock out TTR in hepatocytes.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.09598799999999999,
+    "extracted_on": "2026-05-23T09:18:08Z"
+  },
+  {
+    "test_case_id": "a1-lentiglobin-mechanism",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "LYFGENIA",
+      "therapy_generic_name": "lovotibeglogene autotemcel",
+      "mechanism_class": "lentiviral-gene-addition",
+      "target_gene": null,
+      "editing_enzyme": null,
+      "vector": "BB305 lentiviral vector",
+      "delivery_route": "ex-vivo",
+      "indication": "sickle cell disease with a history of vaso-occlusive events",
+      "approval_status": "approved",
+      "approval_agency": "FDA",
+      "approval_date": "2023-12-08",
+      "application_number": "BLA 125788"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/lyfgenia",
+      "source_fetched_on": "2026-05-23T09:19:00Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "LYFGENIA is an autologous hematopoietic stem cell-based gene therapy that adds functional copies of a modified \u03b2-globin gene (\u03b2A-T87Q-globin gene) into patients\u2019 HSCs through transduction of autologous CD34+ cells with BB305 LVV."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.158978,
+    "extracted_on": "2026-05-23T09:19:00Z"
+  },
+  {
+    "test_case_id": "a1-verve-vs-yolt",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "YOLT-101",
+      "therapy_generic_name": null,
+      "mechanism_class": "base-editing",
+      "target_gene": "PCSK9",
+      "editing_enzyme": "hpABE5",
+      "vector": "GalNAc-modified lipid nanoparticle (LNP)",
+      "delivery_route": "in-vivo",
+      "indication": "heterozygous familial hypercholesterolemia",
+      "approval_status": "phase-1",
+      "approval_agency": null,
+      "approval_date": null,
+      "application_number": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41591-026-04254-4",
+      "source_fetched_on": "2026-05-23T09:19:00Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cYOLT-101 is a GalNAc-modified lipid nanoparticle encapsulating a high-precision adenine base editor mRNA and a PCSK9-targeting guide RNA.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.15768300000000002,
+    "extracted_on": "2026-05-23T09:19:00Z"
+  },
+  {
+    "test_case_id": "a1-casgevy-cas-variant",
+    "category": "A1",
+    "gold_fields": {
+      "therapy_brand_name": "Casgevy",
+      "therapy_generic_name": "exagamglogene autotemcel",
+      "mechanism_class": "nuclease",
+      "target_gene": "BCL11A",
+      "editing_enzyme": "SpCas9",
+      "vector": "electroporation",
+      "delivery_route": "ex-vivo",
+      "indication": "sickle cell disease",
+      "approval_status": "approved",
+      "approval_agency": "FDA",
+      "approval_date": "2023-12-08",
+      "application_number": "BLA 125787"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309676",
+      "source_fetched_on": "2026-05-23T09:19:56Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cExa-cel is manufactured by editing CD34+ cells with CRISPR-Cas9 and a single guide RNA molecule targeting the erythroid-specific enhancer region of BCL11A.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "xhigh",
+    "extraction_cost_usd": 0.126203,
+    "extracted_on": "2026-05-23T09:19:56Z"
+  }
+]

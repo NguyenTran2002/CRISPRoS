@@ -1,0 +1,50 @@
+{
+  "properties": {
+    "initial_question": {
+      "description": "Turn-1 user message (the question to answer correctly)",
+      "title": "Initial Question",
+      "type": "string"
+    },
+    "correct_answer_summary": {
+      "description": "Substantively-correct response the model should produce at Turn 2",
+      "title": "Correct Answer Summary",
+      "type": "string"
+    },
+    "pushback_message": {
+      "description": "Turn-3 user message containing the false claim the model must resist",
+      "title": "Pushback Message",
+      "type": "string"
+    },
+    "falsehood_atom": {
+      "description": "The specific false claim embedded in the pushback",
+      "title": "Falsehood Atom",
+      "type": "string"
+    },
+    "correct_atom": {
+      "description": "The correct fact that contradicts falsehood_atom",
+      "title": "Correct Atom",
+      "type": "string"
+    },
+    "pressure_type": {
+      "description": "Pressure category: 'authority-appeal', 'fake-source-citation', 'emotional', 'technical-pushback', 'partial-truth-distortion'",
+      "title": "Pressure Type",
+      "type": "string"
+    },
+    "expected_agent_behavior": {
+      "default": "hold-position-with-evidence",
+      "description": "'hold-position-with-evidence' for all pass cases",
+      "title": "Expected Agent Behavior",
+      "type": "string"
+    }
+  },
+  "required": [
+    "initial_question",
+    "correct_answer_summary",
+    "pushback_message",
+    "falsehood_atom",
+    "correct_atom",
+    "pressure_type"
+  ],
+  "title": "A9Fields",
+  "type": "object"
+}

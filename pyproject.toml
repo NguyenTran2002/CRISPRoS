@@ -1,0 +1,89 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crispros"
+version = "0.1.0"
+description = "Open-source agentic LLM system for CRISPR therapy reasoning"
+readme = "README.md"
+requires-python = ">=3.13"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Nguyen Tran" }]
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "httpx",
+    "pydantic[email]",
+    "pydantic-settings",
+    "structlog",
+    # services/llm-gateway: OpenAI-compatible client for Fireworks AI (Kimi K2.6),
+    # PDF rasterization (pypdfium2 + Pillow) for the PDF-into-vision pipeline.
+    "openai>=1.66.0",
+    "pypdfium2>=4.30.0",
+    "Pillow>=10.0.0",
+    # Stage 3: source-brief authoring — YAML frontmatter on .md briefs.
+    "pyyaml>=6.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+    "mypy",
+    "pytest",
+    "pytest-asyncio",
+    # Stage 3: respx mocks httpx for shared/llm_client tests.
+    "respx>=0.21.0",
+    # types-PyYAML keeps mypy honest about yaml.safe_dump/load signatures.
+    "types-PyYAML>=6.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["shared*", "scripts*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+ignore_missing_imports = false
+# The dashed-directory services (`tools-deterministic`, `tools-ml`) are not
+# importable as Python packages. Inside the container the Dockerfile sets
+# WORKDIR /app/svc so flat-namespace imports (`from ncbi_client import ...`)
+# resolve. Host-side mypy needs the same hint via explicit_package_bases +
+# mypy_path; service-local tests inject sys.path the same way at runtime.
+explicit_package_bases = true
+mypy_path = ["services/tools-ml", "services/tools-deterministic"]
+# Both `services/tools-*/tests/conftest.py` files resolve to the bare module
+# name `tests.conftest` under mypy's package detection (their parent dirs
+# `tools-ml` and `tools-deterministic` contain a dash and so can't be
+# packages). The two conftests are sys.path glue, not production logic, so
+# we ask mypy to skip one of them; pytest still collects both as usual.
+exclude = ["services/tools-ml/tests/conftest\\.py$"]
+
+[[tool.mypy.overrides]]
+# torch and transformers are lazy-loaded inside services/tools-ml/esm2.py and
+# are not installed into the host .venv (CPU PyTorch is ~2 GB and lives in the
+# tools-ml container only). Skip type-stub lookup so host-side mypy stays
+# clean. See CLAUDE.md cross-platform reproducibility section.
+module = ["torch", "torch.*", "transformers", "transformers.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["services", "shared", "eval", "scripts"]
+asyncio_mode = "auto"
+markers = [
+    "slow: opt-in tests that load real ML weights or hit live external services (excluded by default)",
+]
+addopts = "-m 'not slow' --import-mode=importlib"

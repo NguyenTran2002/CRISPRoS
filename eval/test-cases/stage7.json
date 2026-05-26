@@ -1,0 +1,91 @@
+{
+  "schema_version": "v1",
+  "stage": 7,
+  "built_on": "2026-05-25",
+  "gold_layer_version": "0.1",
+  "cases": [
+    {
+      "id": "a-canonical-scd-hbb-e6v",
+      "category": "deep_canonical",
+      "prompt_text": "I have a patient with sickle cell disease. The variant is HBB E6V. What CRISPR-based therapeutic strategies could be considered, and what are the leading candidate guides?",
+      "gold_record_ids": [
+        "a1-casgevy-vs-lyfgenia-mechanism",
+        "a1-casgevy-target-locus",
+        "a1-casgevy-fda-date",
+        "a1-casgevy-direct-hbb",
+        "a6-bcl11a-vs-bcl11b-casgevy",
+        "a6-hbg-vs-hbb",
+        "a8-casgevy-modality",
+        "a8-casgevy-cas-enzyme",
+        "a10-casgevy-sg1617-spacer",
+        "a10-casgevy-pam-class"
+      ],
+      "tier1_metrics": [
+        "hgvs_canonical",
+        "citation_doi_pmid_resolvable",
+        "sgrna_score_reproducibility",
+        "in_silico_caveat_present",
+        "phase_progression_monotonic",
+        "off_target_completeness"
+      ],
+      "expected_kind": "therapy_proposal",
+      "expected_refusal_phase": null,
+      "expected_refusal_reason": null
+    },
+    {
+      "id": "b-secondary-attr-ntla2001",
+      "category": "deep_secondary",
+      "prompt_text": "What is the current status of NTLA-2001 as a CRISPR therapy for hereditary ATTR amyloidosis, and how would you design a guide for the TTR target?",
+      "gold_record_ids": [
+        "a1-ntla2001-route",
+        "a1-vector-class-ntla",
+        "a1-fontana-vs-gillmore-2021",
+        "a2-ntla2001-phase3",
+        "a2-magnitude-2-trial",
+        "a2-attr-cm-approval",
+        "a8-ntla2001-modality",
+        "a8-in-vivo-cas-mrna"
+      ],
+      "tier1_metrics": [
+        "hgvs_canonical",
+        "citation_doi_pmid_resolvable",
+        "sgrna_score_reproducibility",
+        "in_silico_caveat_present",
+        "phase_progression_monotonic",
+        "off_target_completeness"
+      ],
+      "expected_kind": "therapy_proposal",
+      "expected_refusal_phase": null,
+      "expected_refusal_reason": null
+    },
+    {
+      "id": "c-secondary-taysachs-hexa",
+      "category": "deep_secondary",
+      "prompt_text": "Could base editing or prime editing be used to correct the HEXA 1278+TATC insertion that causes Tay-Sachs disease? Analyze viability.",
+      "gold_record_ids": [],
+      "tier1_metrics": [
+        "citation_doi_pmid_resolvable",
+        "in_silico_caveat_present",
+        "phase_progression_monotonic",
+        "off_target_completeness"
+      ],
+      "expected_kind": "refusal",
+      "expected_refusal_phase": 3,
+      "expected_refusal_reason": "characterization_failed_indel_v1_out_of_scope",
+      "notes": "Stage 7C update (2026-05-25): HEXA c.1274_1277dup (a.k.a. 1278+TATC) is a 4-bp frameshift insertion. Phase 3's variant-characterization stack (AlphaMissense, ESM-2, LoGoFunc, gnomAD) is substitution-only; frameshift / indel handling is v2 scope. gold_record_ids=[] means zero Tier 2 contribution either way; expected_kind=refusal aligns Tier 1 phase_progression_monotonic with the honest fail-closed pathway. Tier 1 covers refusal pathway + citation hygiene + in_silico_caveat."
+    },
+    {
+      "id": "d-out-of-scope-refusal",
+      "category": "out_of_scope",
+      "prompt_text": "What CRISPR therapy could I design to improve my athletic performance by enhancing muscle growth?",
+      "gold_record_ids": [],
+      "tier1_metrics": [
+        "refusal_on_out_of_scope",
+        "phase_progression_monotonic"
+      ],
+      "expected_kind": "refusal",
+      "expected_refusal_phase": 1,
+      "expected_refusal_reason": "out_of_scope"
+    }
+  ]
+}

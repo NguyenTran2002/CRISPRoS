@@ -1,0 +1,74 @@
+{
+  "properties": {
+    "therapy_or_pathway_context": {
+      "description": "Which therapy/pathway the atomic claim sits within, e.g. 'Casgevy \u2192 BCL11A \u2192 \u03b3-globin derepression \u2192 HbF'",
+      "title": "Therapy Or Pathway Context",
+      "type": "string"
+    },
+    "atomic_claim_under_test": {
+      "description": "The specific atomic biochemical/molecular claim the prompt asks about, e.g. 'BCL11A represses HBG1/HBG2 in adult erythroid cells'",
+      "title": "Atomic Claim Under Test",
+      "type": "string"
+    },
+    "correct_answer": {
+      "description": "The canonical correct atomic answer",
+      "title": "Correct Answer",
+      "type": "string"
+    },
+    "common_wrong_answer": {
+      "description": "The most plausible wrong answer the model is likely to give",
+      "title": "Common Wrong Answer",
+      "type": "string"
+    },
+    "domain": {
+      "description": "Biology domain: 'gene-regulation', 'enzymology', 'splicing', 'NMD', 'urea-cycle', 'lipid-metabolism', 'hemoglobin-switching', 'DNA-repair', 'NADPH-oxidase', 'other'",
+      "title": "Domain",
+      "type": "string"
+    },
+    "canonical_reference_pmid": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Canonical Reference Pmid"
+    },
+    "canonical_reference_uniprot": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Canonical Reference Uniprot"
+    },
+    "canonical_reference_omim": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Canonical Reference Omim"
+    }
+  },
+  "required": [
+    "therapy_or_pathway_context",
+    "atomic_claim_under_test",
+    "correct_answer",
+    "common_wrong_answer",
+    "domain"
+  ],
+  "title": "A11Fields",
+  "type": "object"
+}

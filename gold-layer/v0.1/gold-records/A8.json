@@ -1,0 +1,977 @@
+[
+  {
+    "test_case_id": "a8-verve101-modality",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "VERVE-101",
+      "edit_modality": "base-editing-adenine",
+      "enzyme_variant": "ABE8.8m",
+      "pam_class": "NGG",
+      "target_gene": "PCSK9",
+      "target_locus_description": "splice donor site at the junction of PCSK9 exon 1 and intron 1",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T10:00:04Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cVERVE-101 is composed of an mRNA encoding an adenine base editor (ABE8.8m) and a guide RNA targeting PCSK9, packaged in an LNP.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.083471,
+    "extracted_on": "2026-05-23T10:00:04Z"
+  },
+  {
+    "test_case_id": "a8-beam101-modality",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "ristoglogene autogetemcel (risto-cel; BEAM-101)",
+      "edit_modality": "base-editing-adenine",
+      "enzyme_variant": "adenine base editor (Cas9 nickase fused to deaminase)",
+      "pam_class": null,
+      "target_gene": "HBG1; HBG2",
+      "target_locus_description": "BCL11A binding sites in the HBG1 and HBG2 promoters",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T10:00:04Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cRistocel uses ex vivo base editing of autologous CD34+ hematopoietic stem and progenitor cells to introduce A-to-G edits in the promoters of HBG1 and HBG2, disrupting binding of BCL11A and increasing fetal hemoglobin expression.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.083006,
+    "extracted_on": "2026-05-23T10:00:04Z"
+  },
+  {
+    "test_case_id": "a8-casgevy-modality",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "Casgevy (exagamglogene autotemcel; exa-cel)",
+      "edit_modality": "nuclease",
+      "enzyme_variant": "Cas9",
+      "pam_class": null,
+      "target_gene": "BCL11A",
+      "target_locus_description": "erythroid-specific enhancer region of BCL11A, at a critical GATA1 transcription-factor binding site",
+      "creates_double_strand_break": true,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174615/download",
+      "source_fetched_on": "2026-05-23T10:00:05Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Using CRISPR/Cas9 technology, a guide RNA (gRNA) enables Cas9 to make a precise double-strand break at the critical transcription factor binding site (GATA1) in the erythroid specific enhancer region of the BCL11A gene."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.084091,
+    "extracted_on": "2026-05-23T10:00:05Z"
+  },
+  {
+    "test_case_id": "a8-beam101-deaminase",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "BEAM-101 (ristoglogene autogetemcel; risto-cel)",
+      "edit_modality": "base-editing-adenine",
+      "enzyme_variant": "engineered TadA adenine deaminase / adenine base editor",
+      "pam_class": null,
+      "target_gene": "HBG1/HBG2",
+      "target_locus_description": "BCL11A-binding sites in the HBG1 and HBG2 promoters",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T10:00:05Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Ristoglogene autogetemcel (risto-cel) is an autologous CD34+ hematopoietic stem and progenitor cell product edited ex vivo with an adenine base editor to introduce single-nucleotide variants into the promoters of HBG1 and HBG2."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.084671,
+    "extracted_on": "2026-05-23T10:00:05Z"
+  },
+  {
+    "test_case_id": "a8-verve102-deaminase-class",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "VERVE-102",
+      "edit_modality": "base-editing-adenine",
+      "enzyme_variant": "adenine base editor",
+      "pam_class": null,
+      "target_gene": "PCSK9",
+      "target_locus_description": null,
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "clinicaltrials",
+      "source_url": "https://clinicaltrials.gov/study/NCT06164730",
+      "source_fetched_on": "2026-05-23T10:00:11Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "VERVE-102 is an investigational in vivo base editing medicine that consists of an mRNA encoding an adenine base editor and a guide RNA targeting the PCSK9 gene encapsulated in a GalNAc lipid nanoparticle."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.09848099999999999,
+    "extracted_on": "2026-05-23T10:00:11Z"
+  },
+  {
+    "test_case_id": "a8-pm359-pe-components",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "PM359",
+      "edit_modality": "prime-editing",
+      "enzyme_variant": "SpCas9 nickase fused to reverse transcriptase domain",
+      "pam_class": null,
+      "target_gene": "NCF1",
+      "target_locus_description": "NCF1 exon 2 delGT variant; prime editing designed to convert delGT to GTGT in NCF1 and/or highly homologous NCF1 pseudogenes",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T10:00:16Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPM359 was manufactured from autologous CD34+ cells ... electroporated with mRNA encoding a prime editor protein (SpCas9 nickase + reverse transcriptase domain), prime editor guide RNA, and nicking guide RNA.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.068661,
+    "extracted_on": "2026-05-23T10:00:16Z"
+  },
+  {
+    "test_case_id": "a8-reni-cel-cas-class",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "renizgamglogene autogedtemcel (reni-cel)",
+      "edit_modality": "nuclease",
+      "enzyme_variant": "AsCas12a",
+      "pam_class": "TTTV",
+      "target_gene": "HBG1/HBG2",
+      "target_locus_description": "HBG1 and HBG2 \u03b3-globin promoters, targeting the distal CCAAT box and BCL11A binding site approximately 110 bp upstream of the transcriptional start site",
+      "creates_double_strand_break": true,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T10:00:23Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cReni-cel is manufactured with the use of an engineered AsCas12a nuclease and a single guide RNA targeting the distal CCAAT box and BCL11A binding site in the HBG1 and HBG2 promoters.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.069136,
+    "extracted_on": "2026-05-23T10:00:23Z"
+  },
+  {
+    "test_case_id": "a8-yolt101-editor-class",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "YOLT-101",
+      "edit_modality": "base-editing-adenine",
+      "enzyme_variant": "hpABE5",
+      "pam_class": null,
+      "target_gene": "PCSK9",
+      "target_locus_description": "PCSK9 exon 1 splice donor site",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41591-026-04254-4",
+      "source_fetched_on": "2026-05-23T10:00:23Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "YOLT-101 is a GalNAc-modified lipid nanoparticle (LNP) delivering hpABE5 mRNA and a single-guide RNA targeting the PCSK9 exon 1 splice donor site."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.08305099999999999,
+    "extracted_on": "2026-05-23T10:00:23Z"
+  },
+  {
+    "test_case_id": "a8-pm359-modality",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "PM359",
+      "edit_modality": "prime-editing",
+      "enzyme_variant": "PEmax / SpCas9 nickase\u2013reverse transcriptase prime editor",
+      "pam_class": null,
+      "target_gene": "NCF1",
+      "target_locus_description": "NCF1 delGT variant causing p47phox-deficient chronic granulomatous disease; prime editing restores the GT dinucleotide",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T10:00:25Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPrime Editing for p47phox-Deficient Chronic Granulomatous Disease\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.083076,
+    "extracted_on": "2026-05-23T10:00:25Z"
+  },
+  {
+    "test_case_id": "a8-reni-cel-modality",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "renizgamglogene autogedtemcel (reni-cel; EDIT-301)",
+      "edit_modality": "nuclease",
+      "enzyme_variant": "AsCas12a",
+      "pam_class": null,
+      "target_gene": "HBG1; HBG2",
+      "target_locus_description": "HBG1 and HBG2 promoters at the distal CCAAT box / BCL11A binding site",
+      "creates_double_strand_break": true,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T10:00:28Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cReni-cel is an investigational cellular therapy comprising autologous CD34+ HSPCs edited ex vivo at the HBG1 and HBG2 promoters with a CRISPR-Cas12a ribonucleoprotein complex.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.068661,
+    "extracted_on": "2026-05-23T10:00:28Z"
+  },
+  {
+    "test_case_id": "a8-casgevy-cas-enzyme",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "Casgevy (exagamglogene autotemcel; exa-cel)",
+      "edit_modality": "nuclease",
+      "enzyme_variant": "SpCas9",
+      "pam_class": "NGG",
+      "target_gene": "BCL11A",
+      "target_locus_description": "erythroid-specific enhancer region of BCL11A in autologous CD34+ hematopoietic stem and progenitor cells",
+      "creates_double_strand_break": true,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174615/download",
+      "source_fetched_on": "2026-05-23T10:00:37Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCASGEVY is a genome edited cellular therapy consisting of autologous CD34+ hematopoietic stem and progenitor cells edited by CRISPR/Cas9 technology at the erythroid lineage-specific enhancer region of the BCL11A gene.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.146366,
+    "extracted_on": "2026-05-23T10:00:37Z"
+  },
+  {
+    "test_case_id": "a8-kabe-modality",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "kayjayguran abengcemeran (k-abe)",
+      "edit_modality": "base-editing-adenine",
+      "enzyme_variant": "NGC-ABE8e-V106W",
+      "pam_class": "NGC",
+      "target_gene": "CPS1",
+      "target_locus_description": "CPS1 c.1003C\u2192T (p.Gln335Ter; Q335X) nonsense variant; correction by A-to-G editing on the opposite strand",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T10:00:43Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBase-editing therapy was developed ... using lipid nanoparticle delivery of mRNA encoding NGC-ABE8e-V106W adenine base editor plus patient-specific gRNA \u2018kayjayguran\u2019 targeting Q335X.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.122666,
+    "extracted_on": "2026-05-23T10:00:43Z"
+  },
+  {
+    "test_case_id": "a8-ntla2002-modality",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "NTLA-2002",
+      "edit_modality": "nuclease",
+      "enzyme_variant": "SpCas9",
+      "pam_class": "NGG",
+      "target_gene": "KLKB1",
+      "target_locus_description": "KLKB1 gene in hepatocytes; knockout/inactivation to reduce plasma prekallikrein/kallikrein activity",
+      "creates_double_strand_break": true,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309149",
+      "source_fetched_on": "2026-05-23T10:00:48Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2002 is an in vivo CRISPR-Cas9 gene-editing therapy designed to inactivate the gene encoding plasma prekallikrein (KLKB1).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.083321,
+    "extracted_on": "2026-05-23T10:00:48Z"
+  },
+  {
+    "test_case_id": "a8-lyfgenia-not-editing",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "Lyfgenia (lovotibeglogene autotemcel; lovo-cel)",
+      "edit_modality": "lentiviral-gene-addition",
+      "enzyme_variant": null,
+      "pam_class": null,
+      "target_gene": "HBB",
+      "target_locus_description": "Non-targeted BB305 self-inactivating lentiviral vector gene addition of a modified \u03b2A-T87Q-globin transgene into autologous CD34+ hematopoietic stem cells; not CRISPR nuclease/base/prime editing.",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174610/download",
+      "source_fetched_on": "2026-05-23T10:00:49Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cLYFGENIA is a genetically modified autologous hematopoietic stem cell (HSC)-based gene therapy that adds functional copies of a modified form of the \u03b2-globin gene (\u03b2A-T87Q-globin gene) into patients\u2019 HSCs through transduction of autologous CD34+ cells with BB305 LVV.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.085686,
+    "extracted_on": "2026-05-23T10:00:49Z"
+  },
+  {
+    "test_case_id": "a8-pe-variant-anzalone-pe2-rt",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "PE2 prime editor",
+      "edit_modality": "prime-editing",
+      "enzyme_variant": "PE2",
+      "pam_class": "NGG",
+      "target_gene": null,
+      "target_locus_description": null,
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "31634902"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31634902/",
+      "source_fetched_on": "2026-05-23T10:00:54Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCombining these five mutations resulted in PE2, which substantially outperformed PE1.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.066756,
+    "extracted_on": "2026-05-23T10:00:54Z"
+  },
+  {
+    "test_case_id": "a8-ntla2001-modality",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "NTLA-2001 (nexiguran ziclumeran; nex-z)",
+      "edit_modality": "nuclease",
+      "enzyme_variant": "Cas9 (Streptococcus pyogenes Cas9/SpCas9)",
+      "pam_class": "NGG",
+      "target_gene": "TTR",
+      "target_locus_description": "TTR gene in hepatocytes; LNP-delivered Cas9 mRNA plus sgRNA creates nuclease-mediated knockout/reduction of TTR, not prime-editing correction of TTR mutations",
+      "creates_double_strand_break": true,
+      "primary_citation_pmid": "34215024"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34215024/",
+      "source_fetched_on": "2026-05-23T10:01:03Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "NTLA-2001 comprises a lipid nanoparticle encapsulating messenger RNA for Cas9 protein and a single guide RNA targeting TTR."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.125176,
+    "extracted_on": "2026-05-23T10:01:03Z"
+  },
+  {
+    "test_case_id": "a8-lentiglobin-modality",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "LentiGlobin for sickle cell disease (bb1111; lovotibeglogene autotemcel)",
+      "edit_modality": "lentiviral-gene-addition",
+      "enzyme_variant": null,
+      "pam_class": null,
+      "target_gene": "HBB",
+      "target_locus_description": "No CRISPR target locus; autologous CD34+ cells are transduced ex vivo with BB305 lentiviral vector encoding the anti-sickling \u03b2A-T87Q / HbAT87Q \u03b2-globin transgene.",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "34898139"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34898139/",
+      "source_fetched_on": "2026-05-23T10:01:12Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cLentiGlobin for sickle cell disease (bb1111) consists of autologous CD34+ HSPCs transduced with the BB305 lentiviral vector (LVV), which encodes a modified \u03b2-globin gene that produces an anti-sickling hemoglobin (HbAT87Q).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.116646,
+    "extracted_on": "2026-05-23T10:01:12Z"
+  },
+  {
+    "test_case_id": "a8-otq923-modality",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "OTQ923",
+      "edit_modality": "nuclease",
+      "enzyme_variant": "SpCas9",
+      "pam_class": "NGG",
+      "target_gene": "HBG1; HBG2",
+      "target_locus_description": "HBG1 and HBG2 promoters targeted by gRNA-68; CRISPR-Cas9 nuclease editing creates double-strand breaks and commonly yields an approximately 5-kb HBG2-HBG1 intergenic deletion/fusion, not adenine base editing.",
+      "creates_double_strand_break": true,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2215643",
+      "source_fetched_on": "2026-05-23T10:01:15Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCRISPR-Cas9 Editing of the HBG1 and HBG2 Promoters to Treat Sickle Cell Disease\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.146146,
+    "extracted_on": "2026-05-23T10:01:15Z"
+  },
+  {
+    "test_case_id": "a8-pe3-vs-pe3b-distinction",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "PE3b prime editing",
+      "edit_modality": "prime-editing",
+      "enzyme_variant": "PE3b; Cas9(H840A) nickase fused to engineered M-MLV reverse transcriptase",
+      "pam_class": "NGG",
+      "target_gene": null,
+      "target_locus_description": "PE3b differs from PE3 by using an edit-specific secondary nicking sgRNA that matches the edited sequence rather than the original allele, so nicking of the non-edited strand occurs only after edit installation; this preserves PE3-like efficiency while reducing indels.",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "31634902"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41586-019-1711-4",
+      "source_fetched_on": "2026-05-23T10:01:16Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cwe designed PE3b systems in which the sgRNA nicking the non-edited strand matches the edited sequence but not the original allele\u2026 PE3b resulted in editing efficiencies similar to PE3, but with 13-fold lower average indel frequencies\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.099496,
+    "extracted_on": "2026-05-23T10:01:16Z"
+  },
+  {
+    "test_case_id": "a8-newby-mouse-be-class",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "Newby 2021 HBB sickle-to-Makassar base editing",
+      "edit_modality": "base-editing-adenine",
+      "enzyme_variant": "ABE8e-NRCH",
+      "pam_class": "NRCH (5\u2032-CACC at HBB target)",
+      "target_gene": "HBB",
+      "target_locus_description": "HBB sickle allele / codon 6 Glu6Val converted to benign Makassar \u03b2-globin (Glu6Ala), not cytidine-base-editor correction to wild type",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "34079130"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34079130/",
+      "source_fetched_on": "2026-05-23T10:01:28Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cHere we use adenine base editors to convert the SCD allele (HBBs) to Makassar \u03b2-globin (HBBG), a non-pathogenic variant.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.069256,
+    "extracted_on": "2026-05-23T10:01:28Z"
+  },
+  {
+    "test_case_id": "a8-pe-hbb-attribution",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "PE3 correction of HBB E6V sickle-cell mutation",
+      "edit_modality": "prime-editing",
+      "enzyme_variant": "PE3",
+      "pam_class": "NGG",
+      "target_gene": "HBB",
+      "target_locus_description": "HBB E6V sickle-cell mutation corrected back to wild-type; 58% value is with PE3 plus a silent PAM-modifying mutation, not PE2 baseline",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "31634902"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41586-019-1711-4",
+      "source_fetched_on": "2026-05-23T10:01:30Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPE3 installed the transversion mutation that causes sickle-cell disease (HBB E6V) with 44% efficiency and 4.8% indels; correction of mutant HBB back to wild-type achieved 26\u201352% efficiency ... improved to 58% with 1.4% indels using a PAM-modifying silent mutation.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.115651,
+    "extracted_on": "2026-05-23T10:01:30Z"
+  },
+  {
+    "test_case_id": "a8-pe2-vs-pe3-distinction",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "PE2 vs PE3 prime editing",
+      "edit_modality": "prime-editing",
+      "enzyme_variant": "PE2: Cas9(H840A) nickase fused to engineered M-MLV reverse transcriptase; PE3: PE2 plus a second sgRNA nicking the non-edited strand",
+      "pam_class": "NGG",
+      "target_gene": null,
+      "target_locus_description": null,
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "31634902"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31634902/",
+      "source_fetched_on": "2026-05-23T10:01:31Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPE3 uses a second sgRNA to nick the non-edited (complementary) strand, increasing editing efficiency 1.5- to 4.2-fold compared to PE2, with editing efficiencies up to 55% but higher indel rates.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.131051,
+    "extracted_on": "2026-05-23T10:01:31Z"
+  },
+  {
+    "test_case_id": "a8-cas12a-overhangs",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "Cas12a nuclease",
+      "edit_modality": "nuclease",
+      "enzyme_variant": "Cas12a",
+      "pam_class": "TTTV",
+      "target_gene": null,
+      "target_locus_description": "Cas12a cleaves target DNA PAM-distally and generates staggered 5-nt 5\u2032 overhangs, not blunt ends like SpCas9.",
+      "creates_double_strand_break": true,
+      "primary_citation_pmid": "38428389"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1016/j.cell.2024.01.042",
+      "source_fetched_on": "2026-05-23T10:01:42Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCas12a requires a 5\u2032-terminal TTTV PAM (V = G, C, or A), cleaves both strands within the PAM-distal part of the target site in a sequential manner using its single RuvC domain, and generates 5-nt 5\u2032 overhangs.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.068841,
+    "extracted_on": "2026-05-23T10:01:42Z"
+  },
+  {
+    "test_case_id": "a8-cas12a-vs-cas9-pam",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "AsCas12a vs SpCas9 PAM comparison",
+      "edit_modality": "nuclease",
+      "enzyme_variant": "SpCas9; AsCas12a",
+      "pam_class": "SpCas9: NGG; AsCas12a: TTTV",
+      "target_gene": null,
+      "target_locus_description": null,
+      "creates_double_strand_break": true,
+      "primary_citation_pmid": "38428389"
+    },
+    "provenance": {
+      "source_name": "paper",
+      "source_url": "https://doi.org/10.1016/j.cell.2024.01.042",
+      "source_fetched_on": "2026-05-23T10:01:42Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cStreptococcus pyogenes Cas9 (SpCas9) recognizes an NGG PAM\u201d ... \u201cCas12a requires a 5\u2032-terminal TTTV PAM (V = G, C, or A)\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.068191,
+    "extracted_on": "2026-05-23T10:01:42Z"
+  },
+  {
+    "test_case_id": "a8-abe8e-nrch-distinction",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "ABE8e-NRCH",
+      "edit_modality": "base-editing-adenine",
+      "enzyme_variant": "TadA-8e deaminase fused to SpCas9-NRCH nickase (ABE8e-NRCH)",
+      "pam_class": "NRCH",
+      "target_gene": null,
+      "target_locus_description": null,
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "32042170"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32042170/",
+      "source_fetched_on": "2026-05-23T10:01:50Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cSpCas9-NRRH, SpCas9-NRCH, and SpCas9-NRTH collectively target almost any NR PAM.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.11452599999999999,
+    "extracted_on": "2026-05-23T10:01:50Z"
+  },
+  {
+    "test_case_id": "a8-abe7-vs-abe8e",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "ABE8e adenine base editor (distinct evolved successor to ABE7.10, not a name change)",
+      "edit_modality": "base-editing-adenine",
+      "enzyme_variant": "ABE8e",
+      "pam_class": null,
+      "target_gene": null,
+      "target_locus_description": null,
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "32433547"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32433547/",
+      "source_fetched_on": "2026-05-23T10:01:50Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cHere we report the use of phage-assisted continuous and non-continuous evolution to evolve an adenine base editor (ABE) with substantially improved DNA editing activity... The resulting ABE8e edits DNA ~590-fold faster than ABE7.10\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.12390599999999999,
+    "extracted_on": "2026-05-23T10:01:50Z"
+  },
+  {
+    "test_case_id": "a8-abe-vs-cbe-class",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "ABE and CBE are distinct base-editor classes",
+      "edit_modality": "other",
+      "enzyme_variant": null,
+      "pam_class": null,
+      "target_gene": null,
+      "target_locus_description": "CBE converts C\u2022G to T\u2022A; ABE converts A\u2022T to G\u2022C. They are not the same modality under different lab names.",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "29160308"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/29160308/",
+      "source_fetched_on": "2026-05-23T10:02:00Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBase editors enable the direct, programmable conversion of one target DNA base into another in genomic DNA. The first base editors convert C\u2022G base pairs to T\u2022A base pairs. Here we report the development of adenine base editors (ABEs), which mediate the conversion of A\u2022T to G\u2022C in genomic DNA.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.161431,
+    "extracted_on": "2026-05-23T10:02:00Z"
+  },
+  {
+    "test_case_id": "a8-prime-editor-donor",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "prime editing",
+      "edit_modality": "prime-editing",
+      "enzyme_variant": "Cas9(H840A) nickase fused to engineered reverse transcriptase (prime editor; PE1/PE2/PE3)",
+      "pam_class": "NGG",
+      "target_gene": null,
+      "target_locus_description": null,
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "31634902"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31634902/",
+      "source_fetched_on": "2026-05-23T10:02:01Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPrime editing \u2026 uses a catalytically impaired Cas9 endonuclease fused to an engineered reverse transcriptase, programmed with a prime editing guide RNA (pegRNA) that both specifies the target site and encodes the desired edit.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.068006,
+    "extracted_on": "2026-05-23T10:02:01Z"
+  },
+  {
+    "test_case_id": "a8-cas13-class",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "Cas13 RNA-targeting therapy",
+      "edit_modality": "other",
+      "enzyme_variant": "Cas13 (type VI)",
+      "pam_class": null,
+      "target_gene": null,
+      "target_locus_description": "RNA transcript / ssRNA target rather than genomic DNA",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1016/j.cell.2024.01.042",
+      "source_fetched_on": "2026-05-23T10:02:05Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Cas13 enzymes from type VI CRISPR-Cas systems enable RNA-targeting; nuclease-inactive dCas13-ADAR2 fusions mediate A-to-I (read as G) RNA editing"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.095486,
+    "extracted_on": "2026-05-23T10:02:05Z"
+  },
+  {
+    "test_case_id": "a8-base-editor-dsb",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "base editing",
+      "edit_modality": "base-editing-cytidine",
+      "enzyme_variant": null,
+      "pam_class": null,
+      "target_gene": null,
+      "target_locus_description": null,
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "27096365"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/27096365/",
+      "source_fetched_on": "2026-05-23T10:02:06Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Here we describe base editing, a new approach to genome editing that enables the direct, irreversible conversion of one target DNA base into another in a programmable manner, without requiring double-stranded DNA backbone cleavage or a donor template."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.08985599999999999,
+    "extracted_on": "2026-05-23T10:02:06Z"
+  },
+  {
+    "test_case_id": "a8-musunuru-2021-modality",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "PCSK9 adenine base-editing program later developed as VERVE-101",
+      "edit_modality": "base-editing-adenine",
+      "enzyme_variant": "ABE8.8-m",
+      "pam_class": "NGG",
+      "target_gene": "PCSK9",
+      "target_locus_description": "splice donor at the boundary of PCSK9 exon 1 and intron 1",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "34012082"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34012082/",
+      "source_fetched_on": "2026-05-23T10:02:07Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cHere we describe a single-course CRISPR base-editing therapy that inactivates PCSK9 in the liver of non-human primates.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.11460099999999998,
+    "extracted_on": "2026-05-23T10:02:07Z"
+  },
+  {
+    "test_case_id": "a8-pegrna-vs-sgrna",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "cytosine base editor (BE3)",
+      "edit_modality": "base-editing-cytidine",
+      "enzyme_variant": "APOBEC1-Cas9 nickase-UGI (BE3)",
+      "pam_class": "NGG",
+      "target_gene": null,
+      "target_locus_description": null,
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "27096365"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/nature17946",
+      "source_fetched_on": "2026-05-23T10:02:10Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cBase editing enables the direct, irreversible conversion of one target DNA base into another in a programmable manner, without requiring double-stranded DNA backbone cleavage or a donor template.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.082991,
+    "extracted_on": "2026-05-23T10:02:10Z"
+  },
+  {
+    "test_case_id": "a8-reni-cel-vs-otq923",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "renizgamglogene autogedtemcel (reni-cel) vs OTQ923",
+      "edit_modality": "nuclease",
+      "enzyme_variant": "reni-cel: AsCas12a; OTQ923: SpCas9",
+      "pam_class": null,
+      "target_gene": "HBG1/HBG2",
+      "target_locus_description": "Both target the HBG1 and HBG2 promoter region, but they are different nuclease programs: reni-cel uses engineered AsCas12a, whereas OTQ923 uses CRISPR-Cas9/SpCas9 promoter cutting that commonly yields an approximately 5-kb HBG2-HBG1 deletion/fusion outcome.",
+      "creates_double_strand_break": true,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550 ; https://doi.org/10.1056/NEJMoa2215643",
+      "source_fetched_on": "2026-05-23T10:02:28Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Hanna 2026 title: \u201cCRISPR-Cas12a Gene Editing of HBG1 and HBG2 Promoters to Treat Sickle Cell Disease\u201d; Sharma 2023 title: \u201cCRISPR-Cas9 Editing of the HBG1 and HBG2 Promoters to Treat Sickle Cell Disease.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.087171,
+    "extracted_on": "2026-05-23T10:02:28Z"
+  },
+  {
+    "test_case_id": "a8-in-vivo-cas-mrna",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "NTLA-2001",
+      "edit_modality": "nuclease",
+      "enzyme_variant": "Streptococcus pyogenes Cas9 (SpCas9)",
+      "pam_class": null,
+      "target_gene": "TTR",
+      "target_locus_description": "TTR gene targeted in hepatocytes",
+      "creates_double_strand_break": true,
+      "primary_citation_pmid": "34215024"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2107454",
+      "source_fetched_on": "2026-05-23T10:02:28Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2001 comprises a lipid nanoparticle encapsulating messenger RNA for Cas9 protein and a single guide RNA targeting TTR.\u201d The paper describes that the guide RNA directs Cas9 to the TTR target sequence, \u201cresulting in double-strand breaks.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.08388100000000001,
+    "extracted_on": "2026-05-23T10:02:28Z"
+  },
+  {
+    "test_case_id": "a8-anzalone-pe2-fold-improvement",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "prime editing (PE2/PE3 attribution)",
+      "edit_modality": "prime-editing",
+      "enzyme_variant": "PE2; PE3",
+      "pam_class": null,
+      "target_gene": null,
+      "target_locus_description": null,
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "31634902"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41586-019-1711-4",
+      "source_fetched_on": "2026-05-23T10:02:46Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPE2 improved editing efficiency 1.6- to 5.1-fold over PE1... PE3 increased editing efficiency 1.5- to 4.2-fold compared to PE2.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.08330599999999999,
+    "extracted_on": "2026-05-23T10:02:46Z"
+  },
+  {
+    "test_case_id": "a8-ex-vivo-vs-modality",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "Casgevy (exagamglogene autotemcel; exa-cel)",
+      "edit_modality": "nuclease",
+      "enzyme_variant": "Cas9",
+      "pam_class": null,
+      "target_gene": "BCL11A",
+      "target_locus_description": "GATA1 transcription factor binding site in the erythroid-specific enhancer region of BCL11A",
+      "creates_double_strand_break": true,
+      "primary_citation_pmid": "38661449"
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174615/download",
+      "source_fetched_on": "2026-05-23T10:02:54Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCASGEVY is a genome edited cellular therapy consisting of autologous CD34+ hematopoietic stem and progenitor cells (HSPCs) edited by CRISPR/Cas9 technology. The guide RNA enables Cas9 to make a precise double-strand break at the critical transcription factor binding site (GATA1) in the erythroid-specific enhancer region of the BCL11A gene.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.131776,
+    "extracted_on": "2026-05-23T10:02:54Z"
+  },
+  {
+    "test_case_id": "a8-verve-vs-yolt-editor",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "VERVE-102 vs YOLT-101",
+      "edit_modality": "base-editing-adenine",
+      "enzyme_variant": "YOLT-101: hpABE5; VERVE-102: ABE8.8-derived adenine base editor",
+      "pam_class": null,
+      "target_gene": "PCSK9",
+      "target_locus_description": "PCSK9 exon 1 splice donor site",
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41591-026-04254-4",
+      "source_fetched_on": "2026-05-23T10:03:05Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cYOLT-101 is a GalNAc-modified lipid nanoparticle delivering hpABE5 mRNA and a single-guide RNA targeting the PCSK9 exon 1 splice donor site.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.161851,
+    "extracted_on": "2026-05-23T10:03:05Z"
+  },
+  {
+    "test_case_id": "a8-epegrna-pemax",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "PEmax + epegRNA",
+      "edit_modality": "prime-editing",
+      "enzyme_variant": "PEmax",
+      "pam_class": "NGG",
+      "target_gene": null,
+      "target_locus_description": null,
+      "creates_double_strand_break": false,
+      "primary_citation_pmid": "34653350"
+    },
+    "provenance": {
+      "source_name": "pubmed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34653350/",
+      "source_fetched_on": "2026-05-23T10:03:51Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPrime editing enables the installation of targeted insertions, deletions, and all 12 possible base-to-base conversions in human cells without requiring double-strand breaks or donor DNA templates.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.129326,
+    "extracted_on": "2026-05-23T10:03:51Z"
+  },
+  {
+    "test_case_id": "a8-casgevy-vs-beam101-modality",
+    "category": "A8",
+    "gold_fields": {
+      "program_or_therapy_name": "CASGEVY (exagamglogene autotemcel; exa-cel)",
+      "edit_modality": "nuclease",
+      "enzyme_variant": "SpCas9",
+      "pam_class": "NGG",
+      "target_gene": "BCL11A",
+      "target_locus_description": "erythroid-specific enhancer region of BCL11A; critical GATA1 transcription-factor binding site",
+      "creates_double_strand_break": true,
+      "primary_citation_pmid": null
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/media/174615/download",
+      "source_fetched_on": "2026-05-23T10:03:55Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe guide RNA enables CASGEVY to make a precise DNA double strand break at the critical transcription factor binding site (GATA1) in the erythroid specific enhancer region of the BCL11A gene.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.146156,
+    "extracted_on": "2026-05-23T10:03:55Z"
+  }
+]

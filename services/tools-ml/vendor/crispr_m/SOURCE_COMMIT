@@ -1,0 +1,28 @@
+CRISPR-M provenance note
+========================
+
+Upstream:         https://github.com/lyotvincent/CRISPR-M
+Pinned commit:    6ade4696e287c155deaf549c1d3ad9f9476519e5  (2024-01-22)
+Upstream license: MIT (LICENSE file present at root of upstream repo)
+Data used:        datasets/CIRCLE(mismatch&insertion&deletion)/CIRCLE_seq_data.zip
+                  ~584K rows, ~7K positives across 10 sgRNAs.
+
+CRISPRoS posture (Path B - independent reimplementation)
+--------------------------------------------------------
+The upstream repo is the source of the TRAINING DATA only. CRISPRoS does
+not vendor any upstream code. The CRISPR-M architecture in this repo is
+an independent PyTorch reimplementation of the published CRISPR-M
+multi-view CNN+BiLSTM topology (Sun, Liu et al.) - see
+`training/ml-weights/PATCHES.md` and `services/tools-ml/crispr_m.py`.
+
+Weights status
+--------------
+weights.pt in this directory is REAL trained weights produced by
+`training/ml-weights/scripts/train_crispr_m.py` on an RTX 5090 (Windows,
+PyTorch 2.12.0.dev cu128) on 2026-05-24. Training was 10-fold
+leave-one-group-out CV by sgRNA on CIRCLE; the fold state_dicts were
+averaged into the single ensemble checkpoint written here. Per-fold
+val_auroc reached 0.96-0.98 across all 10 folds. Audit trail:
+`training/ml-weights/artifacts/logs/crispr_m_full_*.log`.
+
+`crispr_m.IS_PLACEHOLDER` is False as of 2026-05-24.

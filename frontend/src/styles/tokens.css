@@ -1,0 +1,156 @@
+/* ============================================================================
+ * CRISPRoS design tokens — Warm Midnight base + biotech-green accent
+ *
+ * Inspired by AskQL's token system (proprietary; not copied). All CSS
+ * variables here are original work for CRISPRoS. Categories:
+ *   - Background layers (dark, scientific)
+ *   - Accent colors (biotech green primary, semantic states)
+ *   - Phase colors (7 CRISPRoS pipeline phases + chat-agent event types)
+ *   - Text, borders, shadows, glass, typography, spacing, animation
+ * ============================================================================ */
+
+:root {
+  /* Background layers */
+  --bg-primary: #0a0d0b;
+  --bg-secondary: #0f1311;
+  --bg-tertiary: #161b18;
+  --bg-elevated: #1d2420;
+  --bg-hover: #242c27;
+
+  /* Accent — biotech green */
+  --accent-primary: #4ade80;          /* Emerald 400 — primary */
+  --accent-secondary: #86efac;        /* Emerald 300 — lighter */
+  --accent-tertiary: #22c55e;         /* Emerald 500 — darker */
+  --accent-muted: #4d8c66;            /* Muted variant for borders */
+  --accent-glow: rgba(74, 222, 128, 0.15);
+  --accent-glow-strong: rgba(74, 222, 128, 0.30);
+
+  /* Semantic accents */
+  --accent-success: #4ade80;
+  --accent-warning: #fbbf24;
+  --accent-error: #f87171;
+  --accent-info: #60a5fa;
+  --accent-success-glow: rgba(74, 222, 128, 0.15);
+  --accent-warning-glow: rgba(251, 191, 36, 0.15);
+  --accent-error-glow: rgba(248, 113, 113, 0.15);
+  --accent-info-glow: rgba(96, 165, 250, 0.15);
+
+  /* CRISPRoS phase colors — one per pipeline phase
+     phase_1 intake          — slate (cool, framing)
+     phase_2 resolution      — sky (looking things up)
+     phase_3 characterization — indigo (analysis)
+     phase_4 strategy        — violet (planning)
+     phase_5 design          — emerald (the heart — guides + scoring)
+     phase_6 contextualization — amber (gathering context)
+     phase_7 synthesis       — rose (assembling the final answer) */
+  --phase-1: #94a3b8;
+  --phase-1-bg: rgba(148, 163, 184, 0.12);
+  --phase-1-border: rgba(148, 163, 184, 0.30);
+
+  --phase-2: #38bdf8;
+  --phase-2-bg: rgba(56, 189, 248, 0.12);
+  --phase-2-border: rgba(56, 189, 248, 0.30);
+
+  --phase-3: #818cf8;
+  --phase-3-bg: rgba(129, 140, 248, 0.12);
+  --phase-3-border: rgba(129, 140, 248, 0.30);
+
+  --phase-4: #a78bfa;
+  --phase-4-bg: rgba(167, 139, 250, 0.12);
+  --phase-4-border: rgba(167, 139, 250, 0.30);
+
+  --phase-5: #4ade80;
+  --phase-5-bg: rgba(74, 222, 128, 0.12);
+  --phase-5-border: rgba(74, 222, 128, 0.30);
+
+  --phase-6: #fbbf24;
+  --phase-6-bg: rgba(251, 191, 36, 0.12);
+  --phase-6-border: rgba(251, 191, 36, 0.30);
+
+  --phase-7: #fb7185;
+  --phase-7-bg: rgba(251, 113, 133, 0.12);
+  --phase-7-border: rgba(251, 113, 133, 0.30);
+
+  /* Chat-agent layer colors (for tool_call, reasoning, etc.) */
+  --chat-tool: #4ade80;
+  --chat-tool-bg: rgba(74, 222, 128, 0.10);
+  --chat-tool-border: rgba(74, 222, 128, 0.25);
+
+  --chat-reasoning: #c4b5fd;
+  --chat-reasoning-bg: rgba(196, 181, 253, 0.08);
+  --chat-reasoning-border: rgba(196, 181, 253, 0.20);
+
+  /* Text */
+  --text-primary: #ecfdf5;
+  --text-secondary: #94a3b8;
+  --text-tertiary: #64748b;
+  --text-accent: var(--accent-primary);
+  --text-inverse: #0a0d0b;
+
+  /* Borders */
+  --border-subtle: rgba(255, 255, 255, 0.05);
+  --border-default: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.15);
+  --border-accent: rgba(74, 222, 128, 0.30);
+  --border-accent-strong: rgba(74, 222, 128, 0.50);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 12px 48px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 40px var(--accent-glow);
+  --shadow-glow-strong: 0 0 60px var(--accent-glow-strong);
+
+  /* Glass morphism */
+  --glass-bg: rgba(15, 19, 17, 0.80);
+  --glass-bg-strong: rgba(15, 19, 17, 0.95);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-blur: 12px;
+  --glass-blur-strong: 24px;
+
+  /* Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Z-index layers */
+  --z-base: 0;
+  --z-above: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-panel: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-max: 9999;
+
+  /* Animation durations */
+  --duration-instant: 100ms;
+  --duration-fast: 200ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+
+  /* Easing */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Typography — system font stack */
+  --font-display: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", system-ui, sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", system-ui, sans-serif;
+  --font-mono: "SF Mono", Menlo, Monaco, Consolas, "Courier New", monospace;
+
+  /* Layout */
+  --header-height: 64px;
+  --max-width-3xl: 48rem;
+  --max-width-5xl: 64rem;
+  --max-width-7xl: 80rem;
+
+  /* Markdown accent (consumed by MarkdownRenderer) */
+  --md-accent: var(--accent-primary);
+}

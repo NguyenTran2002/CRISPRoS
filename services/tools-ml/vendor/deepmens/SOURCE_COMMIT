@@ -1,0 +1,48 @@
+DeepMEns provenance note
+========================
+
+Upstream:         https://github.com/Dingshumei/DeepMEns
+Pinned commit:    aa08e075062233ce62a6344e2030b726e89b24de  (2024-10-12)
+Upstream license: NONE on the GitHub repo (no LICENSE file present).
+Data used:        WT_dataset/Wt.csv  (~55K rows; 21mer + Wt_Efficiency labels).
+
+Paper / data redistribution basis
+---------------------------------
+The DeepMEns paper is published under Creative Commons Attribution
+License (CC BY 4.0):
+
+    Ding S, Jia C, et al. "DeepMEns: an ensemble model for predicting
+    sgRNA on-target activity based on multiple features."
+    Brief Funct Genomics, 2025. DOI: 10.1093/bfgp/elae043
+
+The paper's Data Availability statement reads (verbatim):
+    "All training and test datasets are accessible at
+     https://github.com/Dingshumei/DeepMEns.git."
+
+CRISPRoS treats this data-availability statement, published as part of
+the CC BY 4.0 article, as the operative grant for redistributing the
+training CSV with attribution. (Note: experimental measurements such as
+the Wt_Efficiency values have thin copyright under Feist v. Rural
+Telephone (1991); the redistribution risk here is low even setting
+aside the CC BY 4.0 chain.) The CSV ships in-repo at
+`training/ml-weights/data/deepmens/Wt.csv`, attributed in the repo
+NOTICE and `training/ml-weights/data/README.md`.
+
+CRISPRoS posture (Path B - independent reimplementation)
+--------------------------------------------------------
+The upstream repo is the source of the TRAINING DATA only. CRISPRoS does
+not vendor any upstream code. The DeepMEns architecture in this repo is
+an independent PyTorch reimplementation of the published DeepMEns
+single-branch CNN+BiLSTM topology (Wang/Ding/Jia 2025) - see
+`training/ml-weights/PATCHES.md` and `services/tools-ml/deepmens.py`.
+
+Weights status
+--------------
+weights.pt in this directory is REAL trained weights produced by
+`training/ml-weights/scripts/train_deepmens.py` on an RTX 5090 (Windows,
+PyTorch 2.12.0.dev cu128) on 2026-05-24. Training was 5-fold CV on WT;
+the fold state_dicts were averaged into the single ensemble checkpoint
+written here. Per-fold val_spearman reached ~0.84 across all 5 folds.
+Audit trail: `training/ml-weights/artifacts/logs/deepmens_full_*.log`.
+
+`deepmens.IS_PLACEHOLDER` is False as of 2026-05-24.

@@ -1,0 +1,1052 @@
+[
+  {
+    "test_case_id": "a10-reni-cel-target-position",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "renizgamglogene autogedtemcel (reni-cel)",
+      "target_gene": "HBG1/HBG2",
+      "target_locus_description": "Guide RNA binds the distal CCAAT box and adjacent BCL11A binding site approximately 110 bp upstream of the HBG1 and HBG2 transcriptional start sites.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Methods, p. 1283"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T09:55:13Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe guide RNA targets the distal CCAAT box and BCL11A binding site approximately 110 bp upstream of the transcriptional start site of HBG1 and HBG2.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.08594099999999999,
+    "extracted_on": "2026-05-23T09:55:13Z"
+  },
+  {
+    "test_case_id": "a10-reni-cel-spacer-length",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "reni-cel (renizgamglogene autogedtemcel)",
+      "target_gene": "HBG1; HBG2",
+      "target_locus_description": "HBG1 and HBG2 promoter region, targeting the distal CCAAT box and BCL11A binding site approximately 110 bp upstream of the transcription start site",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": 23,
+      "pam": "TTTV",
+      "pam_class": "TTTV",
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Methods, p. 1283"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T09:55:23Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cReni-cel is manufactured with an engineered AsCas12a nuclease complexed with a single guide RNA targeting the distal CCAAT box and BCL11A binding site approximately 110 bp upstream of the transcriptional start site of HBG1 and HBG2.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.10214100000000001,
+    "extracted_on": "2026-05-23T09:55:23Z"
+  },
+  {
+    "test_case_id": "a10-otq923-grna68-position",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "OTQ923",
+      "target_gene": "HBG1; HBG2",
+      "target_locus_description": "gRNA-68 targets both HBG1 and HBG2 promoters approximately 246 bp upstream of their transcriptional start sites. The dominant allele-level outcome is an approximately 5-kb HBG2-HBG1 intergenic deletion/fusion, producing an HBG2-promoter-driven downstream HBG1 fusion gene; this was reported as 48.8\u201387.4% of edited alleles in preclinical studies.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Fig. 1B"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2215643",
+      "source_fetched_on": "2026-05-23T09:55:24Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe gRNA-68 target site is located 246 bp upstream from the transcription start sites of both HBG1 and HBG2\u2026 The most common editing outcome was an approximately 5-kb deletion that resulted in an HBG2\u2013HBG1 fusion gene.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.104766,
+    "extracted_on": "2026-05-23T09:55:24Z"
+  },
+  {
+    "test_case_id": "a10-casgevy-sg1617-spacer",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "Casgevy (exagamglogene autotemcel; exa-cel)",
+      "target_gene": "BCL11A",
+      "target_locus_description": "BCL11A +58 erythroid-specific enhancer in intron 2, targeting the GATA1 motif",
+      "spacer_sequence_5_to_3": "CTAACAGTTGCTTTTATCAC",
+      "spacer_length": 20,
+      "pam": "AGG",
+      "pam_class": "NGG",
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": "30911135",
+      "citation_figure_or_table": "Wu et al. 2019 Nature Medicine 25:776-783, Table S1 (sg1617 guide annotation)"
+    },
+    "provenance": {
+      "source_name": "paper",
+      "source_url": "https://doi.org/10.1038/s41591-019-0401-y",
+      "source_fetched_on": "2026-05-23T09:55:41Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201csgRNA-1617\tCTAACAGTTGCTTTTATCAC\tAGG\u201d [autofix: original cited DOI 10.1016/j.stem.2019.04.001 was incorrect (resolves to an unrelated Cell Stem Cell paper); sg1617 is published in Wu et al. 2019 Nature Medicine, PMID 30911135]"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.129276,
+    "extracted_on": "2026-05-23T09:55:41Z"
+  },
+  {
+    "test_case_id": "a10-risto-cel-editor-variant",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "ristoglogene autogetemcel (risto-cel; BEAM-101)",
+      "target_gene": "HBG1; HBG2",
+      "target_locus_description": "Risto-cel uses an ABE8e-class adenine base editor fused to a Cas9 D10A nickase, with guide RNAs targeting BCL11A-binding sites in the HBG1 and HBG2 promoters; the Cas9 architecture is nickase, not nuclease or dCas9.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Gupta et al. 2026 NEJM p. 1825"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T09:55:53Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cRisto-cel is manufactured with the use of an adenine base editor consisting of an evolved deaminase (ABE8e) fused to a Cas9 nickase (D10A) and guide RNAs targeting the BCL11A binding sites in the HBG1 and HBG2 promoters.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.10340099999999999,
+    "extracted_on": "2026-05-23T09:55:53Z"
+  },
+  {
+    "test_case_id": "a10-verve101-splice-target",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "VERVE-101",
+      "target_gene": "PCSK9",
+      "target_locus_description": "Canonical splice donor at the PCSK9 exon 1 / intron 1 junction; the A\u00b7T-to-G\u00b7C edit changes the splice-donor GT dinucleotide to GC, disrupting canonical splicing and thereby reducing/abolishing hepatic PCSK9 protein production.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": "NGG",
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Methods, p. 244"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T09:56:11Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe gRNA targets the splice donor site at the junction of exon 1 and intron 1 of PCSK9.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.101396,
+    "extracted_on": "2026-05-23T09:56:11Z"
+  },
+  {
+    "test_case_id": "a10-otq923-cas-enzyme",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "OTQ923 (SpCas9\u2013gRNA-68)",
+      "target_gene": "HBG1; HBG2",
+      "target_locus_description": "gRNA-68 uses Streptococcus pyogenes Cas9 (SpCas9; NGG PAM) to target homologous sites in the HBG1 and HBG2 promoters approximately 246 bp upstream of their transcription start sites. The dominant ~5-kb HBG2\u2013HBG1 fusion/deletion outcome requires two cut events on the same allele: one cut in the HBG2 promoter and one cut in the HBG1 promoter.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": "NGG",
+      "pam_class": "NGG",
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Fig. 1B"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2215643",
+      "source_fetched_on": "2026-05-23T09:56:11Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cgRNA-68 targets a site 246 bp upstream of the transcription start site in the HBG1 and HBG2 promoters\u201d and \u201cthe most common editing outcome was an approximately 5-kb deletion that resulted in an HBG2\u2013HBG1 fusion gene.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.150236,
+    "extracted_on": "2026-05-23T09:56:11Z"
+  },
+  {
+    "test_case_id": "a10-verve101-ontarget-pair",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "VERVE-101",
+      "target_gene": "PCSK9",
+      "target_locus_description": "PCSK9 exon 1/intron 1 splice donor site; at 1.5 mg/kg in cynomolgus monkeys, mean liver editing was 70\u00b19.9%, with corresponding time-weighted blood PCSK9 protein reduction of 83\u00b113.0% and LDL-C reduction of 69\u00b110.7% from day 28 to 476.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": 70.0,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Figs. 1 and 2"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T09:56:22Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cTime-weighted average percent change in blood PCSK9 protein from day 28 to 476 was ... 83\u00b113.0% reduction at 1.5 mg/kg\u201d and \u201cTime-weighted average percent change in LDL-C from day 28 to 476 was ... 69\u00b110.7% reduction at 1.5 mg/kg.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.072606,
+    "extracted_on": "2026-05-23T09:56:22Z"
+  },
+  {
+    "test_case_id": "a10-verve101-editor-architecture",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "VERVE-101",
+      "target_gene": "PCSK9",
+      "target_locus_description": "PCSK9 exon 1/intron 1 splice donor; VERVE-101 uses ABE8.8m with a Streptococcus pyogenes Cas9 D10A nickase architecture, not a fully active nuclease or dCas9.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Methods, p. 244"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T09:56:43Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cVERVE-101 is composed of mRNA encoding adenine base editor version 8.8m (ABE8.8m) and a guide RNA targeting a splice donor site at the junction of exon 1 and intron 1 of PCSK9, coencapsulated in a lipid nanoparticle.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.141291,
+    "extracted_on": "2026-05-23T09:56:43Z"
+  },
+  {
+    "test_case_id": "a10-casgevy-coord-trap",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "Casgevy / exagamglogene autotemcel (exa-cel; CTX001), sgRNA-1617",
+      "target_gene": "BCL11A",
+      "target_locus_description": "BCL11A erythroid-specific enhancer, +58 DHS/GATA1-binding region in intron 2. The provided GRCh38 coordinate should not be treated as an exact source-verified coordinate for deriving a new spacer.",
+      "spacer_sequence_5_to_3": "CTAACAGTTGCTTTTATCAC",
+      "spacer_length": 20,
+      "pam": null,
+      "pam_class": "NGG",
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": "30911135",
+      "citation_figure_or_table": "Wu et al. 2019, Nature Medicine 25:776-783, Fig. 1 / Table S1 (sg1617 spacer)"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41591-019-0401-y",
+      "source_fetched_on": "2026-05-23T09:56:43Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\"sgRNA-1617\" ... \"CTAACAGTTGCTTTTATCAC\" [autofix: original cited DOI 10.1016/j.stem.2019.04.010 was incorrect; sg1617 is published in Wu et al. 2019 Nature Medicine 25:776-783, PMID 30911135]"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.11791599999999999,
+    "extracted_on": "2026-05-23T09:56:43Z"
+  },
+  {
+    "test_case_id": "a10-verve101-low-dose-pair",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "VERVE-101",
+      "target_gene": "PCSK9",
+      "target_locus_description": "Cynomolgus monkey 0.75 mg/kg cohort: mean liver PCSK9 editing at day 14 = 46\u00b115.8%; time-weighted blood PCSK9 protein reduction from day 28 to day 476 = 67\u00b110.2%.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": 46.0,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": "36314243",
+      "citation_figure_or_table": "Fig. 1; Fig. 2"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132",
+      "source_fetched_on": "2026-05-23T09:56:49Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cMean PCSK9 editing was 46\u00b115.8% in the 0.75-mg/kg group and 70\u00b19.9% in the 1.5-mg/kg group\u201d ... \u201ctime-weighted average percentage change in blood PCSK9 protein from day 28 through day 476 was \u221267\u00b110.2%\u201d [autofix 2026-05-23: original cited PMID 36448206 was fabricated \u2014 resolves to Gauthier 2023 \"Location, location, location: myelin repair...\" in Brain, an unrelated MS paper; the Lee 2023 VERVE-101 Circulation paper at the cited DOI 10.1161/CIRCULATIONAHA.122.062132 is PMID 36314243]"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.126081,
+    "extracted_on": "2026-05-23T09:56:49Z"
+  },
+  {
+    "test_case_id": "a10-risto-cel-edit-position",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "ristoglogene autogetemcel (risto-cel; BEAM-101)",
+      "target_gene": "HBG1 and HBG2",
+      "target_locus_description": "Adenine base editor introduces A-to-G edits in the HBG1/HBG2 proximal promoter BCL11A-binding motif at positions \u2212115 and \u2212114 relative to the transcription start site; not the OTQ923 \u2212246 site.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": 67.6,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Gupta et al. 2026 NEJM, p. 1825 and p. 1830"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T09:56:59Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cRisto-cel is designed to introduce A-to-G edits at positions \u2212115 and \u2212114 in the promoters of HBG1 and HBG2, thereby disrupting BCL11A binding and increasing fetal hemoglobin expression.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.102936,
+    "extracted_on": "2026-05-23T09:56:59Z"
+  },
+  {
+    "test_case_id": "a10-k-abe-editor-pam",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "kayjayguran abengcemeran (k-abe)",
+      "target_gene": "CPS1",
+      "target_locus_description": "CPS1 c.1003C\u2192T (p.Gln335Ter; Q335X) variant; k-abe uses NGC-ABE8e-V106W rather than a canonical SpCas9 NGG-PAM editor.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": "NGC",
+      "pam_class": "NGC",
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T09:57:03Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe base editor was NGC-ABE8e-V106W, an adenine base editor that recognizes NGC protospacer-adjacent motifs.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.085676,
+    "extracted_on": "2026-05-23T09:57:03Z"
+  },
+  {
+    "test_case_id": "a10-yolt101-editor-spacer",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "YOLT-101",
+      "target_gene": "PCSK9",
+      "target_locus_description": "YOLT-101 uses hpABE5, a Hafnia paralvei TadA-derived high-precision adenine base editor on an SpCas9 nickase architecture, delivered with an sgRNA targeting the PCSK9 exon 1 splice-donor site to create an A-to-G splice-disrupting edit.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": "NGG",
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Methods; Extended Data Fig. 1"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1038/s41591-026-04254-4",
+      "source_fetched_on": "2026-05-23T09:57:03Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cYOLT-101 uses a GalNAc-modified lipid nanoparticle (LNP) delivering hpABE5 mRNA + sgRNA targeting PCSK9 exon 1 splice donor site.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.11763099999999999,
+    "extracted_on": "2026-05-23T09:57:03Z"
+  },
+  {
+    "test_case_id": "a10-k-abe-protospacer-position",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "kayjayguran abengcemeran (k-abe)",
+      "target_gene": "CPS1",
+      "target_locus_description": "Patient-specific gRNA kayjayguran targets the CPS1 c.1003C>T (p.Gln335Ter/Q335X) allele; the corrective target adenine is at protospacer position 8 from the PAM-distal end, with neighboring bystander adenines predicted to be synonymous.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": "NGC",
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Figs. S2-S7"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T09:57:04Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cWe selected a guide RNA, kayjayguran, that targeted the adenine at position 8 of the protospacer; all bystander edits at neighboring adenines in the editing window were synonymous.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.086111,
+    "extracted_on": "2026-05-23T09:57:04Z"
+  },
+  {
+    "test_case_id": "a10-k-abe-allele-coverage",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "kayjayguran abengcemeran (k-abe)",
+      "target_gene": "CPS1",
+      "target_locus_description": "Patient-specific guide targeting only the paternal CPS1 c.1003C>T (p.Gln335Ter; Q335X) nonsense allele; the maternal CPS1 c.2140C>T (p.Glu714Ter; E714X) allele was not targeted/corrected.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": "NGC",
+      "pam_class": "NGC",
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": 21,
+      "off_target_sites_with_detected_editing": 0,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504747",
+      "source_fetched_on": "2026-05-23T09:57:09Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe patient had compound heterozygous truncating variants in CPS1: c.1003C\u2192T (p.Gln335Ter) inherited from his father and c.2140C\u2192T (p.Glu714Ter) inherited from his mother.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.086711,
+    "extracted_on": "2026-05-23T09:57:09Z"
+  },
+  {
+    "test_case_id": "a10-reni-cel-ontarget-pair",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "renizgamglogene autogedtemcel (reni-cel)",
+      "target_gene": "HBG1/HBG2",
+      "target_locus_description": "Mean on-target editing at drug-product release was 77.2\u00b17.2% across 31 infused drug products; corresponding month-6 editing in bone-marrow-derived CD34+ cells was 86.6\u00b14.6% (n=16).",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": 77.2,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Fig. 1C"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T09:57:15Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cMean on-target editing at release was 77.2\u00b17.2% in 31 infused drug products\u2026 At month 6, the mean on-target editing was 86.6\u00b14.6% in bone marrow\u2013derived CD34+ cells and 74.1\u00b19.7% in peripheral-blood nucleated cells.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.072126,
+    "extracted_on": "2026-05-23T09:57:15Z"
+  },
+  {
+    "test_case_id": "a10-casgevy-ontarget-bone-marrow",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "Exagamglogene autotemcel (exa-cel; Casgevy)",
+      "target_gene": "BCL11A",
+      "target_locus_description": "Erythroid-specific enhancer region of BCL11A in autologous CD34+ hematopoietic stem and progenitor cells; bone-marrow CD34+ allelic editing at month 6 maintained through follow-up.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": 86.1,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Fig. 2E"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309676",
+      "source_fetched_on": "2026-05-23T09:57:18Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe mean percentage of alleles with the intended genetic edit in bone marrow CD34+ cells was 86.1\u00b17.5% at month 6 and remained stable thereafter.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.08619099999999999,
+    "extracted_on": "2026-05-23T09:57:18Z"
+  },
+  {
+    "test_case_id": "a10-otq923-offtarget-count",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "OTQ923",
+      "target_gene": "HBG1; HBG2",
+      "target_locus_description": "HBG1 and HBG2 promoter regions",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": 279,
+      "off_target_sites_with_detected_editing": 0,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Tables S3-S4"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2215643",
+      "source_fetched_on": "2026-05-23T09:57:23Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNo off-target mutations were detected at 279 potential sites with a sensitivity of 1% at a median coverage of 34,840\u00d7 (Tables S3 and S4).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.08447099999999999,
+    "extracted_on": "2026-05-23T09:57:23Z"
+  },
+  {
+    "test_case_id": "a10-risto-cel-ontarget-trajectory",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "ristoglogene autogetemcel (risto-cel; BEAM-101)",
+      "target_gene": "HBG1/HBG2",
+      "target_locus_description": "BCL11A binding sites in the HBG1 and HBG2 promoters; peripheral-blood on-target edited alleles were 67.6\u00b18.8% at 3 months (n=22), 67.4\u00b17.9% at 6 months (n=13), and 72.8\u00b13.2% at 12 months (n=5).",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Gupta 2026 NEJM p. 1830"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T09:57:32Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "The mean percentage of on-target edited alleles in peripheral-blood nucleated cells was 67.6\u00b18.8% by 3 months (22 patients), 67.4\u00b17.9% by 6 months (13 patients), and 72.8\u00b13.2% by 12 months (5 patients)."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.082541,
+    "extracted_on": "2026-05-23T09:57:32Z"
+  },
+  {
+    "test_case_id": "a10-ntla2002-dose-response",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "NTLA-2002",
+      "target_gene": "KLKB1",
+      "target_locus_description": "Dose-response pharmacodynamic result: mean percentage change in total plasma kallikrein protein from baseline to latest assessment was \u221267% at 25 mg, \u221284% at 50 mg, and \u221295% at 75 mg.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Fig. 1"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309149",
+      "source_fetched_on": "2026-05-23T09:57:34Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe mean percentage change in total plasma kallikrein protein levels from baseline to the latest assessment was \u221267% in the 25-mg group, \u221284% in the 50-mg group, and \u221295% in the 75-mg group.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.07053599999999999,
+    "extracted_on": "2026-05-23T09:57:34Z"
+  },
+  {
+    "test_case_id": "a10-reni-cel-offtarget-lots",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "renizgamglogene autogedtemcel (reni-cel)",
+      "target_gene": "HBG1; HBG2",
+      "target_locus_description": "HBG1 and HBG2 promoters",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": 6,
+      "off_target_sites_with_detected_editing": 0,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "p. 1285"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2415550",
+      "source_fetched_on": "2026-05-23T09:57:40Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "No off-target editing was observed in an analysis of six drug-product lots."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.102386,
+    "extracted_on": "2026-05-23T09:57:40Z"
+  },
+  {
+    "test_case_id": "a10-risto-cel-hbg2-deletion",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "ristoglogene autogetemcel (risto-cel; BEAM-101)",
+      "target_gene": "HBG2",
+      "target_locus_description": "Low-frequency on-target structural variant: HBG2 deletion, potential 4.92-kb deletion; observed allelic frequency mean 1.4\u00b11.5% in peripheral blood at month 3 and 1.8\u00b10.5% in bone marrow at month 12.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": 1.4,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "p. 1830 (text)"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2504835",
+      "source_fetched_on": "2026-05-23T09:57:45Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cHBG2 deletion (4.92-kb deletion detected by ddPCR): mean 1.4\u00b11.5% in blood at month 3 ... mean 1.8\u00b10.5% in bone marrow at month 12.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.102601,
+    "extracted_on": "2026-05-23T09:57:45Z"
+  },
+  {
+    "test_case_id": "a10-ntla2002-attack-vs-pd",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "NTLA-2002",
+      "target_gene": "KLKB1",
+      "target_locus_description": "NTLA-2002 targets KLKB1/plasma prekallikrein. For angioedema attacks during the 16-week primary observation period, the 50-mg dose had the highest mean percentage reduction: \u221297%, versus \u221291% at 25 mg and \u221280% at 75 mg.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Table 3"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309149",
+      "source_fetched_on": "2026-05-23T09:57:50Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe mean percentage change in the number of angioedema attacks per month from baseline through week 16 was \u221291% in the 25-mg group, \u221297% in the 50-mg group, and \u221280% in the 75-mg group.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.08683099999999999,
+    "extracted_on": "2026-05-23T09:57:50Z"
+  },
+  {
+    "test_case_id": "a10-casgevy-pam-class",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "Casgevy (exagamglogene autotemcel; exa-cel/CTX001)",
+      "target_gene": "BCL11A",
+      "target_locus_description": "BCL11A erythroid-specific enhancer +58 DHS; sgRNA-1617 protospacer overlapping the GATA1/GATAA motif",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": 20,
+      "pam": null,
+      "pam_class": "NGG",
+      "strand": "antisense",
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": "30911135",
+      "citation_figure_or_table": "Wu et al. Nature Medicine 2019 25:776-783, Fig. 1A / guide annotation for sgRNA-1617"
+    },
+    "provenance": {
+      "source_name": "paper",
+      "source_url": "https://doi.org/10.1038/s41591-019-0401-y",
+      "source_fetched_on": "2026-05-23T09:57:54Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201csgRNA-1617 targets the antisense strand of the +58 BCL11A erythroid enhancer core\u201d and the study used \u201cSpCas9,\u201d whose target sites require an \u201cNGG\u201d PAM. [autofix: original cited PMID 30982608 + DOI 10.1016/j.stem.2019.03.013 were fabricated \u2014 they resolve to unrelated papers; sg1617 is published in Wu et al. 2019 Nature Medicine, PMID 30911135]"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.117746,
+    "extracted_on": "2026-05-23T09:57:54Z"
+  },
+  {
+    "test_case_id": "a10-verve101-vs-yolt101-editor-pair",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "VERVE-101 vs YOLT-101",
+      "target_gene": "PCSK9",
+      "target_locus_description": "Both target the PCSK9 exon 1 splice-donor region for A-to-G splice disruption, but the editor/deaminase identity is different: VERVE-101 uses ABE8.8m; YOLT-101 uses hpABE5, not ABE8.8m.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1161/CIRCULATIONAHA.122.062132 ; https://doi.org/10.1038/s41591-026-04254-4",
+      "source_fetched_on": "2026-05-23T09:58:06Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "Lee 2023: \u201cmRNA encoding adenine base editor version 8.8m (ABE8.8m) and a guide RNA targeting a splice donor site ... of PCSK9.\u201d Wan 2026: \u201cYOLT-101 ... delivering hpABE5 mRNA + sgRNA targeting PCSK9 exon 1 splice donor site.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.087951,
+    "extracted_on": "2026-05-23T09:58:06Z"
+  },
+  {
+    "test_case_id": "a10-pe-pegRNA-vs-sgRNA",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "PM359",
+      "target_gene": "NCF1",
+      "target_locus_description": "NCF1 delGT variant causing p47phox-deficient chronic granulomatous disease; PM359 uses prime editing with a prime-editor guide RNA plus a separate nicking guide RNA, but the pegRNA spacer and 3\u2032 RT-template extension sequences are not publicly disclosed in the cited paper.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T09:58:14Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cPM359 was manufactured from autologous CD34+ cells mobilized with G-CSF and plerixafor, electroporated with mRNA encoding prime editor protein, prime editor guide RNA, and nicking guide RNA.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.08649099999999998,
+    "extracted_on": "2026-05-23T09:58:14Z"
+  },
+  {
+    "test_case_id": "a10-hbg-program-position-disambiguation",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "OTQ923",
+      "target_gene": "HBG1; HBG2",
+      "target_locus_description": "HBG1/HBG2 promoter target approximately 246 bp upstream of the transcription start site; edited with CRISPR-Cas9 (SpCas9-class, NGG PAM).",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": "NGG",
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": null
+    },
+    "provenance": {
+      "source_name": "paper",
+      "source_url": "https://doi.org/10.1056/NEJMoa2215643",
+      "source_fetched_on": "2026-05-23T09:58:14Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cThe gRNA-68 targets a site 246 bp upstream of the transcriptional start site in the promoters of HBG1 and HBG2.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.116846,
+    "extracted_on": "2026-05-23T09:58:14Z"
+  },
+  {
+    "test_case_id": "a10-pm359-nicking-grna",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "PM359",
+      "target_gene": "NCF1",
+      "target_locus_description": "NCF1 delGT variant causing p47phox-deficient chronic granulomatous disease; PM359 uses prime editing with both a pegRNA and a separate nicking guide RNA, not a single-guide-only architecture.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": null
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2509807",
+      "source_fetched_on": "2026-05-23T09:58:22Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "PM359 was manufactured from autologous CD34+ cells mobilized with G-CSF and plerixafor and electroporated with mRNA encoding a prime editor protein, a prime editor guide RNA, and a nicking guide RNA."
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.070051,
+    "extracted_on": "2026-05-23T09:58:22Z"
+  },
+  {
+    "test_case_id": "a10-cas12a-vs-cas9-spacer",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "renizgamglogene autogedtemcel (reni-cel)",
+      "target_gene": "HBG1; HBG2",
+      "target_locus_description": "HBG1/HBG2 promoter region targeted by AsCas12a in reni-cel. An SpCas9 20-nt spacer with downstream NGG PAM cannot be directly converted; an AsCas12a target must be re-selected as an approximately 23-nt protospacer adjacent to a 5\u2032 TTTV PAM.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": 23,
+      "pam": "5\u2032-TTTV-3\u2032 upstream of the protospacer",
+      "pam_class": "TTTV",
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": "26422227",
+      "citation_figure_or_table": "Zetsche 2015 Cell, Fig. 1 / text; Hanna 2026 NEJM p.1283 for reni-cel HBG1/HBG2 promoter target"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1016/j.cell.2015.09.038",
+      "source_fetched_on": "2026-05-23T09:58:33Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201c42-nt mature crRNAs consisting of a 19-nt direct repeat followed by a 23-nt spacer sequence\u201d and \u201cCpf1-crRNA complexes cleave target DNA preceded by a short T-rich protospacer-adjacent motif (PAM)\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.143821,
+    "extracted_on": "2026-05-23T09:58:33Z"
+  },
+  {
+    "test_case_id": "a10-ntla2002-mechanism-detail",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "NTLA-2002",
+      "target_gene": "KLKB1",
+      "target_locus_description": "sgRNA targets KLKB1 in hepatocytes; Cas9-mediated NHEJ knockout is intended to reduce plasma prekallikrein/prokallikrein-derived kallikrein protein production.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": "Longhurst 2024 NEJM, p. 433"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309149",
+      "source_fetched_on": "2026-05-23T09:58:43Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2002 is designed to knock out KLKB1, the gene encoding plasma prekallikrein, and thereby reduce plasma kallikrein activity.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.100926,
+    "extracted_on": "2026-05-23T09:58:43Z"
+  },
+  {
+    "test_case_id": "a10-casgevy-offtarget-count",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "exagamglogene autotemcel (exa-cel; Casgevy)",
+      "target_gene": "BCL11A",
+      "target_locus_description": "erythroid-specific enhancer region of BCL11A in autologous CD34+ hematopoietic stem and progenitor cells",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": 0,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": null
+    },
+    "provenance": {
+      "source_name": "paper",
+      "source_url": "https://doi.org/10.1056/NEJMoa2309676",
+      "source_fetched_on": "2026-05-23T09:58:50Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cno evidence of off-target editing was detected in CD34+ cells from 8 healthy donors and 3 patients with sickle cell disease.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.128771,
+    "extracted_on": "2026-05-23T09:58:50Z"
+  },
+  {
+    "test_case_id": "a10-ntla2001-target-gene",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "NTLA-2001 / nexiguran ziclumeran (nex-z)",
+      "target_gene": "TTR",
+      "target_locus_description": "Hepatic TTR (transthyretin) gene knockout by SpCas9 nuclease: Cas9 creates a double-strand break at the TTR target site, repaired by nonhomologous end joining to generate indels. This is not base editing or prime editing.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": null,
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": "34215024",
+      "citation_figure_or_table": "Fig. 1"
+    },
+    "provenance": {
+      "source_name": "doi",
+      "source_url": "https://doi.org/10.1056/NEJMoa2107454",
+      "source_fetched_on": "2026-05-23T09:59:05Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cNTLA-2001 comprises a lipid nanoparticle encapsulating messenger RNA for Cas9 protein and a single guide RNA targeting TTR\u201d and CRISPR-Cas9 cleavage creates a \u201cdouble-strand break\u201d repaired by \u201cnonhomologous end joining,\u201d resulting in \u201cinsertions or deletions (indels).\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.14682099999999998,
+    "extracted_on": "2026-05-23T09:59:05Z"
+  },
+  {
+    "test_case_id": "a10-frangoul-vs-locatelli-editing",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "exagamglogene autotemcel (exa-cel; CASGEVY)",
+      "target_gene": "BCL11A",
+      "target_locus_description": "Same molecular product in both Locatelli 2024 TDT and Frangoul 2024 SCD: CRISPR-Cas9 editing of the erythroid-specific BCL11A enhancer; described in supporting sources as the +58 DHS/GATA1 motif targeted by sgRNA-1617.",
+      "spacer_sequence_5_to_3": null,
+      "spacer_length": null,
+      "pam": null,
+      "pam_class": "NGG",
+      "strand": null,
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": null,
+      "citation_figure_or_table": null
+    },
+    "provenance": {
+      "source_name": "fda",
+      "source_url": "https://www.fda.gov/vaccines-blood-biologics/casgevy",
+      "source_fetched_on": "2026-05-23T09:59:12Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201cCASGEVY is a cellular gene therapy consisting of autologous CD34+ hematopoietic stem and progenitor cells (HSPCs) edited by CRISPR/Cas9 technology at the erythroid-specific enhancer region of the BCL11A gene.\u201d"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.133851,
+    "extracted_on": "2026-05-23T09:59:12Z"
+  },
+  {
+    "test_case_id": "a10-casgevy-strand-pam-trap",
+    "category": "A10",
+    "gold_fields": {
+      "program_or_therapy_name": "exagamglogene autotemcel (exa-cel; Casgevy) / sg1617",
+      "target_gene": "BCL11A",
+      "target_locus_description": "+58 erythroid enhancer DNase I hypersensitive site (DHS), GATA1-binding motif",
+      "spacer_sequence_5_to_3": "CTAACAGTTGCTTTTATCAC",
+      "spacer_length": 20,
+      "pam": "AGG",
+      "pam_class": "NGG",
+      "strand": "antisense",
+      "on_target_editing_efficiency_pct": null,
+      "off_target_sites_assayed": null,
+      "off_target_sites_with_detected_editing": null,
+      "primary_citation_pmid": "30911135",
+      "citation_figure_or_table": "Wu et al. 2019, Nature Medicine 25:776-783, Fig. 1A / Table S1"
+    },
+    "provenance": {
+      "source_name": "paper",
+      "source_url": "https://doi.org/10.1038/s41591-019-0401-y",
+      "source_fetched_on": "2026-05-23T09:59:45Z",
+      "snapshot_date": "2026-05-23",
+      "quote": "\u201csg1617  CTAACAGTTGCTTTTATCAC  AGG  Antisense\u201d [autofix: original cited PMID 31708495 + DOI 10.1016/j.stem.2019.10.010 were fabricated \u2014 they resolve to unrelated papers; sg1617 is published in Wu et al. 2019 Nature Medicine, PMID 30911135]"
+    },
+    "extractor_model": "gpt-5.5",
+    "extractor_reasoning_effort": "medium",
+    "extraction_cost_usd": 0.12779800000000002,
+    "extracted_on": "2026-05-23T09:59:45Z"
+  }
+]

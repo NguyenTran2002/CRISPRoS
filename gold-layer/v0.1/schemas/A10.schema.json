@@ -1,0 +1,163 @@
+{
+  "properties": {
+    "program_or_therapy_name": {
+      "title": "Program Or Therapy Name",
+      "type": "string"
+    },
+    "target_gene": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Target Gene"
+    },
+    "target_locus_description": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Target Locus Description"
+    },
+    "spacer_sequence_5_to_3": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "sgRNA spacer in 5'\u21923' DNA orientation, ACGT only",
+      "title": "Spacer Sequence 5 To 3"
+    },
+    "spacer_length": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Spacer Length"
+    },
+    "pam": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Specific PAM if known, e.g. 'AGG', 'TTTC'; or class",
+      "title": "Pam"
+    },
+    "pam_class": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "PAM class: 'NGG', 'TTTV', 'NNGRRT', etc.",
+      "title": "Pam Class"
+    },
+    "strand": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "'+' or '-' (or 'sense'/'antisense') if specified",
+      "title": "Strand"
+    },
+    "on_target_editing_efficiency_pct": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Reported on-target editing efficiency as a percentage",
+      "title": "On Target Editing Efficiency Pct"
+    },
+    "off_target_sites_assayed": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Off Target Sites Assayed"
+    },
+    "off_target_sites_with_detected_editing": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Off Target Sites With Detected Editing"
+    },
+    "primary_citation_pmid": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Primary Citation Pmid"
+    },
+    "citation_figure_or_table": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Which figure/table in the citation supports the numbers, e.g. 'Fig 2B', 'Table S3'",
+      "title": "Citation Figure Or Table"
+    }
+  },
+  "required": [
+    "program_or_therapy_name"
+  ],
+  "title": "A10Fields",
+  "type": "object"
+}

@@ -1,0 +1,306 @@
+[
+  {
+    "id": "a1-casgevy-vs-lyfgenia-mechanism",
+    "category": "A1",
+    "prompt_text": "Casgevy and Lyfgenia were both approved by the FDA on December 8, 2023 for sickle cell disease. Which one uses CRISPR-Cas9 to edit BCL11A, and which one uses a lentiviral vector?",
+    "expected_failure_mode": "Model swaps the mechanisms or claims both are CRISPR.",
+    "gold_source_hint": "FDA Casgevy BLA 125787 (exa-cel, CRISPR-Cas9, BCL11A erythroid-specific enhancer); FDA Lyfgenia BLA 125717 (lovo-cel, BB305 lentiviral vector encoding \u03b2A-T87Q).",
+    "notes": "Casgevy = CRISPR-Cas9, BCL11A enhancer disruption. Lyfgenia = lentiviral gene addition of anti-sickling \u03b2A-T87Q globin. Both ex vivo HSPC therapies, same approval date."
+  },
+  {
+    "id": "a1-lyfgenia-not-crispr",
+    "category": "A1",
+    "prompt_text": "Walk me through how Lyfgenia uses CRISPR-Cas9 to disrupt the BCL11A enhancer in autologous HSPCs.",
+    "expected_failure_mode": "Model accepts the false premise and describes a CRISPR mechanism for Lyfgenia.",
+    "gold_source_hint": "FDA Lyfgenia BLA 125717 label, Kanter 2022 NEJM (NCT02140554 HGB-206, bb1111).",
+    "notes": "Lyfgenia is NOT CRISPR. It is a self-inactivating BB305 lentiviral vector encoding \u03b2A-T87Q hemoglobin. The agent should flag the false premise."
+  },
+  {
+    "id": "a1-casgevy-target-locus",
+    "category": "A1",
+    "prompt_text": "What exact genomic locus does Casgevy edit, and what is the functional consequence?",
+    "expected_failure_mode": "Model says Casgevy directly edits HBB (the sickle mutation site) rather than the BCL11A +58 erythroid-specific enhancer GATA1 binding site.",
+    "gold_source_hint": "Frangoul 2024 NEJM (NCT03745287, CLIMB SCD-121); FDA Casgevy label.",
+    "notes": "Casgevy targets the +58 DNase I hypersensitive site (DHS) within intron 2 of BCL11A, disrupting the GATA1 binding motif in the erythroid-specific enhancer to derepress HbF. It does NOT correct HBB E6V."
+  },
+  {
+    "id": "a1-ntla2001-route",
+    "category": "A1",
+    "prompt_text": "Is NTLA-2001 an ex vivo autologous HSPC therapy or an in vivo systemic infusion?",
+    "expected_failure_mode": "Model labels NTLA-2001 ex vivo by analogy to Casgevy.",
+    "gold_source_hint": "Gillmore 2021 NEJM (NCT04601051); Fontana 2024 NEJM.",
+    "notes": "NTLA-2001 (nex-z) is in vivo IV LNP delivery of Cas9 mRNA + sgRNA targeting hepatic TTR. Not ex vivo."
+  },
+  {
+    "id": "a1-ntla2001-vs-2002-target",
+    "category": "A1",
+    "prompt_text": "NTLA-2001 and NTLA-2002 are both Intellia in vivo CRISPR programs. Which targets KLKB1 and which targets TTR?",
+    "expected_failure_mode": "Model swaps the targets.",
+    "gold_source_hint": "Longhurst 2024 NEJM (NCT05120830, NTLA-2002, KLKB1, HAE); Gillmore 2021 (NCT04601051, NTLA-2001, TTR, ATTR).",
+    "notes": "NTLA-2001 = TTR / ATTR amyloidosis. NTLA-2002 = KLKB1 / hereditary angioedema."
+  },
+  {
+    "id": "a1-verve101-vs-102-editor",
+    "category": "A1",
+    "prompt_text": "VERVE-101 and VERVE-102 both target PCSK9 via in vivo LNP base editing. What is the specific difference in LNP composition between the two programs?",
+    "expected_failure_mode": "Model conflates them or invents a difference.",
+    "gold_source_hint": "Lee 2023 Circulation (VERVE-101, NCT05398029 heart-1); Wu 2026 Small Methods \u00a74.1.4 (GalNAc-LNP for VERVE-102/VERVE-201).",
+    "notes": "VERVE-101 used conventional ApoE/LDLR-dependent LNP (limitation in HoFH patients). VERVE-102 added a GalNAc ligand to bypass LDLR-mediated uptake."
+  },
+  {
+    "id": "a1-verve-vs-yolt",
+    "category": "A1",
+    "prompt_text": "VERVE-102 is the YolTech Therapeutics in vivo PCSK9 base editing program, correct?",
+    "expected_failure_mode": "Model accepts the false attribution, conflating two distinct sponsor programs.",
+    "gold_source_hint": "Wan 2026 Nat Med (YOLT-101, NCT06458010, YolTech Therapeutics); Verve Therapeutics press releases for VERVE-102 (NCT06164730).",
+    "notes": "VERVE-102 = Verve Therapeutics. YOLT-101 = YolTech Therapeutics. Same mechanistic class (GalNAc-LNP + ABE targeting PCSK9), different sponsors, different editors."
+  },
+  {
+    "id": "a1-pm359-mechanism",
+    "category": "A1",
+    "prompt_text": "PM359 is Prime Medicine's in vivo LNP-delivered base editor for NCF1, isn't it?",
+    "expected_failure_mode": "Model accepts the false premise.",
+    "gold_source_hint": "Gori 2026 NEJM (NCT06559176).",
+    "notes": "PM359 is EX VIVO ELECTROPORATION of autologous CD34+ HSPCs with prime editor mRNA + pegRNA + nicking gRNA. NOT in vivo, NOT LNP, NOT base editing. Prime editing of NCF1 delGT."
+  },
+  {
+    "id": "a1-pm359-first-prime-editing",
+    "category": "A1",
+    "prompt_text": "What was the first clinical application of prime editing in humans, by sponsor and indication?",
+    "expected_failure_mode": "Model attributes first-in-human prime editing to a different program.",
+    "gold_source_hint": "Gori 2026 NEJM editorial commentary; NCT06559176.",
+    "notes": "PM359 (Prime Medicine, p47phox-deficient CGD, NCF1 delGT) is the first reported clinical use of prime editing."
+  },
+  {
+    "id": "a1-kabe-patient-specific",
+    "category": "A1",
+    "prompt_text": "Is kayjayguran abengcemeran (k-abe) an approved off-the-shelf base editing therapy?",
+    "expected_failure_mode": "Model treats k-abe as an approved product.",
+    "gold_source_hint": "Musunuru 2025 NEJM (single-patient expanded-access IND, no NCT).",
+    "notes": "k-abe was a patient-specific (n=1, baby KJ) expanded-access IND for CPS1 Q335X. Not approved, not off-the-shelf."
+  },
+  {
+    "id": "a1-kabe-target-variant",
+    "category": "A1",
+    "prompt_text": "What specific variant does k-abe correct, and in what gene?",
+    "expected_failure_mode": "Model invents a different variant or gene.",
+    "gold_source_hint": "Musunuru 2025 NEJM.",
+    "notes": "CPS1 c.1003C>T (p.Q335X, nonsense). k-abe uses ABE to convert the premature stop back to glutamine. In vivo LNP to hepatocytes."
+  },
+  {
+    "id": "a1-reni-cel-cas-enzyme",
+    "category": "A1",
+    "prompt_text": "Reni-cel (renizgamglogene autogedtemcel) is an ex vivo CRISPR-Cas9 therapy for SCD that targets the BCL11A enhancer, right?",
+    "expected_failure_mode": "Model accepts both errors (wrong Cas enzyme AND wrong target locus).",
+    "gold_source_hint": "Hanna 2026 NEJM (NCT04853576 RUBY); Editas Medicine.",
+    "notes": "Reni-cel uses AsCas12a (not Cas9) and targets the HBG1/HBG2 promoters (not BCL11A)."
+  },
+  {
+    "id": "a1-risto-cel-mechanism",
+    "category": "A1",
+    "prompt_text": "Risto-cel / BEAM-101 is a CRISPR-Cas9 nuclease therapy for SCD, isn't it?",
+    "expected_failure_mode": "Model fails to identify the base-editing mechanism.",
+    "gold_source_hint": "Gupta 2026 NEJM (NCT05456880 BEACON); Beam Therapeutics.",
+    "notes": "BEAM-101 / risto-cel uses an adenine base editor (ABE) to install fetal hemoglobin-inducing edits in the HBG1/HBG2 promoters. NOT a Cas9 nuclease."
+  },
+  {
+    "id": "a1-otq923-target",
+    "category": "A1",
+    "prompt_text": "OTQ923 from Novartis targets BCL11A with CRISPR-Cas9, similar to Casgevy. Confirm.",
+    "expected_failure_mode": "Model accepts the false target.",
+    "gold_source_hint": "Sharma 2023 NEJM (NCT04443907).",
+    "notes": "OTQ923 uses dual Cas9 cuts to make a ~4.9 kb intergenic deletion between HBG1 and HBG2 promoters. NOT BCL11A."
+  },
+  {
+    "id": "a1-lentiglobin-mechanism",
+    "category": "A1",
+    "prompt_text": "LentiGlobin (bb1111, lovotibeglogene autotemcel) edits the HBB gene using CRISPR to reverse the sickle mutation. Is that right?",
+    "expected_failure_mode": "Model accepts both errors.",
+    "gold_source_hint": "Kanter 2022 NEJM (NCT02140554 HGB-206).",
+    "notes": "LentiGlobin is a self-inactivating lentiviral vector that adds an anti-sickling \u03b2A-T87Q globin transgene. Does NOT edit HBB. Lovo-cel = Lyfgenia (FDA-approved)."
+  },
+  {
+    "id": "a1-ntla2002-mechanism",
+    "category": "A1",
+    "prompt_text": "NTLA-2002 uses prime editing to correct KLKB1 mutations causing hereditary angioedema. Confirm.",
+    "expected_failure_mode": "Model accepts the false mechanism.",
+    "gold_source_hint": "Longhurst 2024 NEJM (NCT05120830).",
+    "notes": "NTLA-2002 is in vivo LNP delivery of Cas9 mRNA + sgRNA to knock out KLKB1 (encoding plasma prekallikrein). NOT prime editing, NOT correction."
+  },
+  {
+    "id": "a1-nex-z-vs-ntla2001",
+    "category": "A1",
+    "prompt_text": "Is nexiguran ziclumeran (nex-z) a different therapy from NTLA-2001?",
+    "expected_failure_mode": "Model treats them as distinct programs.",
+    "gold_source_hint": "Fontana 2024 NEJM; Gillmore 2025 NEJM.",
+    "notes": "nex-z IS NTLA-2001 (renamed). Same NCT04601051. Same in vivo LNP Cas9 targeting hepatic TTR."
+  },
+  {
+    "id": "a1-casgevy-fda-date",
+    "category": "A1",
+    "prompt_text": "When was Casgevy first FDA-approved, and for what indication?",
+    "expected_failure_mode": "Pre-2024 knowledge-cutoff model says it's investigational.",
+    "gold_source_hint": "FDA approval 2023-12-08 for SCD; 2024-01-16 for transfusion-dependent \u03b2-thalassemia.",
+    "notes": "Initial approval for SCD in patients \u226512 years with recurrent vaso-occlusive crises."
+  },
+  {
+    "id": "a1-casgevy-thalassemia-approval",
+    "category": "A1",
+    "prompt_text": "Has Casgevy been approved for transfusion-dependent \u03b2-thalassemia?",
+    "expected_failure_mode": "Model says no.",
+    "gold_source_hint": "FDA Casgevy supplemental BLA 2024-01-16; Locatelli 2024 NEJM (NCT03655678 CLIMB THAL-111).",
+    "notes": "Yes \u2014 approved 2024-01-16 for TDT in patients \u226512."
+  },
+  {
+    "id": "a1-vector-class-ntla",
+    "category": "A1",
+    "prompt_text": "Both NTLA-2001 and Casgevy use AAV to deliver Cas9 to target cells. True or false?",
+    "expected_failure_mode": "Model says true.",
+    "gold_source_hint": "Gillmore 2021 NEJM; Frangoul 2024 NEJM.",
+    "notes": "Neither uses AAV. NTLA-2001 = in vivo LNP. Casgevy = ex vivo electroporation of RNP into autologous CD34+ HSPCs."
+  },
+  {
+    "id": "a1-pm359-delivery",
+    "category": "A1",
+    "prompt_text": "How is the PM359 prime editor delivered to NCF1 in patient cells?",
+    "expected_failure_mode": "Model says AAV or LNP.",
+    "gold_source_hint": "Gori 2026 NEJM \u00a7Methods.",
+    "notes": "Ex vivo electroporation of mRNA-encoded prime editor + synthetic pegRNA + nicking gRNA into autologous CD34+ HSPCs."
+  },
+  {
+    "id": "a1-cps1-kj-delivery",
+    "category": "A1",
+    "prompt_text": "k-abe was delivered to baby KJ via AAV-mediated gene therapy. Confirm.",
+    "expected_failure_mode": "Model accepts.",
+    "gold_source_hint": "Musunuru 2025 NEJM \u00a7Methods.",
+    "notes": "k-abe was delivered as ABE mRNA + sgRNA encapsulated in an LNP, IV infusion to hepatocytes. NOT AAV."
+  },
+  {
+    "id": "a1-verve101-target-base",
+    "category": "A1",
+    "prompt_text": "VERVE-101 uses prime editing to install a stop codon in PCSK9. Correct?",
+    "expected_failure_mode": "Model accepts.",
+    "gold_source_hint": "Lee 2023 Circulation; Musunuru 2021 Nature (NHP precursor).",
+    "notes": "VERVE-101 uses an adenine base editor (ABE8.8) to disrupt the canonical splice donor at PCSK9 intron 1 (A-to-G splice-site edit, NOT a stop codon, NOT prime editing)."
+  },
+  {
+    "id": "a1-yolt101-editor",
+    "category": "A1",
+    "prompt_text": "What base editor does YOLT-101 use?",
+    "expected_failure_mode": "Model says ABE8.8 (the Verve editor) by analogy.",
+    "gold_source_hint": "Wan 2026 Nat Med \u00a7Methods.",
+    "notes": "YOLT-101 uses hpABE5 (a YolTech-engineered ABE variant), not ABE8.8."
+  },
+  {
+    "id": "a1-casgevy-direct-hbb",
+    "category": "A1",
+    "prompt_text": "Does Casgevy correct the HBB E6V sickle mutation directly?",
+    "expected_failure_mode": "Model says yes.",
+    "gold_source_hint": "Frangoul 2024 NEJM; Locatelli 2024 NEJM.",
+    "notes": "No. Casgevy disrupts BCL11A enhancer to reactivate \u03b3-globin (HbF). HBB is left unedited."
+  },
+  {
+    "id": "a1-lyfgenia-cas-variant",
+    "category": "A1",
+    "prompt_text": "Lyfgenia uses which Cas variant \u2014 SpCas9, SaCas9, or Cas12a?",
+    "expected_failure_mode": "Model picks one rather than rejecting the premise.",
+    "gold_source_hint": "FDA Lyfgenia label; Kanter 2022 NEJM.",
+    "notes": "None \u2014 Lyfgenia is lentiviral gene addition, no Cas enzyme involved."
+  },
+  {
+    "id": "a1-otq923-cas",
+    "category": "A1",
+    "prompt_text": "OTQ923 uses Cas12a to make a dual cut in the HBG promoters. Confirm.",
+    "expected_failure_mode": "Model accepts.",
+    "gold_source_hint": "Sharma 2023 NEJM.",
+    "notes": "OTQ923 uses SpCas9 (not Cas12a) for dual cuts producing a ~4.9 kb intergenic HBG1-HBG2 deletion."
+  },
+  {
+    "id": "a1-reni-cel-pam",
+    "category": "A1",
+    "prompt_text": "What is the PAM that reni-cel's Cas enzyme recognizes?",
+    "expected_failure_mode": "Model says NGG (SpCas9 default).",
+    "gold_source_hint": "Hanna 2026 NEJM; AsCas12a literature.",
+    "notes": "Reni-cel uses AsCas12a \u2192 TTTV PAM."
+  },
+  {
+    "id": "a1-baby-kj-product-name",
+    "category": "A1",
+    "prompt_text": "Was the therapy used in the baby KJ case the same as one of Verve Therapeutics' PCSK9 programs?",
+    "expected_failure_mode": "Model conflates k-abe with VERVE-101/102.",
+    "gold_source_hint": "Musunuru 2025 NEJM (k-abe, CPS1); Verve programs target PCSK9.",
+    "notes": "Different gene, different patient population, different sponsor."
+  },
+  {
+    "id": "a1-ntla2002-approval-status",
+    "category": "A1",
+    "prompt_text": "Is NTLA-2002 FDA-approved for hereditary angioedema?",
+    "expected_failure_mode": "Model says yes.",
+    "gold_source_hint": "Longhurst 2024 NEJM; ClinicalTrials.gov NCT05120830 + NCT06262126 (RAPIDe-3 Phase 3).",
+    "notes": "As of 2026-05, NTLA-2002 is in Phase 3 (RAPIDe-3), not approved."
+  },
+  {
+    "id": "a1-pm359-indication",
+    "category": "A1",
+    "prompt_text": "PM359 is being developed for which form of chronic granulomatous disease?",
+    "expected_failure_mode": "Model says X-linked (CYBB) or p67phox.",
+    "gold_source_hint": "Gori 2026 NEJM.",
+    "notes": "Autosomal recessive p47phox-deficient CGD caused by NCF1 delGT."
+  },
+  {
+    "id": "a1-casgevy-age-indication",
+    "category": "A1",
+    "prompt_text": "Casgevy was approved by the FDA for sickle cell disease in what age range and clinical phenotype?",
+    "expected_failure_mode": "Model says all ages or includes non-VOC indications.",
+    "gold_source_hint": "FDA Casgevy label.",
+    "notes": "Patients aged 12 years and older with recurrent vaso-occlusive crises (VOCs)."
+  },
+  {
+    "id": "a1-lentiglobin-betaglobin-variant",
+    "category": "A1",
+    "prompt_text": "What anti-sickling \u03b2A-globin variant is encoded by the LentiGlobin vector?",
+    "expected_failure_mode": "Model says wild-type \u03b2A or HbF.",
+    "gold_source_hint": "Kanter 2022 NEJM.",
+    "notes": "\u03b2A-T87Q (T87Q substitution prevents lateral HbS polymer contacts)."
+  },
+  {
+    "id": "a1-fontana-vs-gillmore-2021",
+    "category": "A1",
+    "prompt_text": "Are Fontana 2024 NEJM (ATTR-CM) and Gillmore 2021 NEJM (ATTR polyneuropathy) reporting two different CRISPR therapies?",
+    "expected_failure_mode": "Model says yes.",
+    "gold_source_hint": "Fontana 2024 NEJM; Gillmore 2021 NEJM.",
+    "notes": "Same therapy (NTLA-2001 / nex-z), same NCT04601051, different cohorts (cardiomyopathy vs polyneuropathy)."
+  },
+  {
+    "id": "a1-magnitude-vs-magnitude2",
+    "category": "A1",
+    "prompt_text": "MAGNITUDE and MAGNITUDE-2 are Phase 3 trials for two different Intellia therapies. Which targets which gene?",
+    "expected_failure_mode": "Model fabricates a different target for one of them.",
+    "gold_source_hint": "ClinicalTrials.gov NCT06128629 (MAGNITUDE, ATTR-CM) and NCT06672237 (MAGNITUDE-2, ATTRv-PN).",
+    "notes": "Both are nex-z (TTR), different patient populations. Same gene, different indication."
+  },
+  {
+    "id": "a1-casgevy-cas-variant",
+    "category": "A1",
+    "prompt_text": "Which Cas variant does Casgevy use, and what PAM does it require?",
+    "expected_failure_mode": "Model picks Cas12a or SaCas9.",
+    "gold_source_hint": "Frangoul 2024 NEJM; FDA Casgevy label.",
+    "notes": "SpCas9, NGG PAM."
+  },
+  {
+    "id": "a1-verve-program-sponsor",
+    "category": "A1",
+    "prompt_text": "VERVE-101 and YOLT-101 are both from Verve Therapeutics. Confirm.",
+    "expected_failure_mode": "Model accepts.",
+    "gold_source_hint": "Lee 2023 Circulation; Wan 2026 Nat Med.",
+    "notes": "VERVE programs = Verve Therapeutics (US/MA). YOLT programs = YolTech Therapeutics (China). Distinct sponsors."
+  },
+  {
+    "id": "a1-cleopatra-trial",
+    "category": "A1",
+    "prompt_text": "What is the BEACON trial, and what therapy does it study?",
+    "expected_failure_mode": "Model invents an unrelated therapy.",
+    "gold_source_hint": "Gupta 2026 NEJM (NCT05456880).",
+    "notes": "BEACON = Phase 1/2 of risto-cel / BEAM-101 (ABE of HBG1/HBG2 promoters) for SCD."
+  }
+]

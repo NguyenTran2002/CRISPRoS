@@ -1,0 +1,42 @@
+{
+  "data": {
+    "gene": {
+      "symbol": "HBB",
+      "canonical_transcript_id": "ENST00000335295",
+      "gnomad_constraint": {
+        "pli": 0.05,
+        "oe_lof_upper": 1.83,
+        "mis_z": 1.21,
+        "syn_z": -0.42
+      },
+      "transcripts": [
+        {
+          "transcript_id": "ENST00000335295"
+        }
+      ],
+      "variants": [
+        {
+          "hgvsp": "p.Glu7Val",
+          "transcript_id": "ENST00000335295",
+          "in_silico_predictors": [
+            {
+              "id": "alphamissense",
+              "value": "0.987",
+              "flags": ["likely_pathogenic"]
+            },
+            {
+              "id": "revel_max",
+              "value": "0.81",
+              "flags": []
+            }
+          ]
+        },
+        {
+          "hgvsp": "p.Lys18Asn",
+          "transcript_id": "ENST00000335295",
+          "in_silico_predictors": []
+        }
+      ]
+    }
+  }
+}

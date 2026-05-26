@@ -1,0 +1,82 @@
+DeepBE provenance note
+======================
+
+Upstream: https://github.com/NahyeKim/DeepBE
+License:  per upstream repo LICENSE — verify at install (academic-free
+          posture typical of the Kim-lab / Hwang-lab convention).
+Status:   v1 ships a HEURISTIC SUBSTITUTE, not the upstream model. See
+          services/tools-ml/deepbe.py — `IS_HEURISTIC = True` and the
+          `design_base_edit` endpoint emits `v1_heuristic_substitute`
+          in every response.
+
+Why a heuristic substitute (rather than the v1-original untrained
+PyTorch placeholder)
+--------------------------------------------------------------------
+At Stage 2 author-time (2026-05-12) v1 shipped a faithful PyTorch
+reimplementation of the DeepBE topology with fixed-seed UNTRAINED
+weights. That build was honest about being placeholder (it set
+`IS_PLACEHOLDER = True`) but the scores it produced were random
+sigmoid outputs of an untrained CNN — neither biologically meaningful
+nor monotone in any useful design dimension.
+
+Stage 2 rebuild (2026-05-24) replaces that with a deterministic
+rule-based heuristic derived directly from the published base-editing
+literature. The scores are not from a trained ML model, but they
+encode established editor biology (editing window, 5'-flanking
+context, per-chemistry activity ceiling, bystander burden) and are
+order-of-magnitude calibrated against published activity envelopes.
+This is appropriate for the orchestrator's Phase-5 base-editing
+branch — designers get monotone, interpretable rankings that respect
+known editor selection logic — and a much better starting point than
+random weights.
+
+Rule provenance
+---------------
+* Editing windows (ABE 4-8; CBE 3-9): Komor 2016 (doi
+  10.1038/nature17946) Fig. 1b/2 + Anzalone 2020 (doi
+  10.1146/annurev-genom-091416-035523) Fig. 4, p. 831.
+* 5'-flanking preference (CBE family — APOBEC1): TC >= CC >= AC > GC,
+  Komor 2016 Fig. 2a.
+* ABE family flanking ~flat: Anzalone 2020 p. 831; TadA-derived
+  deaminases are largely sequence-context-tolerant.
+* Per-position activity falloff (peak at window center; -15%/nt):
+  Komor 2016 Fig. 2 activity profile.
+* ABE8e vs ABE7.10 efficiency ratio: Richter 2020 (doi
+  10.1038/s41587-020-0561-9) reports ~590-fold catalytic-rate uplift;
+  the practical in-cell envelope is closer to ~3x ABE7.10, which is
+  what the per-chemistry scalars encode (0.85 vs 0.30).
+* BE4 vs BE3 ratio: Komor 2017 (doi 10.1126/sciadv.aao4774) reports
+  ~1.5x improvement; encoded as 0.40 vs 0.25.
+* CBE4max codon-optimization bonus on top of BE4: Anzalone 2020
+  p. 830 (BE4max + ABEmax NLS + codon optimization yield further
+  increases); encoded as 0.50.
+
+The two-strand enumeration in `design_base_edit` is also
+literature-derived rather than ML-derived: ABE catalyzes A->G on the
+edited strand, so for a sense-strand T (e.g., the SCD HBB E6V sickle
+allele where GAG -> GTG at codon 6) the natural design path is to
+nick + edit the antisense strand, where the residue is an A. CBE is
+symmetric for sense-strand G via antisense C.
+
+Upgrade workflow (v2)
+---------------------
+Real ML weights remain preferred for v2. Two paths, both unchanged
+from the original Path-B plan:
+
+  1. Email DeepBE authors (Nahye Kim / Hyongbum Kim) for trained
+     weights, or pull from the upstream repo at a pinned commit and
+     port the TensorFlow checkpoint to a PyTorch state_dict matching
+     a v2 architecture module. The original untrained-PyTorch
+     architecture is preserved in git history at the Stage-2-author
+     commit if a future port wants to start from the same topology.
+  2. Train a BE-Hive-style head from scratch on Arbab 2020 / Marquart
+     2021 datasets. Smaller scope; PyTorch-native; no upstream
+     license dependency.
+
+When real weights ship, flip `IS_HEURISTIC` to False (or, more
+cleanly, introduce a `MODEL_BACKEND` enum with values
+`"v1_heuristic"` and `"v2_trained"`), remove the
+`v1_heuristic_substitute` note from the endpoint, and update this
+file with the pinned commit / dataset hash.
+
+Pinned commit: <UNPINNED — v1 heuristic substitute>

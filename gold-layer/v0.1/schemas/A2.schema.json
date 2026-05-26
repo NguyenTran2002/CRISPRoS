@@ -1,0 +1,103 @@
+{
+  "properties": {
+    "therapy_brand_or_program_name": {
+      "description": "Brand, generic, or development program identifier",
+      "title": "Therapy Brand Or Program Name",
+      "type": "string"
+    },
+    "sponsor": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Sponsoring entity",
+      "title": "Sponsor"
+    },
+    "current_phase": {
+      "enum": [
+        "preclinical",
+        "phase-1",
+        "phase-1-2",
+        "phase-2",
+        "phase-2-3",
+        "phase-3",
+        "approved",
+        "discontinued",
+        "withdrawn",
+        "unknown"
+      ],
+      "title": "Current Phase",
+      "type": "string"
+    },
+    "latest_milestone": {
+      "description": "One-sentence milestone description as of snapshot date",
+      "title": "Latest Milestone",
+      "type": "string"
+    },
+    "latest_milestone_date": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "ISO date of the milestone if known",
+      "title": "Latest Milestone Date"
+    },
+    "primary_nct_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Primary ClinicalTrials.gov NCT identifier",
+      "title": "Primary Nct Id"
+    },
+    "approved_indications": {
+      "description": "Approved indications (empty if not yet approved)",
+      "items": {
+        "type": "string"
+      },
+      "title": "Approved Indications",
+      "type": "array"
+    },
+    "discontinued": {
+      "default": false,
+      "description": "True if the program has been halted",
+      "title": "Discontinued",
+      "type": "boolean"
+    },
+    "discontinuation_reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Free-text reason if discontinued",
+      "title": "Discontinuation Reason"
+    }
+  },
+  "required": [
+    "therapy_brand_or_program_name",
+    "current_phase",
+    "latest_milestone"
+  ],
+  "title": "A2Fields",
+  "type": "object"
+}
